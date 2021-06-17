@@ -65,8 +65,7 @@ But instead of a human pressing buttons, it is the microcontroller that is doing
 From here on down, we will call this microcontroller the "device".
 
 There are many different devices that can be used for this purpose.
-The most common is the [Arduino](https://store.arduino.cc/usa/arduino-uno-rev3) (the namesake of this project). Others that we support include the [Teensy](https://www.pjrc.com/teensy/) and the [Pro Micro](https://deskthority.net/wiki/Arduino_Pro_Micro).
-(Though we no longer recommend the Arduino.)
+The most common is the Arduino (the namesake of this project, although no longer recommended). Others that we support include the [Teensy](https://www.pjrc.com/teensy/) and the [Pro Micro](https://deskthority.net/wiki/Arduino_Pro_Micro).
 
 The device by itself is sufficient for basic programs. More advanced programs will require communication with a computer.
 This is done using a [serial connection](https://en.wikipedia.org/wiki/Serial_port).
