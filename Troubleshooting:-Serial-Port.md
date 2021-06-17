@@ -1,5 +1,9 @@
 # Serial Port issues
 
+Having issues getting your serial device to connect to the Switch? If it isn't a wiring issue or needing to re-flash the hex to the device; you may need to uninstall the CP210x drivers and reinstall.
+
+_INSERT IMAGE OF WHAT ERROR LOOKS LIKE_
+
 1. Open "Device Manager"
 2. Navigate to "Ports (COM & LPT)
 3. Right click on your serial device (ex: Silicon Labs CP210x USB to UART Bridge)
