@@ -64,11 +64,11 @@ It will automatically build the program and flash it to your device.
 
 1. On your Switch, enter the game and navigate to somewhere you want to mash A in front of (such as the digging duo).
 
-<img src="images/digging-duo.jpg" height="400">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/digging-duo.jpg" height="400">
 
 2. Navigate to the grip menu without closing the game. This disconnects all controllers from the Switch so that the Pro Micro can take over.
 
-<img src="images/grip-menu.jpg" height="400">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/grip-menu.jpg" height="400">
 
 3. Plug the Pro Micro into your Switch (or the dock that's attached to it).
 
@@ -85,7 +85,3 @@ You now know how to run TurboA - the most basic of the programs. You can choose 
 
 It is important to read the manual for a program before you use it. Each program has a different set of instructions and startup conditions.
 You can find the manual for a program by clicking on the "Online Documentation" link.
-
-# Serial Programs
-
-Not yet available for Mac. Stay tuned.
