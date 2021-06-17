@@ -10,10 +10,3 @@ On the Switch Home menu, all the user profiles are at the upper-left corner of t
 ![](images/user-slot.png)
 
 The left-most user is slot 1. The next one over is slot 2, etc... The Switch allows up to 8 users.
-
-
-
-<hr>
-
-**Back to:**
-- [Project Home](/README.md)
