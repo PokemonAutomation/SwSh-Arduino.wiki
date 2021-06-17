@@ -29,3 +29,7 @@ Appendix
 - [Raid Code](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-RaidCode)
 - [Unattended Shiny Hunting](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 - [User Slot Number](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UserSlotNumber)
+
+---
+Troubleshooting
+- [Autonomous Shiny Hunting](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Troubleshooting:-AutonomousShinyHunting)
