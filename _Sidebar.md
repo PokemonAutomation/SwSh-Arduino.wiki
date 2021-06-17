@@ -14,8 +14,8 @@
 - Serial3
 ---
 Program List
-- Basic Programs
-- Advanced Programs
+- [Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic)
+- [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced)
 ---
 Appendix
 - [Change Grip Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu)
