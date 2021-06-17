@@ -21,6 +21,7 @@ Appendix
 - [Change Grip Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu)
 - [Day Skippers](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers)
 - [Global Settings](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings)
-- [Maximizing Switch Stability](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-MaximizingSwitchStability)- [Raid Code](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-RaidCode)
+- [Maximizing Switch Stability](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-MaximizingSwitchStability)
+- [Raid Code](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-RaidCode)
 - [Unattended Shiny Hunting](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 - [User Slot Number](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UserSlotNumber)
