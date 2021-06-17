@@ -16,4 +16,4 @@ The hardware required for basic programs is the simplest. You need the following
 
 The list of programs that can be run with the basic setup [is here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic).
 
-<img src="../NativePrograms/images/DateSpam-LotoFarmer.png" width="800">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/NativePrograms/images/DateSpam-LotoFarmer.png" width="800">
