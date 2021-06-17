@@ -3,8 +3,8 @@
 - [Link1](link)
    - [Link2](link)
 - Hardware
-   - Basic Hardware
-   - Advanced Hardware
+   - [Basic Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)
+   - [Advanced Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)
 - Setup Tutorials
    - Windows
       - [Teensy2.0](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy)
