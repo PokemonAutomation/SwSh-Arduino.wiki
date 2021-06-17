@@ -1,4 +1,4 @@
-[Home](link)
+[Home](https://github.com/PokemonAutomation/SwSh-Arduino/wiki)
 ---
 [Basic Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)
 - Windows OS
