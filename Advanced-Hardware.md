@@ -2,14 +2,13 @@
 
 ***
 
-## Serial Programs
+## Advanced Programs
 
-The next step up is to add serial connectivity between the device and a computer. This allows your computer to control your device and therefore your Switch.
-Serial programs run on the computer with the device acting as a proxy.
+The next step up is to add serial connectivity between the device and a computer. This allows your computer to control your device and therefore your Switch. Serial programs run on the computer with the device acting as a proxy.
 
 Since serial programs reside on the computer, they are less limited* by the memory limitations of the device. This allows serial programs to be much more sophisticated. Furthermore, a computer can control multiple devices (and therefore Switches) simultaneously. Thus you can have multi-Switch programs.
 
-Serial connectivity will allow you to run the SerialPrograms package which has most of the basic programs as well as the [serial programs](../ProgramList.md#serial-programs).
+Serial connectivity will allow you to run the AdvancedPrograms package which has most of the basic programs as well as the [advanced programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced).
 
 When combined with video capture, you can play your Switch on your computer and easily fire off programs with just a few clicks.
 
