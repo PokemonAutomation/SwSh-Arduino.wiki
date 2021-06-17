@@ -65,11 +65,3 @@ Therefore, the recommendation is:
 2. If you want to make den rolling and lobby entry fast, you try setting this option to true.
 
 If you want to get fancy, you can experiment with `UNCATCHABLE_PROMPT_DELAY` as well.
-
-
-
-
-<hr>
-
-**Back to:**
-- [Project Home](/README.md)
