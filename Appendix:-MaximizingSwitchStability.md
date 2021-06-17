@@ -16,11 +16,3 @@ To maximize program stability:
 4. Restart the Switch if it’s been playing for a while.
 
 Empirical evidence seems to suggest that completely isolating the Switch from outside interference (by shutting off all network traffic) improves stability and reduces the frequency of errors.
-
-
-
-
-<hr>
-
-**Back to:**
-- [Project Home](/README.md)
