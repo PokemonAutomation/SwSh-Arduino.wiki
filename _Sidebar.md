@@ -7,12 +7,11 @@
    - Advanced Hardware
 - Setup Tutorials
    - Windows
-      - Teensy2.00
-      - Arduino UnoR3
-      - ProMicro
+      - [Teensy2.0](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy)
+      - [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro)
    - Mac
-      - Teensy2.00
-      - Arduino / ProMicro
+      - [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_Teensy)
+      - [Arduino / ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_ArduinoProMicro)
 - Program List
    - Basic Programs
    - Advanced Programs
