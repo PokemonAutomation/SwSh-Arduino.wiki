@@ -2,7 +2,7 @@
 
 ***
 
-# Tutorial - Windows - Serial Connection and Video Capture
+# Windows Tutorial: Serial Connection and Video Capture
 
 This the guide for setting up serial programs on Windows. If you are here, your basic hardware setup should be fully working. So now you are ready to move up to the level - serial connectivity and video capture.
 
@@ -28,7 +28,7 @@ Download the latest version of the serial programs from the [main page](../../RE
 
 The root folder of the SerialPrograms package should have a set of .hex files for each of the different devices.
 
-<img src="images/serial-programs-root.png" height="300">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/serial-programs-root.png" height="300">
 
 Flash the appropriate one to your device.
 
@@ -49,19 +49,19 @@ You may need to install the drivers for your UART:
 
 Here is an example of a setup after steps 4 and 5.
 
-<img src="images/serial-setup.jpg" height="600">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/serial-setup.jpg" height="600">
 
 ## Step 6: Open up SerialPrograms.
 
 1. Run the `SerialPrograms-Windows.cmd` script.
-<img src="images/serial-programs-main.png" height="600">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/serial-programs-main.png" height="600">
 
 2. Under the "Serial Port" dropdown, select your serial device.
 3. Under the "Camera" dropdown, select your video capture device.
 
 If everything worked correctly, it should look like this. Note that you will not hear any sound. (see next section)
 
-<img src="images/serial-programs-setup.png">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/serial-programs-setup.png">
 
 **Troubleshooting:**
 
@@ -85,19 +85,19 @@ If you want to hear sound on your computer, you need to do it through Windows.
 
 1. Right-click on your sound icon and select "Open sound settings".
 
-<img src="images/serial-programs-sound-0.png" height="200">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/serial-programs-sound-0.png" height="200">
 
 2. Click on "Sound Control Panel".
 
-<img src="images/serial-programs-sound-1.png" height="400">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/serial-programs-sound-1.png" height="400">
 
 3. Click on the "Recording" tab and find your capture card. Then go into its properties.
 
-<img src="images/serial-programs-sound-2.png" height="400">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/serial-programs-sound-2.png" height="400">
 
 4. Click on the "Listen" tab and check the box for "Listen to this device".
 
-<img src="images/serial-programs-sound-3.png" height="400">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/serial-programs-sound-3.png" height="400">
 
 5. Press OK to confirm changes and close all the windows.
 
@@ -111,7 +111,7 @@ The default program is the Virtual Console. It simply displays the video from yo
 
 To view the keyboard/controller mapping, click on "Keyboard Layout" in the bottom left section of the program.
 
-<img src="images/serial-programs-mapping.png" height="400">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/serial-programs-mapping.png" height="400">
 
 The joystick mappings should be fairly standard for FPS and 3D adventure games. The remaining buttons are somewhat arbitrary and not necessarily intuitive.
 As of this writing, there is no support for changing the key mapping.
@@ -139,9 +139,9 @@ You will notice that the programs are color-coded:
 
 Since the SerialPrograms use a prebuilt PABotBase .hex binary, you don't actually need to install WinAVR to use it. So if you intend to use only the serial programs, you can skip installing the toolchain.
 
-### SerialPrograms can connect to the native programs.
+### SerialPrograms can connect to the basic programs.
 
-This tutorial assumes that the device is running PABotBase. In reality SerialPrograms will work with any of the [basic programs](../ProgramList.md) running natively on the device provided that the protocol versions are compatible.
+This tutorial assumes that the device is running PABotBase. In reality AdvancedPrograms will work with any of the [basic programs](../ProgramList.md) running natively on the device provided that the protocol versions are compatible.
 
 PABotBase is the only program that will accept commands over serial, so you will not be able to control the other programs. However, logging from the program will appear in the output window. Therefore SerialPrograms supercedes the DeviceLogger that was released in the native programs.
 
