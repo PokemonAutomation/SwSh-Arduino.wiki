@@ -33,3 +33,4 @@ Appendix
 ---
 Troubleshooting
 - [Autonomous Shiny Hunting](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Troubleshooting:-Autonomous-Shiny-Hunting)
+- [Serial Port Issues](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Troubleshooting:-Serial-Port)
