@@ -40,13 +40,13 @@ Once you have downloaded the package, unzip to somewhere you can access later.
 2. In the "Board Type" drop-down, change it to "Pro Micro" depending on which board you have.
 3. In the program list, click on "Turbo A".
 
-<img src="images/tutorial-windows-pro-micro-0.png" height="400">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/tutorial-windows-pro-micro-0.png" height="400">
 
 4. Click on "Save and generate .hex file!".
 
 After a while, you should get a confirmation box saying it was successful. You should now see a file `TurboA-ProMicro.hex` in the folder of the programs.
 
-<img src="images/tutorial-windows-pro-micro-1.png" height="400">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-pro-micro-1.png" height="400">
 
 ## Step 6: Flash the .hex into the Pro Micro.
 
@@ -55,16 +55,16 @@ After a while, you should get a confirmation box saying it was successful. You s
 3. Change the MCU to `atmega32u4`.
 4. Check the "Auto-Flash" box.
 
-<img src="images/tutorial-windows-pro-micro-2.png" height="600">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-pro-micro-2.png" height="600">
 
 5. Plug the Pro Micro into your computer. Wait for the drivers to install.
 6. Short the GND and RST holes. (use tweezers)
 
-<img src="images/tutorial-windows-pro-micro-3.jpg" height="600">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-pro-micro-3.jpg" height="600">
 
 The QMK program will now flash the program to the Pro Micro and show a bunch of logging.
 
-<img src="images/tutorial-windows-pro-micro-4.png" height="600">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-pro-micro-4.png" height="600">
 
 7. Unplug the Pro Micro from your computer.
 
@@ -72,11 +72,11 @@ The QMK program will now flash the program to the Pro Micro and show a bunch of 
 
 1. On your Switch, enter the game and navigate to somewhere you want to mash A in front of (such as the digging duo).
 
-<img src="images/digging-duo.jpg" height="400">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/digging-duo.jpg" height="400">
 
 2. Navigate to the grip menu without closing the game. This disconnects all controllers from the Switch so that the Pro Micro can take over.
 
-<img src="images/grip-menu.jpg" height="400">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/grip-menu.jpg" height="400">
 
 3. Plug the Pro Micro into your Switch (or the dock that's attached to it).
 
@@ -93,7 +93,3 @@ You now know how to run TurboA - the most basic of the programs. You can choose 
 
 It is important to read the manual for a program before you use it. Each program has a different set of instructions and startup conditions.
 You can find the manual for a program by clicking on the "Online Documentation" link.
-
-# Serial Programs
-
-Main Article: [Tutorial - Windows - Serial](Tutorial-Windows-Serial.md)
