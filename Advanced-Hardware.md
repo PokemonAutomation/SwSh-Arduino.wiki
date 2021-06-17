@@ -2,3 +2,34 @@
 
 ***
 
+## Serial Programs
+
+The next step up is to add serial connectivity between the device and a computer. This allows your computer to control your device and therefore your Switch.
+Serial programs run on the computer with the device acting as a proxy.
+
+Since serial programs reside on the computer, they are less limited* by the memory limitations of the device. This allows serial programs to be much more sophisticated. Furthermore, a computer can control multiple devices (and therefore Switches) simultaneously. Thus you can have multi-Switch programs.
+
+Serial connectivity will allow you to run the SerialPrograms package which has most of the basic programs as well as the [serial programs](../ProgramList.md#serial-programs).
+
+When combined with video capture, you can play your Switch on your computer and easily fire off programs with just a few clicks.
+
+Thus you now have tool-assisted gameplay. This can be useful for many things - such as getting into a crowded Max Raid that has a complicated raid code.
+
+<img src="images/serial-setup.jpg" height="330"> <img src="images/serial-programs-0.png" height="330">
+
+***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
+
+**For reasons involving latency, many of the "fast" programs cannot run reliably over a serial connection. These programs partially remain on the device. For this reason, PABotBase has a library of subroutines that handle these timing-sensitive operations. Unfortunately, this library is too large to fit onto the Arduino Uno R3. Therefore, the Arduino Uno R3 cannot run all the programs in our serial programs package even though the device is supposed to be just a proxy.*
+
+## Full Feedback
+
+Full feedback extends serial connectivity with video recogition to produce programs that respond to and adapt to game events. At this point, the program is imitating a human player who can see the screen and hear sounds.
+
+Full feedback enables the most powerful programs that are available. For example:
+- [Automatic purple beam finding.](../SerialPrograms/PurpleBeamFinder.md)
+- Autonomous shiny hunting with automatic shiny detection. (example: [Regigigas](../SerialPrograms/ShinyHuntAutonomous-Regigigas2.md))
+- The [AutoMaxLair prototype](https://github.com/PokemonAutomation/AutoMaxLair).
+
+<img src="../SerialPrograms/images/ShinyHuntAutonomous-Regigigas2.jpg" width="800">
+<img src="images/automaxlair-prototype.jpg" height="400">
+
