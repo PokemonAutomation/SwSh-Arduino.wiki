@@ -4,7 +4,7 @@
 
 ## Advanced Programs
 
-The next step up is to add serial connectivity between the device and a computer. This allows your computer to control your device and therefore your Switch. Serial programs run on the computer with the device acting as a proxy.
+Adding serial connectivity between the device and a computer is the next level of automation. This allows your computer to control your device and therefore your Switch. Serial programs run on the computer with the device acting as a proxy.
 
 Since serial programs reside on the computer, they are less limited* by the memory limitations of the device. This allows serial programs to be much more sophisticated. Furthermore, a computer can control multiple devices (and therefore Switches) simultaneously. Thus you can have multi-Switch programs.
 
@@ -14,7 +14,7 @@ When combined with video capture, you can play your Switch on your computer and 
 
 Thus you now have tool-assisted gameplay. This can be useful for many things - such as getting into a crowded Max Raid that has a complicated raid code.
 
-<img src="images/serial-setup.jpg" height="330"> <img src="images/serial-programs-0.png" height="330">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/serial-setup.jpg" height="330"> <img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/serial-programs-0.png" height="330">
 
 ***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
 
@@ -29,6 +29,6 @@ Full feedback enables the most powerful programs that are available. For example
 - Autonomous shiny hunting with automatic shiny detection. (example: [Regigigas](../SerialPrograms/ShinyHuntAutonomous-Regigigas2.md))
 - The [AutoMaxLair prototype](https://github.com/PokemonAutomation/AutoMaxLair).
 
-<img src="../SerialPrograms/images/ShinyHuntAutonomous-Regigigas2.jpg" width="800">
-<img src="images/automaxlair-prototype.jpg" height="400">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regigigas2.jpg" width="800">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/automaxlair-prototype.jpg" height="400">
 
