@@ -6,7 +6,7 @@
 
 Advanced programs run on a computer which controls the device/microcontroller over a serial connection. Therefore these programs require serial connection hardware. Some of these programs also require video capture for feedback.
 
-In addition to the programs listed under here, nearly all the basic programs are also available over serial. They will be omitted for brevity.
+In addition to the programs listed under here, nearly all the [basic programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic) are also available over serial. They will be omitted for brevity.
 
 **Virtual Consoles:**
 - [**Virtual Console**](SerialPrograms/VirtualConsole.md) - Play your Switch on your computer. Also displays logging information for native programs.
@@ -27,9 +27,9 @@ In addition to the programs listed under here, nearly all the basic programs are
 - [**AutoHost-Rolling**](NativePrograms/AutoHost-Rolling.md)
 - [**AutoHost-MultiGame**](NativePrograms/AutoHost-MultiGame.md)
 
-Both of the basic auto-hosts can utilize feedback to:
-1. Start raids early when the lobby is full and everyone is ready.
-2. Wait for anyone who hasn't readied up by the start time.
+> Both of the basic auto-hosts can utilize feedback to:
+> 1. Start raids early when the lobby is full and everyone is ready.
+> 2. Wait for anyone who hasn't readied up by the start time.
 
 **Autonomous Shiny Hunting:** Automatically detects shinies from the animation.
 - [**Shiny Hunt Autonomous - Regi**](SerialPrograms/ShinyHuntAutonomous-Regi.md)
