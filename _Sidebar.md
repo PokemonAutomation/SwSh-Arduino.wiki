@@ -12,8 +12,10 @@
 
 ---
 [Advanced Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)
-- Serial1
-- Serial2
+- Windows OS
+   - [Hardware Setup](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Serial)
+- Mac OS
+   - **Not supported currently**
 - Serial3
 
 [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced)
