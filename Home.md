@@ -54,7 +54,7 @@ To get started, consider a program(s) from the list you would like to use. List 
 
 For Basic Hardware start here: [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)
 
-For Advanced Hardware start here: [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advance-Hardware)
+For Advanced Hardware start here: [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)
 
 ***
 
@@ -76,4 +76,4 @@ But any programs running with this setup are still "blind" in that they cannot s
 Thus this leads to the final component, "feedback". Feedback is where the program can utilize video and/or sound information from the Switch.
 This is done using a capture device such as a capture card that is used by streamers.
 
-<img src="https://raw.githubusercontent.com/Ensamma/SwSh-Arduino/master/Documentation/Tutorials/images/basic-setup.jpg" height="600">
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/basic-setup.jpg" height="600">
