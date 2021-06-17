@@ -24,7 +24,3 @@ Empirical evidence seems to suggest that completely isolating the Switch from ou
 
 **Back to:**
 - [Project Home](/README.md)
-
-**Discord Server:** 
-
-[<img src="https://canary.discordapp.com/api/guilds/695809740428673034/widget.png?style=banner2">](https://discord.gg/cQ4gWxN)
