@@ -11,7 +11,7 @@ This wiki will walk you through the entire process of automating your game. This
 To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required. Linked items below are to demo videos. 
 
 **Choose Your Automation Level**
-| **[Basic Hardware](https://github.com/Ensamma/SwSh-Arduino/wiki/Basic-Hardware)** | **[Advanced Hardware](https://github.com/Ensamma/SwSh-Arduino/wiki/Advance-Programs)** |
+| **[Basic Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)** | **[Advanced Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)** |
 | --- | --- |
 | AutoHost- MultiGame | Dex Rec Finders |
 | AutoHost - Rolling | FriendCode Adder |
