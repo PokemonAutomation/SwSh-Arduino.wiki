@@ -38,31 +38,31 @@ Once you have downloaded the package, unzip to somewhere you can access later.
 2. In the "Board Type" drop-down, change it to "Teensy 2.0" or "Teensy++ 2.0" depending on which board you have.
 3. In the program list, click on "Turbo A".
 
-<img src="images/tutorial-windows-teensy-0.png" height="400">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-teensy-0.png" height="400">
 
 4. Click on "Save and generate .hex file!".
 
 After a while, you should get a confirmation box saying it was successful. You should now see a file `TurboA-Teensy2.hex` or `TurboA-TeensyPP2.hex` in the folder of the programs.
 
-<img src="images/tutorial-windows-teensy-1.png" height="400">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-teensy-1.png" height="400">
 
 ## Step 6: Flash the .hex into the Teensy.
 
 1. Run the Teensy Loader program that you downloaded earlier.
 2. Click the purple file icon and browse for the .hex that was created in the previous step.
 
-<img src="images/tutorial-windows-teensy-2.png">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-teensy-2.png">
 
 3. Plug the Teensy into your computer.
 4. Press the white button on the Teensy. You may need to wait for Windows to install drivers.
 
 At this point, two green arrows should show up in Teensy Loader.
 
-<img src="images/tutorial-windows-teensy-3.png">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-teensy-3.png">
 
 5. Click the left arrow. This flashes the program into the Teensy.
 
-<img src="images/tutorial-windows-teensy-4.png">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-teensy-4.png">
 
 6. Unplug the Teensy from your computer.
 
@@ -70,11 +70,11 @@ At this point, two green arrows should show up in Teensy Loader.
 
 1. On your Switch, enter the game and navigate to somewhere you want to mash A in front of (such as the digging duo).
 
-<img src="images/digging-duo.jpg" height="400">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/digging-duo.jpg" height="400">
 
 2. Navigate to the grip menu without closing the game. This disconnects all controllers from the Switch so that the Teensy can take over.
 
-<img src="images/grip-menu.jpg" height="400">
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/grip-menu.jpg" height="400">
 
 3. Plug the Teensy into your Switch (or the dock that's attached to it).
 
