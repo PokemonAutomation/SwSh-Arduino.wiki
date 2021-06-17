@@ -32,4 +32,4 @@ Appendix
 
 ---
 Troubleshooting
-- [Autonomous Shiny Hunting](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Troubleshooting:-AutonomousShinyHunting)
+- [Autonomous Shiny Hunting](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Troubleshooting:-Autonomous-Shiny-Hunting)
