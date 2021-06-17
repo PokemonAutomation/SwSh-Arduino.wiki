@@ -23,4 +23,4 @@
    - [Maximizing Switch Stability](link)
    - [Raid Code](link)
    - [Unattended Shiny Hunting](link)
-   - [User Slot Number](link)
+   - [User Slot Number](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UserSlotNumber)
