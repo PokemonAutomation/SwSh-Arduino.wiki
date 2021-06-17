@@ -2,7 +2,7 @@
 
 ***
 
-# Serial Programs
+## Serial Programs
 
 Serial programs run on a computer which controls the device/microcontroller over a serial connection. Therefore these programs require serial connection hardware. Some of these programs also require video capture for feedback.
 
