@@ -21,7 +21,7 @@
 [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced)
 
 ---
-Hardware Examples
+Example Hardware Setups
 - Teensy
 - ProMicro
 - [Legacy - UnoR3](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware-Example:-ArduinoUnoR3)
