@@ -21,6 +21,12 @@
 [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced)
 
 ---
+Hardware Examples
+- Teensy
+- ProMicro
+- [Legacy - UnoR3](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware-Example:-ArduinoUnoR3)
+
+---
 Appendix
 - [Change Grip Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu)
 - [Day Skippers](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers)
