@@ -71,5 +71,32 @@ To use any of the serial or feedback programs, you will need additional hardware
 
 ***
 
-Example Setups:
+**Hardware Setup:**
 
+Once you have your hardware, you need to make some connections.
+
+Make the following connections:
+- UART cable green (TX) to Arduino pin1 (TX -> 1)
+- UART cable white (RX) to Arduino pin0 (RX <- 0)
+- UART cable black (GND) to Arduino GND (any one is fine)
+- UART cable red (VCC) – leave unconnected
+
+(click to enlarge)
+
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-0.jpg" height="200"> <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-1.jpg" height="200">
+
+***
+
+**Hardware Setup:**
+
+Once you have your hardware, you need to make some connections.
+
+Make the following connections:
+- UART cable green (TX) to Arduino pin1 (TX -> 1)
+- UART cable white (RX) to Arduino pin0 (RX <- 0)
+- UART cable black (GND) to Arduino GND (any one is fine)
+- UART cable red (VCC) – leave unconnected
+
+(click to enlarge)
+
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-0.jpg" height="600"> <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-1.jpg" height="600">
