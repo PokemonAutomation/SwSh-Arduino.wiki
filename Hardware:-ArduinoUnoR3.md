@@ -57,7 +57,7 @@ At minimum, you will need to buy the following components:
 
 To use any of the serial or feedback programs, you will need additional hardware.
 
-Buy the following:
+Buy the following additional components:
 
 1. Serial Board (**Pick one**)
    1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
