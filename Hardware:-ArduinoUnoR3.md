@@ -57,9 +57,9 @@ At minimum, you will need the following components:
 
 To use any of the serial or feedback programs, you will need additional hardware.
 
-There are many ways to set this up with varying cost and difficulty. Here we will present some simple options that do not require soldering. If you are experienced with electronics, feel free to do your own thing.
-
 ***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
+
+> There are many ways to set this up with varying cost and difficulty. Here we will present some simple options that do not require soldering. If you are experienced with electronics, feel free to do your own thing.
 
 1. Serial Board (**Pick one**)
    1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
@@ -71,40 +71,5 @@ There are many ways to set this up with varying cost and difficulty. Here we wil
 
 ***
 
-## Option 1: UART Cable + Jumper Cables
+Example Setups:
 
-This is the standard setup for the Arduino Uno R3.
-
-<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno.jpg" height="400">
-
-**Required Hardware:**
-1. Everything from the [previous section](#basic-hardware).
-2. A [USB-to-TTL UART cable or board](https://www.adafruit.com/product/954). It is recommended to get one with the CP210x controller. ***Avoid the Prolific (PLxxxx) controllers. Many of them are knock-offs that do not work.***
-3. Male-to-male jumper wires. (https://www.amazon.com/gp/product/B01EV47GI4/)
-
-<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-adafruit.jpg" height="200"> <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/jumper-cables.jpg" height="200">
-
-**Hardware Setup:**
-
-Once you have your hardware, you need to make some connections.
-
-Make the following connections:
-- UART cable green (TX) to Arduino pin1 (TX -> 1)
-- UART cable white (RX) to Arduino pin0 (RX <- 0)
-- UART cable black (GND) to Arduino GND (any one is fine)
-- UART cable red (VCC) – leave unconnected
-
-(click to enlarge)
-
-<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-0.jpg" height="200"> <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-1.jpg" height="200">
-
-## Bulk Alternatives to UART Cable
-
-The Adafruit UART cable is reliable and beginner-friendly, but it is also quite expensive. If you are experienced (or confident), here are some cheaper alternatives which also work. These may require a trivial amount of extra wiring.
-- https://www.amazon.com/gp/product/B07T1XR9FT (4 for $8)
-- https://www.amazon.com/gp/product/B07D6LLX19/ (2 for $8)
-- https://www.amazon.com/dp/B072K3Z3TL (1 for $8)
-
-These red CP210x boards seem to be the most popular in our server due to their cost.
-
-<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-red-cp210x.jpg" height="400">
