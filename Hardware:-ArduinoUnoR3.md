@@ -1,21 +1,34 @@
+# **WIKI UNDER CONSTRUCTION**
+
+***
+
+### **We only support Arduino Uno R3 as a legacy item.**
+
+### **If you are new to automation and do not already have an Uno R3, please buy either a Teensy or ProMicro.**
+
+### ***(You have been warned.)***
+
+***
+
 # Hardware - Arduino Uno R3
 
-This section covers the required hardware for users who have chosen the Arduino Uno R3.
+This section covers the required hardware for users who already have the Arduino Uno R3.
 
 ***Note that Arduino Uno R3 is officially deprecated and is no longer recommended.***
+
+Why we do not support it:
 1. The Uno R3 and its knock-offs do not have enough memory or flash storage to run all the programs in this project.
 2. Many of the Uno R3's that are sold cannot be put into DFU mode. Therefore you cannot program them and they cannot be used.
 3. Driver support for the Uno R3 is very flaky. Sometimes it works out-of-box. Other times, it requires manually driver installation.
 4. The Uno R3 is complicated to use as it requires manually shorting pins and multiple actions on the computer. By comparison, [Teensy](
 Hardware-Teensy2.md ) has a button that does all this.
 
-***(You have been warned.)***
 
-There are 3 levels of hardware setups here. How far you get into this tutorial will depend on which level you wish to achieve.
+
+There are 2 levels of hardware setups here. How far you get into this tutorial will depend on which level you wish to achieve.
 
 1. **Basic Programs:** No computer control. No feedback. ([Basic Hardware](#basic-hardware) only)
-2. **Serial Programs:** Computer control. No feedback. ([Basic Hardware](#basic-hardware) + [Serial Hardware](#serial-hardware))
-3. **Full Feedback:** Computer control with video feedback. (everything in this tutorial - all the way to the end)
+2. **Advanced Programs:** Computer control. Feedback optional. ([Basic Hardware](#basic-hardware) + [Advanced Hardware](#advanced-hardware))
 
 # Basic Hardware:
 
@@ -30,23 +43,33 @@ At minimum, you will need the following components:
 
 1. A USB hub or portable dock. ([example](https://www.amazon.com/gp/product/B07JK9DFKH))
 
-The Switch Lite does not have a USB-A port. Therefore you need either an adapter or a hub to connect the Teensy. A charging hub or dock is required to simultaneously charge and use the Teensy.
-
-Portable docks will work for the Switch Lite. It will just not be able to output video over the HDMI.
+> The Switch Lite does not have a USB-A port. Therefore you need either an adapter or a hub to connect the Teensy. A charging hub or dock is required to simultaneously charge and use the Teensy.
+> 
+> Portable docks will work for the Switch Lite. It will just not be able to output video over the HDMI.
 
 **Optional Hardware:**
 
-If you will be using the [FastCodeEntry](../Programs/FastCodeEntry.md) program or if you are a heavy user in general, then it is strongly recommended to get a USB-A male-to-female cable with a power switch on it. ([example](https://www.amazon.com/gp/product/B07T9BRNHW))
+* If you will be using the [FastCodeEntry](../Programs/FastCodeEntry.md) program or if you are a heavy user in general, then it is strongly recommended to get a USB-A male-to-female cable with a power switch on it. ([example](https://www.amazon.com/gp/product/B07T9BRNHW))
 
-If you intend to change programs very often and will be running the Switch next to a computer, then you will want a USB switch. ([example](https://www.amazon.com/gp/product/B006Z0Q2SI)) These are like USB-only KVM switches. In fact a regular KVM switch will also work. With this, you no longer have to constantly plug/unplug USBs which will eventually wear them down.
+* If you intend to change programs very often and will be running the Switch next to a computer, then you will want a USB switch. ([example](https://www.amazon.com/gp/product/B006Z0Q2SI)) These are like USB-only KVM switches. In fact, a regular KVM switch will also work. With this, you no longer have to constantly plug/unplug USBs which will eventually wear them down.
 
-# Serial Hardware:
+# Advanced Hardware:
 
 To use any of the serial or feedback programs, you will need additional hardware.
 
 There are many ways to set this up with varying cost and difficulty. Here we will present some simple options that do not require soldering. If you are experienced with electronics, feel free to do your own thing.
 
 ***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
+
+1. Serial Board (**Pick one**)
+   1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
+      1. ***Avoid the Prolifice (PLxxxx) controllers. Many of them are knock-offs that do not work.***
+   2. CP210x board ([4 for $8](https://www.amazon.com/gp/product/B07T1XR9FT)) | ([2 for $8](https://www.amazon.com/gp/product/B07D6LLX19/)) | ([1 for $8](https://www.amazon.com/dp/B072K3Z3TL))
+2. Jumper Wires ([example](https://www.amazon.com/gp/product/B01EV47GI4/))
+3. Video capture card ([example](https://www.amazon.com/gp/product/B08FC3JCL5))
+4. HDMI cable(s)
+
+***
 
 ## Option 1: UART Cable + Jumper Cables
 
