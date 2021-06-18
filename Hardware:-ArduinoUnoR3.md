@@ -32,7 +32,7 @@ There are 2 levels of hardware setups here. How far you get into this tutorial w
 
 # Basic Hardware:
 
-At minimum, you will need to buy the following components:
+**At minimum, you will need to buy the following components:**
 
 1. [Arduino Uno R3](https://store.arduino.cc/usa/arduino-uno-rev3)
 2. USB-A male to USB-B male cable. ([example](https://www.amazon.com/Monoprice-1-5-Feet-24AWG-Plated-105436/dp/B009GUVZOK))
@@ -57,7 +57,7 @@ At minimum, you will need to buy the following components:
 
 To use any of the serial or feedback programs, you will need additional hardware.
 
-Buy the following additional components:
+**Buy the following additional components:**
 
 1. Serial Board (**Pick one**)
    1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
