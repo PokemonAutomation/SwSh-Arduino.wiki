@@ -32,7 +32,7 @@ There are 2 levels of hardware setups here. How far you get into this tutorial w
 
 # Basic Hardware:
 
-At minimum, you will need the following components:
+At minimum, you will need to buy the following components:
 
 1. [Arduino Uno R3](https://store.arduino.cc/usa/arduino-uno-rev3)
 2. USB-A male to USB-B male cable. ([example](https://www.amazon.com/Monoprice-1-5-Feet-24AWG-Plated-105436/dp/B009GUVZOK))
@@ -57,9 +57,7 @@ At minimum, you will need the following components:
 
 To use any of the serial or feedback programs, you will need additional hardware.
 
-***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
-
-> There are many ways to set this up with varying cost and difficulty. Here we will present some simple options that do not require soldering. If you are experienced with electronics, feel free to do your own thing.
+Buy the following:
 
 1. Serial Board (**Pick one**)
    1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
@@ -69,9 +67,13 @@ To use any of the serial or feedback programs, you will need additional hardware
 3. Video capture card ([example](https://www.amazon.com/gp/product/B08FC3JCL5))
 4. HDMI cable(s)
 
+***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
+
+> There are many ways to set this up with varying cost and difficulty. Here we will present some simple options that do not require soldering. If you are experienced with electronics, feel free to do your own thing.
+
 ***
 
-**Hardware Setup:**
+# Hardware Assembly:
 
 Once you have your hardware, you need to make some connections.
 
@@ -80,23 +82,5 @@ Make the following connections:
 - UART cable white (RX) to Arduino pin0 (RX <- 0)
 - UART cable black (GND) to Arduino GND (any one is fine)
 - UART cable red (VCC) – leave unconnected
-
-(click to enlarge)
-
-<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-0.jpg" height="200"> <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-1.jpg" height="200">
-
-***
-
-**Hardware Setup:**
-
-Once you have your hardware, you need to make some connections.
-
-Make the following connections:
-- UART cable green (TX) to Arduino pin1 (TX -> 1)
-- UART cable white (RX) to Arduino pin0 (RX <- 0)
-- UART cable black (GND) to Arduino GND (any one is fine)
-- UART cable red (VCC) – leave unconnected
-
-(click to enlarge)
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-0.jpg" height="600"> <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-uno-1.jpg" height="600">
