@@ -23,14 +23,3 @@ This is the standard setup for the Arduino Uno R3.
 
 5. Video capture card ([example](https://www.amazon.com/gp/product/B08FC3JCL5))
 6. HDMI cable(s)
-
-## Bulk Alternatives to UART Cable
-
-The Adafruit UART cable is reliable and beginner-friendly, but it is also quite expensive. If you are experienced (or confident), here are some cheaper alternatives which also work. These may require a trivial amount of extra wiring.
-- https://www.amazon.com/gp/product/B07T1XR9FT (4 for $8)
-- https://www.amazon.com/gp/product/B07D6LLX19/ (2 for $8)
-- https://www.amazon.com/dp/B072K3Z3TL (1 for $8)
-
-These red CP210x boards seem to be the most popular in our server due to their cost.
-
-<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/uart-red-cp210x.jpg" height="400">
