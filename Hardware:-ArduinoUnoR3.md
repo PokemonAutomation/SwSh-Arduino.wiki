@@ -55,7 +55,7 @@ There are 2 levels of hardware setups here. How far you get into this tutorial w
 
 # Advanced Hardware:
 
-To use any of the serial or feedback programs, you will need additional hardware.
+To use any of the advanced programs, you will need additional hardware.
 
 **Buy the following additional components:**
 
