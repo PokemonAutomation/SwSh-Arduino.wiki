@@ -21,6 +21,10 @@
 [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced)
 
 ---
+Hardware Tutorials
+- Teensy
+- [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ProMicro)
+
 Example Hardware Setups
 - Teensy
 - ProMicro
