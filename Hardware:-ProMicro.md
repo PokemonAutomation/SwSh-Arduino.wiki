@@ -15,11 +15,7 @@ There are 2 levels of hardware setups here. How far you get into this tutorial w
 
 # Basic Hardware:
 
-The basic Pro Micro hardware setup will look like this:
-
-<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/pro-micro-basic.jpg" height="400">
-
-**Required Hardware:**
+**At a minimum, you will need to buy the following components:**
 
 1. [Pro Micro Board](https://www.amazon.com/gp/product/B08BJNV1J3)
 2. Micro-USB male to USB-A male cable or adapter. ([example 1](https://www.amazon.com/gp/product/B081HDS3WB), [example 2](https://www.amazon.com/gp/product/B00TAM0MZW))
@@ -28,6 +24,10 @@ The basic Pro Micro hardware setup will look like this:
 > Cables are easy to find, but less convenient if you just want to plug them into the standing Switch dock.
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/pro-micro.jpg" height="200"> <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/usb-a-to-usb-micro.jpg" height="200">
+
+The basic Pro Micro hardware setup will look like this:
+
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/pro-micro-basic.jpg" height="400">
 
 **Switch Lite users will also need:**
 
@@ -76,7 +76,7 @@ Here are the two options covered in this tutorial:
 - [**Option 1:** UART Cable + Mini-Grabber Cables](#option-1-uart-cable--mini-grabber-cables)
 - [**Option 2:** UART Cable + Solderless Hammer Headers](#option-2-uart-cable--solderless-hammer-headers)
 
-## Option 1: UART Cable + Mini-Grabber Cables [EASIEST]
+## Option 1: UART Cable + Mini-Grabber Cables
 
 This option is the easiest to setup, however the mini grabber cables that are needed are rarely in stock.
 
