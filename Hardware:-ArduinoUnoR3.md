@@ -20,8 +20,7 @@ Why we do not support it:
 1. The Uno R3 and its knock-offs do not have enough memory or flash storage to run all the programs in this project.
 2. Many of the Uno R3's that are sold cannot be put into DFU mode. Therefore you cannot program them and they cannot be used.
 3. Driver support for the Uno R3 is very flaky. Sometimes it works out-of-box. Other times, it requires manually driver installation.
-4. The Uno R3 is complicated to use as it requires manually shorting pins and multiple actions on the computer. By comparison, [Teensy](
-Hardware-Teensy2.md ) has a button that does all this.
+4. The Uno R3 is complicated to use as it requires manually shorting pins and multiple actions on the computer. By comparison, [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-Teensy) has a button that does all this.
 
 
 
@@ -49,7 +48,7 @@ There are 2 levels of hardware setups here. How far you get into this tutorial w
 
 **Optional Hardware:**
 
-* If you will be using the [FastCodeEntry](../Programs/FastCodeEntry.md) program or if you are a heavy user in general, then it is strongly recommended to get a USB-A male-to-female cable with a power switch on it. ([example](https://www.amazon.com/gp/product/B07T9BRNHW))
+* If you will be using the [FastCodeEntry](../Programs/FastCodeEntry.md) program or if you are a heavy user in general, then it is strongly recommended to get a USB-A male-to-female cable with a power switch on it. ([example](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-FastCodeEntry))
 
 * If you intend to change programs very often and will be running the Switch next to a computer, then you will want a USB switch. ([example](https://www.amazon.com/gp/product/B006Z0Q2SI)) These are like USB-only KVM switches. In fact, a regular KVM switch will also work. With this, you no longer have to constantly plug/unplug USBs which will eventually wear them down.
 
@@ -60,10 +59,11 @@ To use any of the advanced programs, you will need additional hardware.
 **Buy the following additional components:**
 
 1. Serial Board (**Pick one**)
-   1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
-      1. ***Avoid the Prolifice (PLxxxx) controllers. Many of them are knock-offs that do not work.***
+    1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
+      > ***Avoid the Prolifice (PLxxxx) controllers. Many of them are knock-offs that do not work.***
+      >  The Adafruit UART cable is reliable and beginner-friendly, but it is also quite expensive.
    2. CP210x board ([4 for $8](https://www.amazon.com/gp/product/B07T1XR9FT)) | ([2 for $8](https://www.amazon.com/gp/product/B07D6LLX19/)) | ([1 for $8](https://www.amazon.com/dp/B072K3Z3TL))
-      1. The Adafruit UART cable is reliable and beginner-friendly, but it is also quite expensive. If you are experienced (or confident), these are some cheaper alternatives which also work. These may require a trivial amount of extra wiring.
+      >  If you are experienced (or confident), these are some cheaper alternatives which also work. These may require a trivial amount of extra wiring.
 2. Jumper Wires ([example](https://www.amazon.com/gp/product/B01EV47GI4/))
 3. Video capture card ([example](https://www.amazon.com/gp/product/B08FC3JCL5))
 4. HDMI cable(s)
