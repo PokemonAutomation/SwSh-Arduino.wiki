@@ -14,7 +14,9 @@ This section will walk you through the entire process of setting up your Arduino
 
 ## Step 1: Acquire the Hardware
 
-Follow the [hardware guide](Hardware-ArduinoUnoR3.md) for the "Basic Hardware" section.
+Follow the hardware guide for the "Basic Hardware" section.
+
+* [Arduino Uno R3](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ArduinoUnoR3)
 
 ## Step 2: Install WinAVR
 
