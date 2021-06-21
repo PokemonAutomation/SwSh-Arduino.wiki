@@ -6,7 +6,7 @@
 
 Quickly and easily add friend codes. Copy paste friend codes to the program and let it enter them for you.
 
-[Demo Video](https://cdn.discordapp.com/attachments/755635697737531544/810360426784227348/FriendCodeAdder.mov)
+[Demo Video.mov](https://cdn.discordapp.com/attachments/755635697737531544/810360426784227348/FriendCodeAdder.mov)
 
 ## Instructions
 
