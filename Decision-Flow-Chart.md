@@ -12,7 +12,7 @@ Struggling trying to decide where to start and what to buy? Use this page to aid
 ## Switch Lite
 
 1. A Microcontroller
-   > [Help me decide]()
+   > [Help me decide](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#2-what-type-of-microcontroller-should-i-get)
 2. Mini-USB male to USB-A male cable or adapter. (~~[example 0](https://www.amazon.com/Cmple-Pack-Male-5-Pin-Adapter/dp/B00A1PH0ZW)~~, [example 1](https://www.amazon.com/gp/product/B07QJTX59H/))
 3. A USB hub or portable dock. ([example](https://www.amazon.com/gp/product/B07JK9DFKH))
 
@@ -23,7 +23,7 @@ Struggling trying to decide where to start and what to buy? Use this page to aid
 ## Switch
 
 1. A Microcontroller
-   > [Help me decide]()
+   > [Help me decide](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#2-what-type-of-microcontroller-should-i-get)
 2. Mini-USB male to USB-A male cable or adapter. (~~[example 0](https://www.amazon.com/Cmple-Pack-Male-5-Pin-Adapter/dp/B00A1PH0ZW)~~, [example 1](https://www.amazon.com/gp/product/B07QJTX59H/))
 
 ***
