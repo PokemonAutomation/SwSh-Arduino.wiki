@@ -11,7 +11,7 @@ This program will automatically hunt for Regigigas and automatically stop on a s
 - This program will keep track of encounter statistics.
 - This program will detect error situations and automatically reset the game.
 
-[Demo Video:.mov](https://cdn.discordapp.com/attachments/755635697737531544/822702343606632458/2021-03-20_00-22-46.mp4)
+[Demo Video.mov](https://cdn.discordapp.com/attachments/755635697737531544/822702343606632458/2021-03-20_00-22-46.mp4)
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regigigas2.jpg" width="800">
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regigigas2-Square.jpg" width="800">
