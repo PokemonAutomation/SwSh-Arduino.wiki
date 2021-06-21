@@ -8,7 +8,7 @@ This program can also be used on the last (incomplete) page of Pokémon Home as 
 - Have Pokémon home in the following configuration. (see below)
   - Both panels are viewing boxes.
   - Your cursor is on the left panel over the upper-left most box.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/PokemonHome-PageSwap.jpg" width="800">
 
