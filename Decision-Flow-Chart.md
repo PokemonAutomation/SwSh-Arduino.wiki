@@ -30,6 +30,8 @@ Struggling trying to decide where to start and what to buy? Use this page to aid
 
 # (2) What type of microcontroller should I get??
 
+Select which column best exemplifies your experiences.
+
 | [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#teensy) | [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#promicro) |
 | --- | --- |
 | For beginners | Experienced users |
@@ -39,3 +41,48 @@ Struggling trying to decide where to start and what to buy? Use this page to aid
 ## Teensy
 
 ## ProMicro
+
+***
+
+# (3) Should I do the Basic or Advanced programs?
+
+Select which column best exemplifies your experiences.
+
+| [Basic Programs]() | [Advanced Programs]() |
+| --- | --- |
+| **For beginners** | **Experienced users** |
+| I am new to microcontrollers | I've used microcontrollers before |
+| I haven't used automation programs before | I have experience with automation |
+
+## Basic Programs
+
+Here is a list of all [Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic)
+
+Basic programs start things off simply. All that's required is the microcontroller and adapter. Here you can build your knowledge base of how to use the programs before jumping into the Advanced Programs.
+
+## Advanced Programs
+
+Here is a list of all [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced)
+
+Advanced programs take a decent amount of setup and required additional hardware. We recommend people utilize these programs after getting familiar with the Basic Programs. If you are wanting your computer to automatically recognize a shiny, instead of manually calibrating it, this is the setup for you.
+
+**Buy the following additional components for Advanced Programs**
+1. Serial Board (**Pick one**)
+   1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
+      > ***Avoid the Prolifice (PLxxxx) controllers. Many of them are knock-offs that do not work.***
+      >  The Adafruit UART cable is reliable and beginner-friendly, but it is also quite expensive.
+   2. CP210x board ([4 for $8](https://www.amazon.com/gp/product/B07T1XR9FT)) | ([2 for $8](https://www.amazon.com/gp/product/B07D6LLX19/)) | ([1 for $8](https://www.amazon.com/dp/B072K3Z3TL))
+      >  If you are experienced (or confident), these are some cheaper alternatives which also work. These may require a trivial amount of extra wiring.
+2. Board Connection (**Pick one**)
+   1. Mini-Grabber to Male jumper wires ([example](https://www.amazon.com/gp/product/B08M5GNY47))
+       > Easiest option, but item is hard to find
+   2. Solderless Hammer Headers ([example](https://www.adafruit.com/product/3662))
+       > Fairly easy to install. Ensure you are getting _hammer headers_, they will have a bulge on the short side to hold the pins in place
+   3. Hammer Headers ([example](https://www.adafruit.com/product/2822))
+       > Most difficult option! You will **need** to solder with this option. Please only pick it if you are comfortable soldering.
+3. Video capture card ([example](https://www.amazon.com/gp/product/B08FC3JCL5))
+4. HDMI cable(s)
+
+***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
+
+> There are many ways to set this up with varying cost and difficulty. Here we will present some simple options that do not require soldering. If you are experienced with electronics, feel free to do your own thing.
