@@ -40,7 +40,24 @@ Select which column best exemplifies your experiences.
 
 ## Teensy
 
+The Teensy is best suited for people with minimal experience with electronics.
+
+Teensy has 2 flavors: 2.0 and 2.0++ (**Choose one**)
+   1. [Teensy 2.0](https://www.pjrc.com/store/teensy.html) 
+      1. Sufficient for the programs in this project
+   2. [Teensy++ 2.0](https://www.pjrc.com/store/teensypp.html) 
+      1. More powerful and expensive than the Teensy 2.0
+
+Here is the starting tutorial for the [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy)
+
 ## ProMicro
+
+
+This board is significantly harder to use than the Teensys. But is cheap in bulk and is best suited for farms of multiple Switches running PABotBase where they rarely need to be reprogrammed.
+
+Link to buying the [Pro Micro Board](https://www.amazon.com/gp/product/B08BJNV1J3)
+
+Here is the starting tutorial for the [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro)
 
 ***
 
