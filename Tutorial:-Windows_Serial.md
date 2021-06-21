@@ -14,13 +14,13 @@ Setting up serial connection and video capture is the same regardless of what de
 
 Complete the "Serial Hardware" and "Video Hardware" sections for your device.
 
-- [Teensy 2.0 and Teensy++ 2.0](Hardware-Teensy2.md#serial-hardware)
-- [Pro Micro](Hardware-ProMicro.md#serial-hardware)
-- [Arduino Uno R3](Hardware-ArduinoUnoR3.md#serial-hardware)
+- [Teensy 2.0 and Teensy++ 2.0](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-Teensy)
+- [Pro Micro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ProMicro)
+- [Arduino Uno R3](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ArduinoUnoR3)
 
 ## Step 2: Download the SerialPrograms package.
 
-Download the latest version of the serial programs from the [main page](../../README.md).
+Download the latest version of the serial programs from the [main page](https://github.com/PokemonAutomation/SwSh-Arduino).
 
 (The link should look like something like `PASwSh-SerialPrograms-yyyymmdd.zip`)
 
@@ -39,7 +39,7 @@ Flash the appropriate one to your device.
 3. Connect the UART to your computer.
 
 You may need to install the drivers for your UART:
-- SiLabs CP210x: https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip
+- SiLabs CP210x: https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip
 
 
 ## Step 5: Setup the video capture.
