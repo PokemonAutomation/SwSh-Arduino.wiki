@@ -1,6 +1,6 @@
 # Shiny Hunt Autonomous - Regi
 
-This is the autonomous version of [ShinyHuntUnattended-Regi](../NativePrograms/ShinyHuntUnattended-Regi.md).
+This is the autonomous version of [ShinyHuntUnattended-Regi](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regi).
 
 This program will automatically hunt for a shiny Regi golem and automatically stop on a shiny. It fully utilizes video feedback and has these advantages over the unattended version of this program:
 - No calibration is needed. This program will detect a shiny from its animation.
@@ -12,8 +12,8 @@ This program will automatically hunt for a shiny Regi golem and automatically st
 - Light corrections are now on-demand instead of periodic. This program will detect when the floor lights are wrong and will do the correction only when needed.
 
 **Demo Videos:**
-- Star: https://cdn.discordapp.com/attachments/755635697737531544/821048280187928616/2021-03-15_10-31-35.mp4
-- Square: https://cdn.discordapp.com/attachments/755635697737531544/824087881119301672/2021-03-23_20-06-38.mp4
+- [Star.mov](https://cdn.discordapp.com/attachments/755635697737531544/821048280187928616/2021-03-15_10-31-35.mp4)
+- [Square.mov](https://cdn.discordapp.com/attachments/755635697737531544/824087881119301672/2021-03-23_20-06-38.mp4)
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regi.jpg" width="800">
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regi-Square.jpg" width="800">
@@ -30,7 +30,7 @@ This program will automatically hunt for a shiny Regi golem and automatically st
 - You must be standing in front the statue with no lights activated.
 - For Regieleki and Regidrago, you must be locked into your choice. (No extra prompt talking to statue.)
 - You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 **Recommended for Performance:**
 - Your lead Pokémon does not have high happiness.
@@ -42,7 +42,7 @@ Note that the Shiny Charm does not work on the Regis.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Go Home when Done:
 
