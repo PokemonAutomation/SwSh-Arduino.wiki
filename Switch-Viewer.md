@@ -22,7 +22,7 @@ To figure out your serial/camera mappings:
 
 Things to keep in mind:
 1. Each serial port and camera can only be opened in one place at a time. In order to swap two ports/videos, you will need to first deactivate one of them by setting it to `(none)`.
-2. Depending on where a Switch is in (game or Switch settings), the Switch may not respond to commands if there is another controller attached as the primary. So we recommend disconnecting all other controllers either physically, or by navigating into the [grip menu](../Appendix/ChangeGripOrderMenu.md).
+2. Depending on where a Switch is in (game or Switch settings), the Switch may not respond to commands if there is another controller attached as the primary. So we recommend disconnecting all other controllers either physically, or by navigating into the [grip menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 The program will automatically save your settings when you close it. So you don't have to repeat this every time you run the program.
 
