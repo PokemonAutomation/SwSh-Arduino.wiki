@@ -5,10 +5,10 @@
 # Day Skippers
 
 Back to:
-- [DaySkipperJPN](../Programs/DaySkipperJPN.md)
-- [DaySkipperEU](../Programs/DaySkipperEU.md)
-- [DaySkipperUS](../Programs/DaySkipperUS.md)
-- [DaySkipperJPN-7.8k](../Programs/DaySkipperJPN-7.8k.md)
+- [DaySkipperJPN](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperJPN)
+- [DaySkipperEU](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperEU)
+- [DaySkipperUS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperUS)
+- [DaySkipperJPN-7.8k](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperJPN-7.8k)
 
 ## Common Usage Errors
 
