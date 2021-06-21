@@ -7,9 +7,9 @@ This program will stand in one place and whistle. It will run from all non-shiny
 - This program will keep track of encounter statistics.
 
 This program is indended for any flying Pokémon that respawn or overworld Pokémon that will consistently charge at you. 
-For regular overworld Pokémon, use the [overworld bot](ShinyHuntAutonomous-Overworld.md) instead.
+For regular overworld Pokémon, use the [overworld bot](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-Overworld) instead.
 
-**Demo Video:** https://cdn.discordapp.com/attachments/780505858613837835/825027189992718426/2021-03-26_10-14-13.mp4
+[Demo Video.mp4](https://cdn.discordapp.com/attachments/780505858613837835/825027189992718426/2021-03-26_10-14-13.mp4)
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Whistling.jpg" width="800">
 
@@ -24,7 +24,7 @@ For regular overworld Pokémon, use the [overworld bot](ShinyHuntAutonomous-Over
 - Your lead Pokémon must not be shiny. (this will cause false positive detections)
 - You must be in the overworld. (not inside the menu)
 - You must be zoomed out to maximize the view.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 **Recommended for Performance:**
 - Have the Shiny Charm. This triples the chance to find a shiny.
@@ -35,7 +35,7 @@ When a shiny is found, the program will save a video of the encounter.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 There is no option to search only for a square shiny. Nearly all shinies are square and only 15/65536 are star. Therefore it is infeasible to hunt for star shiny.
 
