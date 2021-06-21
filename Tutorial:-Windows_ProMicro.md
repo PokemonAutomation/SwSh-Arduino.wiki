@@ -10,7 +10,9 @@ The Pro Micro board is just as capable as the Teensy 2.0, but at a much lower co
 
 ## Step 1: Acquire the Hardware
 
-Follow the [hardware guide](Hardware-ProMicro.md) for the "Basic Hardware" section.
+Follow the hardware guide for the "Basic Hardware" section.
+
+* [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ProMicro)
 
 ## Step 2: Install WinAVR
 
