@@ -1,13 +1,13 @@
 # Shiny Hunt Autonomous - Strong Spawn
 
-This is the autonomous version of [ShinyHuntUnattended-StrongSpawn](../NativePrograms/ShinyHuntUnattended-StrongSpawn.md).
+This is the autonomous version of [ShinyHuntUnattended-StrongSpawn](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-StrongSpawn).
 
 This program will automatically hunt for a shiny strong spawn and automatically stop on a shiny. It fully utilizes video feedback and has these advantages over the unattended version of this program:
 - No calibration is needed. This program will detect a shiny from its animation.
 - When a shiny is encountered, this program will save a video of the encounter.
 - This program will keep track of encounter statistics.
 
-**Demo Video:** https://cdn.discordapp.com/attachments/755635697737531544/822487995407532032/StrongSpawn.mp4
+[Demo Video.mp4](https://cdn.discordapp.com/attachments/755635697737531544/822487995407532032/StrongSpawn.mp4)
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-StrongSpawn.jpg" width="800">
 
@@ -32,7 +32,7 @@ This program will automatically hunt for a shiny strong spawn and automatically 
 
 **Run Program Instructions:**
 - The game must be closed.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 **Recommended for Performance:**
 - Have the Shiny Charm. This triples the chance to find a shiny.
@@ -43,7 +43,7 @@ When a shiny is found, the program will save a video of the encounter.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 There is no option to search only for a square shiny. Nearly all shinies are square and only 15/65536 are star. Therefore it is infeasible to hunt for star shiny.
 
