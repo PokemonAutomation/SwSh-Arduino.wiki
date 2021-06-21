@@ -8,7 +8,7 @@ Use Cases:
 
 This program is not restricted to raids that can be OHKO'ed. By adjusting the appropriate timings, it can be used to farm any raid that can be finished in one turn. For example, 3-star Delibird can be one-turned using a team of Zacians for a faster method of farming Dynite Ore.
 
-Demo Video: https://cdn.discordapp.com/attachments/755635697737531544/814164114305581106/Candy_Farmer.mov
+[Demo Video.mov](https://cdn.discordapp.com/attachments/755635697737531544/814164114305581106/Candy_Farmer.mov)
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/CandyFarmer.png" height="600">
 
@@ -28,7 +28,7 @@ Demo Video: https://cdn.discordapp.com/attachments/755635697737531544/8141641143
 - Raiding Switches: You are in the overworld and safe from being attacked.
 - Raiding Switches: There is nothing in front of you that can be interacted with.
 - All Switches: Whoever attacks first must be able to one-hit-KO (OHKO) the Pokémon.
-- All Switches: Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- All Switches: Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 Additional Recommendations:
 - Avoid using any Pokémon that have activating abilities. This adds delay and may require adjusting the default timings.
@@ -42,7 +42,7 @@ Most of the options are self-explanatory timings which we won't cover. The progr
 
 Set to false if the host is saved on the Pokémon that is to be farmed. If the host is softlocked (using the backup save method), set this to true.
 
-See [AutoHost-Rolling](../NativePrograms/AutoHost-Rolling.md) for more details on backup softlocks.
+See [AutoHost-Rolling](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-AutoHost-Rolling) for more details on backup softlocks.
 
 ### Raid Start to Attack Delay:
 
