@@ -4,7 +4,7 @@
 
 Struggling trying to decide where to start and what to buy? Use this page to aid your decision making process.
 
-# What type of Switch do you have?
+# (1) What type of Switch do you have?
 
 | [Switch Lite](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#switch-lite) | [Switch](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#switch) |
 | --- | --- |
@@ -28,7 +28,7 @@ Struggling trying to decide where to start and what to buy? Use this page to aid
 
 ***
 
-# What type of microcontroller should I get??
+# (2) What type of microcontroller should I get??
 
 | [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#teensy) | [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#promicro) |
 | --- | --- |
