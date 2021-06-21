@@ -1,6 +1,6 @@
 # Shiny Hunt Autonomous - Regigigas2
 
-This is the autonomous version of [ShinyHuntUnattended-Regigigas2](../NativePrograms/ShinyHuntUnattended-Regigigas2.md).
+This is the autonomous version of [ShinyHuntUnattended-Regigigas2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regigigas2).
 
 This program will automatically hunt for Regigigas and automatically stop on a shiny. It fully utilizes video feedback and has these advantages over the unattended version of this program:
 - No calibration is needed. This program will detect a shiny from its animation.
@@ -11,7 +11,7 @@ This program will automatically hunt for Regigigas and automatically stop on a s
 - This program will keep track of encounter statistics.
 - This program will detect error situations and automatically reset the game.
 
-**Demo Video:** https://cdn.discordapp.com/attachments/755635697737531544/822702343606632458/2021-03-20_00-22-46.mp4
+[Demo Video:.mov](https://cdn.discordapp.com/attachments/755635697737531544/822702343606632458/2021-03-20_00-22-46.mp4)
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regigigas2.jpg" width="800">
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regigigas2-Square.jpg" width="800">
@@ -28,7 +28,7 @@ This program will automatically hunt for Regigigas and automatically stop on a s
 - You must be saved in front of the Regigigas den.
 - The `REVERSAL_PP` parameter must be set to no more than the amount of PP of your second move.
 - You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 **Recommended for Performance:**
 - Battle animations are off.
@@ -50,7 +50,7 @@ Here is an example of a lead Pokémon that is properly setup to guarantee a OHKO
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Go Home when Done:
 
