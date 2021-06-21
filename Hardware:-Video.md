@@ -9,7 +9,7 @@ The video capture hardware is separate from the device controller emulation. The
 **Required Hardware:**
 
 1. A video capture card. (**Choose one based on your needs**) 
-   1. Capture Card w/o TV output (Budget buy) ([example](https://www.amazon.com/IPXOZO-Streaming-Teaching-Conference-Broadcasting/dp/B08YXJ9HSK/ref=sr_1_5?dchild=1&keywords=capture+card&nav_sdd=aps&pd_rd_r=e4547425-9858-48a7-b5f9-8fb75a0fbc3c&pd_rd_w=nUE8U&pd_rd_wg=KuMUY&pf_rd_p=04238f10-283f-4984-9ede-1a6d0468e860&pf_rd_r=AA4EQT5FNAJQ71VBW7CZ&qid=1624238705&refinements=p_36%3A1253503011&s=electronics&sr=1-5))
+   1. Capture Card w/o TV output (Budget buy) ([example](https://www.amazon.com/dp/B08YXJ9HSK))
    > The cheapest ones can be less than $10. However, they have no TV output, are limited to USB 2.0 bandwidth, and may have video quality issues.
    2. Loop-Out Card (Good middle ground, but expensive) 
    > if you want a tolerable video quality you'll want one that uses USB 3.0.
