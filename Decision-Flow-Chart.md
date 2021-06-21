@@ -2,7 +2,7 @@ Struggling trying to decide where to start and what to buy? Use this page to aid
 
 # What type of Switch do you have?
 
-| [Switch Lite](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/_new#switch-lite) | [Switch](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#switch) |
+| [Switch Lite](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#switch-lite) | [Switch](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#switch) |
 | --- | --- |
 
 ## Switch Lite
