@@ -75,7 +75,7 @@ Common serial connection errors are:
 Common video capture errors are:
 - The capture card is in use by another program.
 - The capture card is not receiving enough power over the USB connection.
-- There are multiple capture cards connected to the same physical USB port on the computer (by means of a hub). (see multiple capture cards)
+- There are multiple capture cards connected to the same physical USB port on the computer (by means of a hub). (see [multiple capture cards](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Serial#multiple-switch-considerations))
 
 
 ## Step 7: Setup sound.
