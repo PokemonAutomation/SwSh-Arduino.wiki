@@ -30,12 +30,12 @@ Struggling trying to decide where to start and what to buy? Use this page to aid
 
 # (2) What type of microcontroller should I get??
 
-Select which column best exemplifies your experiences.
+Select which column best exemplifies your experience.
 
 | [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#teensy) | [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#promicro) |
 | --- | --- |
 | For beginners | Experienced users |
-| Easy to add programs to | I want to automate multiple switches, cheaply |
+| I want to easily add programs| I want to automate multiple switches, cheaply |
 | I'm not experienced with electronics | I know my way around electronics |
 
 ## Teensy
