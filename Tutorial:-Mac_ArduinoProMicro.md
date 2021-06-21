@@ -11,8 +11,8 @@ At this time, the HexGenerator program on Windows is not yet available for Mac o
 ## Step 1: Acquire the Hardware
 
 Follow the hardware guide for the "Basic Hardware" section:
-- [Pro Micro](Hardware-ProMicro.md)
-- [Arduino Uno R3](Hardware-ArduinoUnoR3.md)
+- [Pro Micro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ProMicro)
+- [Arduino Uno R3](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ArduinoUnoR3)
 
 ## Step 2: Install Homebrew and AVR
 
