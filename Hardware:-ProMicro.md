@@ -1,3 +1,7 @@
+# **WIKI UNDER CONSTRUCTION**
+
+***
+
 # Hardware - Pro Micro
 
 **Difficulty Level: Hard**
