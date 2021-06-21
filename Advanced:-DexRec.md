@@ -4,7 +4,7 @@
 
 # Dex Rec Finder
 
-Find a specific Pokédex Recommendation (Dex Rec). The purpose of dex recs is to increase the encounter odds of a particular Pokémon that you are trying to hunt. This program is typically used in combination with the [fishing](ShinyHuntAutonomous-Fishing.md) and [overworld](ShinyHuntAutonomous-Overworld.md) encounter bots.
+Find a specific Pokédex Recommendation (Dex Rec). The purpose of dex recs is to increase the encounter odds of a particular Pokémon that you are trying to hunt. This program is typically used in combination with the [fishing](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-Fishing) and [overworld](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-Overworld) encounter bots.
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/DexRecFinder.png" width="800">
 
@@ -22,7 +22,7 @@ Find a specific Pokédex Recommendation (Dex Rec). The purpose of dex recs is to
 - The VS (Y-COMM) glitch must be active.
 - Your cursor in your menu must be over the Pokédex.
 - You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 The program will repeatedly date-skip and view the Pokédex. Once you find what you want, you need to stop the program manually. It currently does not stop on its own.
 
