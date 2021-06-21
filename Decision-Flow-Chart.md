@@ -2,7 +2,7 @@
 
 ***
 
-Struggling trying to decide where to start and what to buy? Use this page to aid your decision making process.
+Struggling trying to decide where to start and what to buy? Use this page to aid your decision making process. This page is to be used by following the headlines in order (1, 2, 3).
 
 # (1) What type of Switch do you have?
 
@@ -73,15 +73,18 @@ Select which column best exemplifies your experiences.
 
 ## Basic Programs
 
-Here is a list of all [Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic)
-
+Review the list of the [Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic) for an idea of what you can do
 Basic programs start things off simply. All that's required is the microcontroller and adapter. Here you can build your knowledge base of how to use the programs before jumping into the Advanced Programs.
+
+Review the list of the [Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic) for an idea of what you can do.
+
+**No extra equipment is required! Your tutorial stops here.**
 
 ## Advanced Programs
 
-Here is a list of all [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced)
-
 Advanced programs take a decent amount of setup and required additional hardware. We recommend people utilize these programs after getting familiar with the Basic Programs. If you are wanting your computer to automatically recognize a shiny, instead of manually calibrating it, this is the setup for you.
+
+Here is a list of the [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced) for an idea of what you can do.
 
 **Buy the following additional components for Advanced Programs**
 1. Serial Board (**Pick one**)
@@ -103,3 +106,5 @@ Advanced programs take a decent amount of setup and required additional hardware
 ***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
 
 > There are many ways to set this up with varying cost and difficulty. Here we will present some simple options that do not require soldering. If you are experienced with electronics, feel free to do your own thing.
+
+**You've got all the parts! Your tutorial stops here.**
