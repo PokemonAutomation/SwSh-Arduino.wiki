@@ -6,7 +6,7 @@ This program will shiny hunt fishing encounters. This program is new to the seri
 - When a shiny is encountered, this program will save a video of the encounter.
 - This program will keep track of encounter statistics.
 
-**Demo Video:** https://cdn.discordapp.com/attachments/755635697737531544/823709108150075412/2021-03-22_19-04-14.mp4
+[Demo Video,mov](https://cdn.discordapp.com/attachments/755635697737531544/823709108150075412/2021-03-22_19-04-14.mp4)
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Fishing.jpg" width="800">
 
@@ -20,7 +20,7 @@ This program will shiny hunt fishing encounters. This program is new to the seri
 - Your lead Pokémon must be able to run away. (faster or holding Smoke Ball)
 - Your lead Pokémon must not be shiny. (this will cause false positive detections)
 - You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 **Recommended for Performance:**
 - Have the Shiny Charm. This triples the chance to find a shiny.
@@ -32,7 +32,7 @@ When a shiny is found, the program will save a video of the encounter.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 There is no option to search only for a square shiny. Nearly all shinies are square and only 15/65536 are star. Therefore it is infeasible to hunt for star shiny.
 
