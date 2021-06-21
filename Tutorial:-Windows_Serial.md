@@ -75,7 +75,7 @@ Common serial connection errors are:
 Common video capture errors are:
 - The capture card is in use by another program.
 - The capture card is not receiving enough power over the USB connection.
-- There are multiple capture cards connected to the same physical USB port on the computer (by means of a hub). (see [multiple capture cards](#multiple-video-capture-cards-are-finicky))
+- There are multiple capture cards connected to the same physical USB port on the computer (by means of a hub). (see multiple capture cards)
 
 
 ## Step 7: Setup sound.
@@ -141,7 +141,7 @@ Since the SerialPrograms use a prebuilt PABotBase .hex binary, you don't actuall
 
 ### SerialPrograms can connect to the basic programs.
 
-This tutorial assumes that the device is running PABotBase. In reality AdvancedPrograms will work with any of the [basic programs](../ProgramList.md) running natively on the device provided that the protocol versions are compatible.
+This tutorial assumes that the device is running PABotBase. In reality AdvancedPrograms will work with any of the [basic programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic) running natively on the device provided that the protocol versions are compatible.
 
 PABotBase is the only program that will accept commands over serial, so you will not be able to control the other programs. However, logging from the program will appear in the output window. Therefore SerialPrograms supercedes the DeviceLogger that was released in the native programs.
 
