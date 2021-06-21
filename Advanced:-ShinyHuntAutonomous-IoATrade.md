@@ -1,6 +1,6 @@
 # Shiny Hunt Autonomous - Isle of Armor Trade
 
-This is the autonomous version of [ShinyHuntUnattended-IoATrade](../NativePrograms/ShinyHuntUnattended-IoATrade.md).
+This is the autonomous version of [ShinyHuntUnattended-IoATrade](.https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-IoATrade).
 
 This program will automatically hunt for a shiny Regina trade and stop on a shiny. It fully utilizes video feedback and has these advantages over the unattended version of this program:
 - No calibration is needed. This program will detect a shiny from its shiny icon.
@@ -9,7 +9,7 @@ This program will automatically hunt for a shiny Regina trade and stop on a shin
 - This program will keep track of encounter statistics.
 - This program will automatically recover from errors by resetting the game.
 
-**Demo Video:** https://cdn.discordapp.com/attachments/755635697737531544/823274129292525638/2021-03-21_14-14-40.mp4
+[Demo Video.mov](https://cdn.discordapp.com/attachments/755635697737531544/823274129292525638/2021-03-21_14-14-40.mp4)
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-IoATrade.jpg" width="800">
 
@@ -26,13 +26,13 @@ This program will automatically hunt for a shiny Regina trade and stop on a shin
 - You must be standing in front of the lady who will do the trade.
 - You must be saved in the above position.
 - You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 When a shiny is found, the program will save a video of the encounter.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Go Home when Done:
 
