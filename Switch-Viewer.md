@@ -1,6 +1,6 @@
 # Switch Viewer
 
-The Switch Viewer is a multiple Switch version of the [Virtual Console](VirtualConsole.md).
+The Switch Viewer is a multiple Switch version of the [Virtual Console](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Virtual-Console).
 
 This program is useful for figuring out your serial-to-camera mappings when you have multiple Switches connected for a multi-Switch program.
 
