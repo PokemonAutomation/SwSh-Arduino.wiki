@@ -6,7 +6,7 @@
 
 Some programs that are timing sensitive will recommend or require that Switch be put into a stabilized state where it is less likely to jitter and drop button presses.
 
-This is most important to the day skippers, but it is also applicable to fault-intolerant programs like [MassRelease](../Programs/MassRelease.md) and [EggSuperCombined2](../Programs/EggSuperCombined2.md).
+This is most important to the day skippers, but it is also applicable to fault-intolerant programs like [MassRelease](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-MassRelease) and [EggSuperCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggSuperCombined2).
 
 To maximize program stability:
 
