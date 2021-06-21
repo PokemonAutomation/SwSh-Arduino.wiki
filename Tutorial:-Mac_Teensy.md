@@ -10,7 +10,8 @@ At this time, the HexGenerator program on Windows is not yet available for Mac o
 
 ## Step 1: Acquire the Hardware
 
-Follow the [hardware guide](Hardware-Teensy2.md) for the "Basic Hardware" section.
+Follow the hardware guide for the "Basic Hardware" section:
+- [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-Teensy)
 
 ## Step 2: Install Homebrew and AVR
 
