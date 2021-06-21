@@ -6,7 +6,7 @@
 
 Quickly and easily add friend codes. Copy paste friend codes to the program and let it enter them for you.
 
-Demo Video: https://cdn.discordapp.com/attachments/755635697737531544/810360426784227348/FriendCodeAdder.mov
+[Demo Video](https://cdn.discordapp.com/attachments/755635697737531544/810360426784227348/FriendCodeAdder.mov)
 
 ## Instructions
 
@@ -18,8 +18,8 @@ Demo Video: https://cdn.discordapp.com/attachments/755635697737531544/8103604267
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/FriendCodeAdder-1.png" height="600">
 
-3. Select the [user slot](../Appendix/UserSlotNumber.md) for the user you wish to add the friend codes to.
-4. Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md). (also see below)
+3. Select the [user slot](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UserSlotNumber) for the user you wish to add the friend codes to.
+4. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu). (also see below)
 
 Note that this program will break if the Switch is in local connection when it enters the user profile. This will happen if the game is running and is in the overworld (where Y-COMM is accessible). If this is the case, you do actually need to start in the grip menu because that forces the Switch out of local connection mode. Therefore, unlike the other serial programs, you cannot take the shortcut of starting this program in the Switch Home or inside a game.
 
