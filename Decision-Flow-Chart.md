@@ -33,7 +33,8 @@ Struggling trying to decide where to start and what to buy? Use this page to aid
 | [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#teensy) | [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart#promicro) |
 | --- | --- |
 | For beginners | Experienced users |
-|   | Or users with multiple switches to automate |
+| Easy to add programs to | I want to automate multiple switches, cheaply |
+| I'm not experienced with electronics | I know my way around electronics |
 
 ## Teensy
 
