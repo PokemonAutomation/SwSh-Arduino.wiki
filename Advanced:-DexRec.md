@@ -1,3 +1,7 @@
+# **WIKI UNDER CONSTRUCTION**
+
+***
+
 # Dex Rec Finder
 
 Find a specific Pokédex Recommendation (Dex Rec). The purpose of dex recs is to increase the encounter odds of a particular Pokémon that you are trying to hunt. This program is typically used in combination with the [fishing](ShinyHuntAutonomous-Fishing.md) and [overworld](ShinyHuntAutonomous-Overworld.md) encounter bots.
