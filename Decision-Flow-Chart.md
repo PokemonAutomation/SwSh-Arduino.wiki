@@ -48,7 +48,7 @@ Teensy has 2 flavors: 2.0 and 2.0++ (**Choose one**)
    2. [Teensy++ 2.0](https://www.pjrc.com/store/teensypp.html) 
       1. More powerful and expensive than the Teensy 2.0
 
-Here is the starting tutorial for the [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy)
+Here is the installation tutorial for the [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy). You can review this after you've completed the end of this tutorial.
 
 ## ProMicro
 
@@ -57,7 +57,7 @@ This board is significantly harder to use than the Teensys. But is cheap in bulk
 
 Link to buying the [Pro Micro Board](https://www.amazon.com/gp/product/B08BJNV1J3)
 
-Here is the starting tutorial for the [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro)
+Here is the installation tutorial for the [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro). You can review this after you've completed the end of this tutorial.
 
 ***
 
