@@ -63,6 +63,20 @@ If everything worked correctly, it should look like this. Note that you will not
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/serial-programs-setup.png">
 
+**Interpreting the "Serial Port" Text**
+1. Red "Not connected" - Cannot open port, or check wires, and drivers
+2. Orange "Connecting" - Connected to port, but no response from device
+   1. Check wires
+3. "Incompatible Version" - Flash your device with the newest PABotBase hex
+
+Output Window (Log):
+1. Spamming of "RESET" messages with nothing else
+   1. Check your wires
+2. Spams of invalid length and CRC errors.
+   1. Check your wires.
+   2. Make sure you don't have a PLxxx UART Controller (If you do, you need to buy a CP21xx UART)
+
+
 **Troubleshooting:**
 
 If nothing shows up for Serial Port or Camera, then there is something wrong with your setup.
