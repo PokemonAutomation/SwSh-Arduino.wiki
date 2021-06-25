@@ -2,7 +2,15 @@
 
 ***
 
-## Basic Programs
+## How to setup the Hardware
+
+Depending on what micro-controller you bought, the setup will be slightly different.
+
+If you bought a Teensy2.0 or Teensy2.0++, your next step is [here]()
+
+If you bought a ProMicro, your next step is [here]()
+
+## What do Basic Programs do?
 
 Basic programs have no computer control and no feedback. These programs are completely blind and cannot see the video or hear any sounds.
 
@@ -18,10 +26,3 @@ The list of programs that can be run with the basic setup [is here](https://gith
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/NativePrograms/images/DateSpam-LotoFarmer.png" width="800">
 
-## How to setup the Hardware
-
-Depending on what micro-controller you bought, the setup will be slightly different.
-
-If you bought a Teensy2.0 or Teensy2.0++, your next step is [here]()
-
-If you bought a ProMicro, your next step is [here]()
