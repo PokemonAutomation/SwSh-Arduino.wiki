@@ -46,6 +46,10 @@ The basic Teensy hardware setup will look something like this:
 
 * If you intend to change programs very often and will be running the Switch next to a computer, then you will want a USB switch. ([example](https://www.amazon.com/gp/product/B006Z0Q2SI)) These are like USB-only KVM switches. In fact a regular KVM switch will also work. With this, you no longer have to constantly plug/unplug USBs which will eventually wear them down.
 
+### YOU ARE DONE WITH BASIC HARDWARE; RETURN TO THE BASIC HARDWARE TUTORIAL [HERE](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy)
+
+***
+
 # Advanced Hardware:
 
 To use any of the serial or feedback programs, you will need additional hardware.
