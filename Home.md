@@ -14,7 +14,7 @@ That's okay! We've made a handy [flow-chart](https://github.com/PokemonAutomatio
 
 ## Getting Started!
 
-To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required. Linked items below are to demo videos. 
+To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required. Linked programs below are to demo videos. 
 
    > We recommend starting with Basic hardware if you are not experienced with micro-controllers
 
