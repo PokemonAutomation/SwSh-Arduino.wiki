@@ -8,6 +8,12 @@ New to Pokémon automation? This is what this guide is for!
 
 This wiki will walk you through the entire process of automating your game. This includes everything from what hardware to purchase, to setting it all up, to running them on your Switch.
 
+### I don't want to read, I want to automate! 😄 
+
+We've made a handy [flow-chart](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart) to help here! Follow the instructions in the hyperlink and it will cover what all you need to buy.
+
+## Getting Started!
+
 To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required. Linked items below are to demo videos. 
 
 **Choose Your Automation Level**
@@ -56,10 +62,6 @@ For Basic Hardware start here: [here](https://github.com/PokemonAutomation/SwSh-
 
 For Advanced Hardware start here: [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)
 
-***
-## Help! I can't decide
-
-We've made a handy [flow-chart](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart) to help here!
 
 *** 
 
