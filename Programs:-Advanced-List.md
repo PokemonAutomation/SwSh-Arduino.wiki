@@ -18,26 +18,26 @@ In addition to the programs listed under here, nearly all the [basic programs](h
 - [**Friend Search Disconnect**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-FriendSearchDisconnect) - Disconnect from the internet with friend-search. Useful for activating Y-COMM glitch from a computer.
 
 **New Programs:**
-- [**Purple Beam Finder**](SerialPrograms/PurpleBeamFinder.md) - Smart version of [BeamReset](NativePrograms/BeamReset.md) that automatically stops and notifies you on a purple beam.
-- [**Dex Rec Finder**](SerialPrograms/DexRecFinder.md) - Find a specific Pokédex recommendation to increase the encounter odds of the Pokémon that you are hunting.
-- [**Stats Reset (private beta)**](SerialPrograms/StatsReset.md) - Reset gift Pokémon for desired stats.
-- [**Raid Item Farmer (OHKO)**](SerialPrograms/RaidItemFarmerOHKO.md) - Also known as the "Candy Farmer". Self-host a max raid for items. The raid must be cleared in one hit.
+- [**Purple Beam Finder**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-PurpleBeamFinder) - Smart version of [BeamReset](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-BeamReset) that automatically stops and notifies you on a purple beam.
+- [**Dex Rec Finder**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-DexRec) - Find a specific Pokédex recommendation to increase the encounter odds of the Pokémon that you are hunting.
+- [**Stats Reset (private beta)**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-StatsReset) - Reset gift Pokémon for desired stats.
+- [**Raid Item Farmer (OHKO)**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-RaidItemFarmerOHKO) - Also known as the "Candy Farmer". Self-host a max raid for items. The raid must be cleared in one hit.
 
 **Auto-Host Enhancements:**
-- [**AutoHost-Rolling**](NativePrograms/AutoHost-Rolling.md)
-- [**AutoHost-MultiGame**](NativePrograms/AutoHost-MultiGame.md)
+- [**AutoHost-Rolling**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-AutoHost-Rolling)
+- [**AutoHost-MultiGame**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-AutoHost-MultiGame)
 
 > Both of the basic auto-hosts can utilize feedback to:
 > 1. Start raids early when the lobby is full and everyone is ready.
 > 2. Wait for anyone who hasn't readied up by the start time.
 
 **Autonomous Shiny Hunting:** Automatically detects shinies from the animation.
-- [**Shiny Hunt Autonomous - Regi**](SerialPrograms/ShinyHuntAutonomous-Regi.md)
-- [**Shiny Hunt Autonomous - Swords of Justice**](SerialPrograms/ShinyHuntAutonomous-SwordsOfJustice.md)
-- [**Shiny Hunt Autonomous - Strong Spawn**](SerialPrograms/ShinyHuntAutonomous-StrongSpawn.md)
-- [**Shiny Hunt Autonomous - Regigigas2**](SerialPrograms/ShinyHuntAutonomous-Regigigas2.md)
-- [**Shiny Hunt Autonomous - IoA Trade**](SerialPrograms/ShinyHuntAutonomous-IoATrade.md)
-- [**Shiny Hunt Autonomous - Berry Tree**](SerialPrograms/ShinyHuntAutonomous-BerryTree.md)
-- [**Shiny Hunt Autonomous - Whistling**](SerialPrograms/ShinyHuntAutonomous-Whistling.md)
-- [**Shiny Hunt Autonomous - Fishing**](SerialPrograms/ShinyHuntAutonomous-Fishing.md)
-- [**Shiny Hunt Autonomous - Overworld**](SerialPrograms/ShinyHuntAutonomous-Overworld.md)
+- [**Shiny Hunt Autonomous - Regi**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-Regi)
+- [**Shiny Hunt Autonomous - Swords of Justice**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-SwordsOfJustice)
+- [**Shiny Hunt Autonomous - Strong Spawn**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-StrongSpawn)
+- [**Shiny Hunt Autonomous - Regigigas2**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-Regigigas2)
+- [**Shiny Hunt Autonomous - IoA Trade**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-IoATrade)
+- [**Shiny Hunt Autonomous - Berry Tree**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-BerryTree)
+- [**Shiny Hunt Autonomous - Whistling**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-Whistling)
+- [**Shiny Hunt Autonomous - Fishing**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-Fishing)
+- [**Shiny Hunt Autonomous - Overworld**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-Overworld)
