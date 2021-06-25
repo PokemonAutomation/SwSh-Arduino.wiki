@@ -58,9 +58,9 @@ To get started, consider a program(s) from the list you would like to use. List 
 | TradeBot |   |
 | TurboA |   |
 
-For Basic Hardware start here: [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)
+For Basic Program pages go [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic-List)
 
-For Advanced Hardware start here: [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)
+For Advanced Program pages go here: [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced-List)
 
 
 *** 
