@@ -52,7 +52,7 @@ The basic Teensy hardware setup will look something like this:
 
 # Advanced Hardware:
 
-To use any of the serial or feedback programs, you will need additional hardware.
+To use any of the advanced programs, you will need additional hardware.
 
 **Buy the following additional components:**
 1. Serial Board (**Pick one**)
