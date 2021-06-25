@@ -17,3 +17,11 @@ The hardware required for basic programs is the simplest. You need the following
 The list of programs that can be run with the basic setup [is here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic-List).
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/NativePrograms/images/DateSpam-LotoFarmer.png" width="800">
+
+## How to setup the Hardware
+
+Depending on what micro-controller you bought, the setup will be slightly different.
+
+If you bought a Teensy2.0 or Teensy2.0++, your next step is [here]()
+
+If you bought a ProMicro, your next step is [here]()
