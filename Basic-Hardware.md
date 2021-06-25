@@ -6,9 +6,10 @@
 
 Depending on what micro-controller you bought, the setup will be slightly different.
 
-If you bought a Teensy2.0 or Teensy2.0++, your next step is [here]()
-
-If you bought a ProMicro, your next step is [here]()
+| Teensy2.0 | ProMicro |
+| --- | --- |
+| [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy) | [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro) |
+| [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_Teensy) | [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_ArduinoProMicro) |
 
 ## What do Basic Programs do?
 
