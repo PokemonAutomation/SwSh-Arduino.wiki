@@ -26,7 +26,7 @@ Basic programs run natively on the device/microcontroller. They do not connect t
 - [**ShinyHunt-Regi**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHunt-Regi) - Hunt for shiny Regi golem legendaries.
 - [**ShinyHunt-SwordsOfJustice**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHunt-SwordsOfJustice) - Hunt for shiny Swords of Justice legendaries.
 - [**ShinyHuntUnattended-Regi**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regi) - Hunt for shiny Regis. Stop when a shiny is found.
-- [**ShinyHuntUnattended-SwordsOfJustice**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-SwordsOfJustice) - Hunt for shiny SOJs. Stop when a shiny is found.
+- [**ShinyHuntUnattended-SwordsOfJustice**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHunt-SwordsOfJustice) - Hunt for shiny SOJs. Stop when a shiny is found.
 - [**ShinyHuntUnattended-StrongSpawn**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-StrongSpawn) - Hunt for shiny strong spawns. Stop when a shiny is found.
 - [**ShinyHuntUnattended-Regigigas**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regigigas) - Hunt for shiny Regigigas. Stop when a shiny is found.
 - [**ShinyHuntUnattended-Regigigas2**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regigigas2) - A new version of the Regigigas program that is faster.
@@ -54,9 +54,9 @@ Basic programs run natively on the device/microcontroller. They do not connect t
 
 **The Forbidden Programs:**
 - [**FastCodeEntry**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-FastCodeEntry) - Force your way into raids by entering 8-digit codes in under 1 second.
-- [**GodEggItemDupe**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-GodEggItemDupe) - Mass duplicate items with the God Egg.
+- [**GodEggItemDupe**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-GodEggDupe) - Mass duplicate items with the God Egg.
 
 **Other:**
-- [**PABotBase**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-PABotBase) - The base program used by the serial programs in the next section.
+- [**PABotBase**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/PABotBase) - The base program used by the serial programs in the next section.
 
 
