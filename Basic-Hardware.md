@@ -2,7 +2,7 @@
 
 ***
 
-## Basic Programs - INFO
+## Basic Programs
 
 Basic programs have no computer control and no feedback. These programs are completely blind and cannot see the video or hear any sounds.
 
