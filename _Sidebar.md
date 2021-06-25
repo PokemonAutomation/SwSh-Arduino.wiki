@@ -27,8 +27,8 @@ Hardware Tutorials
 
 ---
 Example Hardware Setups
-- Teensy
-- ProMicro
+- [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware-Example:-Teensy)
+- [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware-Example:-ProMicro)
 - [Legacy - UnoR3](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware-Example:-ArduinoUnoR3)
 
 ---
