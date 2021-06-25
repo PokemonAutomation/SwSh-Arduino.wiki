@@ -20,7 +20,7 @@ Depending on what micro-controller you bought and your OS; the setup will be sli
 | --- | --- |
 | [Tutorial](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Serial) | _Not Supported_ |
 
-## Advanced Programs
+## What do Advanced Programs do?
 
 Adding serial connectivity between the device and a computer is the next level of automation. This allows your computer to control your device and therefore your Switch. Serial programs run on the computer with the device acting as a proxy.
 
