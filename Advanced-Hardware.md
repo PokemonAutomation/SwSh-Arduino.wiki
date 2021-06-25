@@ -2,14 +2,22 @@
 
 ***
 
-## How to setup the Hardware
+## Setup the Hardware from Scratch
 
 Depending on what micro-controller you bought and your OS; the setup will be slightly different.
+> This tutorial assumes you _have not_ used the micro-controller below.
+> **If you already have set up your micro-controller, proceed to the next headline.
 
 | Teensy2.0 |   | ProMicro |
 | --- | --- | --- |
 | [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy) |   | [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro) |
 | [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_Teensy) |   | [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_ArduinoProMicro) |
+
+## Setup the Hardware for Advanced Programs
+
+| Windows | Mac OS |
+| --- | --- |
+| [Tutorial](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Serial) | _Not Supported_ |
 
 ## Advanced Programs
 
