@@ -14,6 +14,6 @@ The hardware required for basic programs is the simplest. You need the following
    - Mini-USB male to USB-A male cable or adapter ([example](https://www.amazon.com/gp/product/B07QJTX59H/))
    - A USB hub or portable dock if using a Switch Lite ([example](https://www.amazon.com/gp/product/B07JK9DFKH))
 
-The list of programs that can be run with the basic setup [is here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic).
+The list of programs that can be run with the basic setup [is here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic-List).
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/NativePrograms/images/DateSpam-LotoFarmer.png" width="800">
