@@ -9,13 +9,13 @@ Advanced programs run on a computer which controls the device/microcontroller ov
 In addition to the programs listed under here, nearly all the [basic programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic) are also available over serial. They will be omitted for brevity.
 
 **Virtual Consoles:**
-- [**Virtual Console**](SerialPrograms/VirtualConsole.md) - Play your Switch on your computer. Also displays logging information for native programs.
-- [**Switch Viewer**](SerialPrograms/SwitchViewer.md) - A multi-Switch version of the Virtual Console. Use this to figure out your serial/camera mappings.
+- [**Virtual Console**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Virtual-Console) - Play your Switch on your computer. Also displays logging information for native programs.
+- [**Switch Viewer**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Switch-Viewer) - A multi-Switch version of the Virtual Console. Use this to figure out your serial/camera mappings.
 
 **Quality of Life Macros:**
-- [**Prevent Sleep**](SerialPrograms/PreventSleep.md) - Press B every 15 seconds to keep the Switch from sleeping. Useful for remote access.
-- [**Friend Code Adder**](SerialPrograms/FriendCodeAdder.md) - Easily add friend codes. Just copy-paste into the textbox!
-- [**Friend Search Disconnect**](SerialPrograms/FriendSearchDisconnect.md) - Disconnect from the internet with friend-search. Useful for activating Y-COMM glitch from a computer.
+- [**Prevent Sleep**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-PreventSleep) - Press B every 15 seconds to keep the Switch from sleeping. Useful for remote access.
+- [**Friend Code Adder**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-FriendCodeAdder) - Easily add friend codes. Just copy-paste into the textbox!
+- [**Friend Search Disconnect**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-FriendSearchDisconnect) - Disconnect from the internet with friend-search. Useful for activating Y-COMM glitch from a computer.
 
 **New Programs:**
 - [**Purple Beam Finder**](SerialPrograms/PurpleBeamFinder.md) - Smart version of [BeamReset](NativePrograms/BeamReset.md) that automatically stops and notifies you on a purple beam.
