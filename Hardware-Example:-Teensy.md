@@ -1,4 +1,4 @@
-# Hardware Assembly: 
+# Teensy Hardware Assembly: 
 
 Here are the two options covered in this tutorial:
 - [**Option 1:** UART Cable + Mini-Grabber Cables](#option-1-uart-cable--mini-grabber-cables)
