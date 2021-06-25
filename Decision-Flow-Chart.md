@@ -74,18 +74,17 @@ Select which column best exemplifies your experiences.
 
 ## Basic Programs
 
-Review the list of the [Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic) for an idea of what you can do
 Basic programs start things off simply. All that's required is the microcontroller and adapter. Here you can build your knowledge base of how to use the programs before jumping into the Advanced Programs.
 
-Review the list of the [Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic) for an idea of what you can do.
+Review the list of the [Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic-List) for an idea of what you can do.
 
-### **No extra equipment is required! Your tutorial stops here.**
+### **No extra equipment is required! This tutorial stops here. Continue [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)**
 
 ## Advanced Programs
 
 Advanced programs take a decent amount of setup and required additional hardware. We recommend people utilize these programs after getting familiar with the Basic Programs. If you are wanting your computer to automatically recognize a shiny, instead of manually calibrating it, this is the setup for you.
 
-Here is a list of the [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced) for an idea of what you can do.
+Here is a list of the [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced-List) for an idea of what you can do.
 
 **Buy the following additional components for Advanced Programs**
 1. Serial Board (**Pick one**)
@@ -108,4 +107,4 @@ Here is a list of the [Advanced Programs](https://github.com/PokemonAutomation/S
 
 > There are many ways to set this up with varying cost and difficulty. Here we will present some simple options that do not require soldering. If you are experienced with electronics, feel free to do your own thing.
 
-### **You've got all the parts! Your tutorial stops here.**
+### **You've got all the parts! This tutorial stops here. Continue [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)**
