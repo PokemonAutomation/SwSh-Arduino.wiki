@@ -57,6 +57,11 @@ For Basic Hardware start here: [here](https://github.com/PokemonAutomation/SwSh-
 For Advanced Hardware start here: [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)
 
 ***
+## Help! I can't decide
+
+We've made a handy [flow-chart](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart) to help here!
+
+*** 
 
 ## Want some background?
 
