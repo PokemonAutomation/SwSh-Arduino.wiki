@@ -16,6 +16,8 @@ That's okay! We've made a handy [flow-chart](https://github.com/PokemonAutomatio
 
 To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required. Linked items below are to demo videos. 
 
+   > We recommend starting with Basic hardware if you are not experienced with micro-controllers
+
 **Choose Your Automation Level**
 | **[Basic Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)** | **[Advanced Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)** |
 | --- | --- |
