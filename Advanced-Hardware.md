@@ -6,7 +6,8 @@
 
 Depending on what micro-controller you bought and your OS; the setup will be slightly different.
 > This tutorial assumes you _have not_ used the micro-controller below.
-> **If you already have set up your micro-controller, proceed to the next headline.
+> 
+> **If you already have set up your micro-controller, proceed to the next headline.**
 
 | Teensy2.0 |   | ProMicro |
 | --- | --- | --- |
