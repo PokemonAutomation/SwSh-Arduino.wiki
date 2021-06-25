@@ -24,8 +24,8 @@ In addition to the programs listed under here, nearly all the [basic programs](h
 - [**Raid Item Farmer (OHKO)**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-RaidItemFarmerOHKO) - Also known as the "Candy Farmer". Self-host a max raid for items. The raid must be cleared in one hit.
 
 **Auto-Host Enhancements:**
-- [**AutoHost-Rolling**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-AutoHost-Rolling)
-- [**AutoHost-MultiGame**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-AutoHost-MultiGame)
+- [**AutoHost-Rolling**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-AutoHost-Rolling)
+- [**AutoHost-MultiGame**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-AutoHost-MultiGame)
 
 > Both of the basic auto-hosts can utilize feedback to:
 > 1. Start raids early when the lobby is full and everyone is ready.
