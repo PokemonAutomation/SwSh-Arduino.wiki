@@ -25,6 +25,7 @@ Hardware Tutorials
 - [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-Teensy)
 - [ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ProMicro)
 
+---
 Example Hardware Setups
 - Teensy
 - ProMicro
