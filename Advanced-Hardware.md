@@ -28,7 +28,7 @@ Since serial programs reside on the computer, they are less limited* by the memo
 
 > **For reasons involving latency, many of the "fast" programs cannot run reliably over a serial connection. These programs partially remain on the device. For this reason, PABotBase has a library of subroutines that handle these timing-sensitive operations. Unfortunately, this library is too large to fit onto the Arduino Uno R3. Therefore, the Arduino Uno R3 cannot run all the programs in our serial programs package even though the device is supposed to be just a proxy.*
 
-Serial connectivity will allow you to run the AdvancedPrograms package which has most of the basic programs as well as the [advanced programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced).
+Serial connectivity will allow you to run the AdvancedPrograms package which has most of the basic programs as well as the [advanced programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced-List).
 
 When combined with video capture, you can play your Switch on your computer and easily fire off programs with just a few clicks.
 
