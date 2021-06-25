@@ -8,7 +8,7 @@
    - [Teensy 2.0](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_Teensy)
    - [Arduino / ProMicro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_ArduinoProMicro)
 
-[Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic)
+[Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic-List)
 
 ---
 [Advanced Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)
@@ -16,9 +16,8 @@
    - [Hardware Setup](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Serial)
 - Mac OS
    - **Not supported currently**
-- Serial3
 
-[Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced)
+[Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced-List)
 
 ---
 Hardware Tutorials
