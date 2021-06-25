@@ -4,7 +4,7 @@
 
 ## How to setup the Hardware
 
-Depending on what micro-controller you bought, the setup will be slightly different.
+Depending on what micro-controller you bought and your OS; the setup will be slightly different.
 
 | Teensy2.0 | ProMicro |
 | --- | --- |
