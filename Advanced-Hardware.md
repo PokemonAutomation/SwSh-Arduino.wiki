@@ -2,6 +2,15 @@
 
 ***
 
+## How to setup the Hardware
+
+Depending on what micro-controller you bought and your OS; the setup will be slightly different.
+
+| Teensy2.0 |   | ProMicro |
+| --- | --- | --- |
+| [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy) |   | [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro) |
+| [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_Teensy) |   | [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_ArduinoProMicro) |
+
 ## Advanced Programs
 
 Adding serial connectivity between the device and a computer is the next level of automation. This allows your computer to control your device and therefore your Switch. Serial programs run on the computer with the device acting as a proxy.
