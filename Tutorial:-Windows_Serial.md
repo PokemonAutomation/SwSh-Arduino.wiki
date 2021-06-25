@@ -12,7 +12,7 @@ Setting up serial connection and video capture is the same regardless of what de
 
 ## Step 1: Acquire the Hardware
 
-Complete the "Advanced Hardware" section for your device.
+Complete the "Advanced Hardware" section for your device. (Open in a new tab.)
 
 - [Teensy 2.0 and Teensy++ 2.0](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-Teensy)
 - [Pro Micro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ProMicro)
