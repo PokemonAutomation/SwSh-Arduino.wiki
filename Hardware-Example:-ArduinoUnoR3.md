@@ -3,6 +3,15 @@
 
 ***
 
+### **We only support Arduino Uno R3 as a legacy item.**
+
+### **If you are new to automation and do not already have an Uno R3, please buy either a Teensy or ProMicro.**
+
+### ***(You have been warned.)***
+
+***
+# ProMicro Hardware Assembly: 
+
 ***Below are example setups***
 
 ## Example 1: UART Cable + Jumper Cables
