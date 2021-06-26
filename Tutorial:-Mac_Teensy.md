@@ -44,6 +44,7 @@ This step isn't needed for the TurboA example here, but is for nearly every othe
 
 1. Navigate into the `NativePrograms/PokemonSwSh` folder.
 2. Open `TurboA` with a text editor.
+> We recommend starting with "Turbo A"  as it is the simplest program. If you are able to get this running, it is easier to troubleshoot the other programs.
 
 Normally you will see a bunch of options that can configured. But TurboA has nothing.
 
