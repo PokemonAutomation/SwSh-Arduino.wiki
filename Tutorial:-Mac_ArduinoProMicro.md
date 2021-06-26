@@ -56,6 +56,7 @@ See the documentation for the respective program for a description of all the op
 Once you run the script, it will prompt you for:
 - The board type. Enter `ArduinoUnoR` `ProMicro` depending on your board.
 - Which program to compile and load. For this tutorial, enter `TurboA`.
+> We recommend starting with "Turbo A"  as it is the simplest program. If you are able to get this running, it is easier to troubleshoot the other programs.
 
 It will automatically build the program and flash it to your device.
 
