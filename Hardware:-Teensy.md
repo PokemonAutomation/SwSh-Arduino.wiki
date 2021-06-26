@@ -21,7 +21,7 @@ There are 2 levels of hardware setups here. How far you get into this tutorial w
    2. [Teensy++ 2.0](https://www.pjrc.com/store/teensypp.html) 
       1. More powerful and expensive than the Teensy 2.0
 
-2. Mini-USB male to USB-A male cable or adapter. (~~[example 0](https://www.amazon.com/Cmple-Pack-Male-5-Pin-Adapter/dp/B00A1PH0ZW)~~, [example 1](https://www.amazon.com/gp/product/B07QJTX59H/))
+2. Mini-USB male to USB-A male cable or adapter. ([example 0](https://www.amazon.com/Cmple-Pack-Male-5-Pin-Adapter/dp/B00A1PH0ZW), [example 1](https://www.amazon.com/gp/product/B07QJTX59H/))
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/teensy2.jpg" height="100"> <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/usb-a-to-usb-mini.jpg" height="100">
 
@@ -68,7 +68,7 @@ To use any of the advanced programs, you will need additional hardware.
        > Fairly easy to install. Ensure you are getting _hammer headers_, they will have a bulge on the short side to hold the pins in place
    3. Hammer Headers ([example](https://www.adafruit.com/product/2822))
        > Most difficult option! You will **need** to solder with this option. Please only pick it if you are comfortable soldering.
-3. Video capture card ([example](https://www.amazon.com/gp/product/B08FC3JCL5))
+3. Video capture card ([example](https://www.amazon.com/gp/product/B088HBRM7T))
 4. HDMI cable(s)
 
 ***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
