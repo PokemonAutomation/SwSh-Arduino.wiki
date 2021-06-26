@@ -65,7 +65,7 @@ To use any of the advanced programs, you will need additional hardware.
    2. CP210x board ([4 for $8](https://www.amazon.com/gp/product/B07T1XR9FT)) | ([2 for $8](https://www.amazon.com/gp/product/B07D6LLX19/)) | ([1 for $8](https://www.amazon.com/dp/B072K3Z3TL))
       >  If you are experienced (or confident), these are some cheaper alternatives which also work. These may require a trivial amount of extra wiring.
 2. Jumper Wires ([example](https://www.amazon.com/gp/product/B01EV47GI4/))
-3. Video capture card ([example](https://www.amazon.com/gp/product/B08FC3JCL5))
+3. Video capture card ([example](https://www.amazon.com/gp/product/B088HBRM7T))
 4. HDMI cable(s)
 
 ***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
