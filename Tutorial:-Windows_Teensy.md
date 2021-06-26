@@ -39,6 +39,7 @@ Once you have downloaded the package, unzip to somewhere you can access later.
 1. Open the package from previous section and double-click on `HexGenerator-Windows.cmd` to run it.
 2. In the "Board Type" drop-down, change it to "Teensy 2.0" or "Teensy++ 2.0" depending on which board you have.
 3. In the program list, click on "Turbo A".
+> We recommend starting with "Turbo A"  as it is the simplest program. If you are able to get this running, it is easier to troubleshoot the other programs.
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/tutorial-windows-teensy-0.png" height="400">
 
