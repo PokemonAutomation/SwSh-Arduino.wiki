@@ -78,7 +78,7 @@ Basic programs start things off simply. All that's required is the microcontroll
 
 Review the list of the [Basic Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic-List) for an idea of what you can do.
 
-### **No extra equipment is required! This tutorial stops here. Continue [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)**
+### **No extra equipment is required! The basic hardware tutorial stops here. Continue [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)**
 
 ## Advanced Programs
 
@@ -107,4 +107,4 @@ Here is a list of the [Advanced Programs](https://github.com/PokemonAutomation/S
 
 > There are many ways to set this up with varying cost and difficulty. Here we will present some simple options that do not require soldering. If you are experienced with electronics, feel free to do your own thing.
 
-### **You've got all the parts! This tutorial stops here. Continue [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)**
+### **You've got all the parts! The advanced hardware tutorial stops here. Continue [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)**
