@@ -1,5 +1,7 @@
 [Home](https://github.com/PokemonAutomation/SwSh-Arduino/wiki)
 ---
+[Flow Chart](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart)
+---
 [Basic Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)
 - Windows OS
    - [Teensy 2.0](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy)
