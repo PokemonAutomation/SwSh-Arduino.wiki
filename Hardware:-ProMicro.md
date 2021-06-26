@@ -65,7 +65,7 @@ To use any of the advanced programs, you will need additional hardware.
        > Fairly easy to install. Ensure you are getting _hammer headers_, they will have a bulge on the short side to hold the pins in place
    3. Hammer Headers ([example](https://www.adafruit.com/product/2822))
        > Most difficult option! You will **need** to solder with this option. Please only pick it if you are comfortable soldering.
-3. Video capture card ([example](https://www.amazon.com/gp/product/B08FC3JCL5))
+3. Video capture card ([example](https://www.amazon.com/gp/product/B088HBRM7T))
 4. HDMI cable(s)
 
 ***Important:** You will need a fairly powerful computer to handle serial programs with video feedback. For a single Switch with video feedback, we recommend a quad core computer no older than 2015. If you want to run 4 Switches all with feedback, we recommend a modern 8-core computer. The computer must also be running 64-bit Windows, though plan to extend support to other operating systems in the future.*
