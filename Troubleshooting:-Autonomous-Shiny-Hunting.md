@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 **Screenshot:** How long it took to take a screenshot of the video frame.
 
 **Menu Detection:** How long it took to decide whether the battle menu is there.
