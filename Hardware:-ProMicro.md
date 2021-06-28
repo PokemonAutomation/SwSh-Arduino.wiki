@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Hardware - Pro Micro
 
 **Difficulty Level: Hard**
@@ -37,9 +33,9 @@ The basic Pro Micro hardware setup will look like this:
 
 1. A USB hub or portable dock. ([example](https://www.amazon.com/gp/product/B07JK9DFKH))
 
-> The Switch Lite does not have a USB-A port. Therefore you need either an adapter or a hub to connect the Teensy. A charging hub or dock is required to simultaneously charge and use the Teensy.
+> The Switch Lite does not have a USB-A port. Therefore you need either an adapter or a hub to connect the ProMicro. A charging hub or dock is required to simultaneously charge and use the ProMicro.
 > 
-> Portable docks will work for the Switch Lite. It will just not be able to output video over the HDMI.
+> Portable docks will work for the Switch Lite, but will not be able to output video over the HDMI.
 
 **Optional Hardware:**
 
@@ -54,7 +50,7 @@ To use any of the advanced programs, you will need additional hardware.
 **Buy the following additional components:**
 1. Serial Board (**Pick one**)
    1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
-      >  ***Avoid the Prolifice (PLxxxx) controllers. Many of them are knock-offs that do not work.***
+      >  ***Avoid the Prolific (PLxxxx) controllers. Many of them are knock-offs that do not work.***
       >  The Adafruit UART cable is reliable and beginner-friendly, but it is also quite expensive.
    2. CP210x board ([4 for $8](https://www.amazon.com/gp/product/B07T1XR9FT)) | ([2 for $8](https://www.amazon.com/gp/product/B07D6LLX19/)) | ([1 for $8](https://www.amazon.com/dp/B072K3Z3TL))
       >  If you are experienced (or confident), these are some cheaper alternatives which also work. These may require a trivial amount of extra wiring.
