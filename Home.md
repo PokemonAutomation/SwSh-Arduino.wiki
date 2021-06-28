@@ -1,8 +1,4 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
-## Welcome to the Pokemon Automation wiki!
+## Welcome to the Pokémon Automation wiki!
 
 New to Pokémon automation? This is what this guide is for!
 
@@ -12,9 +8,15 @@ This wiki will walk you through the entire process of automating your game witho
 
 That's okay! We've made a handy [flow-chart](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart) to help here! Follow the instructions in the hyperlink and it will cover everything you need to buy.
 
+## What is Pokémon Automation?
+
+This project automates Pokémon Sword/Shield (and Nintendo Switch in general) using a microcontroller that emulates a wired pokken controller.
+But instead of a human pressing buttons, it is the microcontroller that is doing it - albeit electronically without moving parts.
+From here on down, we will call this microcontroller the "device".
+
 ## Getting Started!
 
-To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required. Linked programs below are to demo videos. 
+To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required (read left to right). Linked programs below are to demo videos. 
 
    > We recommend starting with Basic hardware if you are not experienced with micro-controllers
 
@@ -23,7 +25,7 @@ To get started, consider a program(s) from the list you would like to use. List 
 | --- | --- |
 | AutoHost- MultiGame | Dex Rec Finders |
 | AutoHost - Rolling | FriendCode Adder |
-| Ball Thower | FriendSearchDisconect |
+| Ball Thrower | FriendSearchDisconect |
 | Beam Reset | Pkmn Home Page Swap |
 | Clothing Buyer | Prevent Sleep |
 | Custom Program | Purple Beam Finder |
@@ -47,7 +49,7 @@ To get started, consider a program(s) from the list you would like to use. List 
 | GodEggDuplication |   |
 | GodEggItemDupe |   |
 | MassRelease |   |
-| MultiGameFossile |   |
+| MultiGameFossil |   |
 | PABotBase |   |
 | Hunt Regi |   |
 | Unattended IOA Trade |   |
@@ -62,16 +64,15 @@ To get started, consider a program(s) from the list you would like to use. List 
 
 For Basic Program pages go [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic-List)
 
-For Advanced Program pages go here: [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced-List)
+For Advanced Program pages go [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced-List)
 
 
 *** 
 
-## Want some background?
+## Want some additional background?
 
 This project automates Pokémon Sword/Shield (and Nintendo Switch in general) using a microcontroller that emulates a wired pokken controller.
 But instead of a human pressing buttons, it is the microcontroller that is doing it - albeit electronically without moving parts.
-From here on down, we will call this microcontroller the "device".
 
 There are many different devices that can be used for this purpose.
 The most common is the Arduino (the namesake of this project, although no longer recommended). Others that we support include the [Teensy](https://www.pjrc.com/teensy/) and the [Pro Micro](https://deskthority.net/wiki/Arduino_Pro_Micro).
