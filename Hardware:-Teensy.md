@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Hardware - Teensy 2.0 and Teensy++ 2.0
 
 This section covers the required hardware for users who have chosen Teensy 2.0 or Teensy++ 2.0.
@@ -21,7 +17,7 @@ There are 2 levels of hardware setups here. How far you get into this tutorial w
    2. [Teensy++ 2.0](https://www.pjrc.com/store/teensypp.html) 
       1. More powerful and expensive than the Teensy 2.0
 
-2. Mini-USB male to USB-A male cable or adapter. ([example 0](https://www.amazon.com/Cmple-Pack-Male-5-Pin-Adapter/dp/B00A1PH0ZW), [example 1](https://www.amazon.com/gp/product/B07QJTX59H/))
+2. Mini-USB male to USB-A male cable or adapter. ([example](https://www.amazon.com/gp/product/B07QJTX59H/))
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/teensy2.jpg" height="100"> <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/usb-a-to-usb-mini.jpg" height="100">
 
@@ -38,7 +34,7 @@ The basic Teensy hardware setup will look something like this:
 
 > The Switch Lite does not have a USB-A port. Therefore you need either an adapter or a hub to connect the Teensy. A charging hub or dock is required to simultaneously charge and use the Teensy.
 > 
-> Portable docks will work for the Switch Lite. It will just not be able to output video over the HDMI.
+> Portable docks will work for the Switch Lite, but will not be able to output video over the HDMI.
 
 **Optional Hardware:**
 
@@ -46,7 +42,7 @@ The basic Teensy hardware setup will look something like this:
 
 * If you intend to change programs very often and will be running the Switch next to a computer, then you will want a USB switch. ([example](https://www.amazon.com/gp/product/B006Z0Q2SI)) These are like USB-only KVM switches. In fact a regular KVM switch will also work. With this, you no longer have to constantly plug/unplug USBs which will eventually wear them down.
 
-### YOU ARE DONE WITH BASIC HARDWARE; RETURN TO THE BASIC HARDWARE TUTORIAL [HERE](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy)
+### YOU ARE DONE WITH BASIC HARDWARE; RETURN TO THE BASIC INSTALL TUTORIAL [HERE](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy)
 
 ***
 
@@ -57,7 +53,7 @@ To use any of the advanced programs, you will need additional hardware.
 **Buy the following additional components:**
 1. Serial Board (**Pick one**)
    1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
-      > ***Avoid the Prolifice (PLxxxx) controllers. Many of them are knock-offs that do not work.***
+      > ***Avoid the Prolific (PLxxxx) controllers. Many of them are knock-offs that do not work.***
       >  The Adafruit UART cable is reliable and beginner-friendly, but it is also quite expensive.
    2. CP210x board ([4 for $8](https://www.amazon.com/gp/product/B07T1XR9FT)) | ([2 for $8](https://www.amazon.com/gp/product/B07D6LLX19/)) | ([1 for $8](https://www.amazon.com/dp/B072K3Z3TL))
       >  If you are experienced (or confident), these are some cheaper alternatives which also work. These may require a trivial amount of extra wiring.
