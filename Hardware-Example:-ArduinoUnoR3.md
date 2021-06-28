@@ -1,8 +1,3 @@
-
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 ### **We only support Arduino Uno R3 as a legacy item.**
 
 ### **If you are new to automation and do not already have an Uno R3, please buy either a Teensy or ProMicro.**
