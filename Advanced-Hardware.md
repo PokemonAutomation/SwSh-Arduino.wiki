@@ -45,7 +45,7 @@ Full feedback extends serial connectivity with video recogition to produce progr
 Full feedback enables the most powerful programs that are available. For example:
 - [Automatic purple beam finding.](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-PurpleBeamFinder)
 - Autonomous shiny hunting with automatic shiny detection. (example: [Regigigas](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-ShinyHuntAutonomous-Regigigas2))
-- The [AutoMaxLair prototype](https://github.com/PokemonAutomation/AutoMaxLair).
+- [AutoMaxLair](https://github.com/PokemonAutomation/AutoMaxLair) - aka automated Dynamax Adventure.
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regigigas2.jpg" width="800">
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/automaxlair-prototype.jpg" height="400">
