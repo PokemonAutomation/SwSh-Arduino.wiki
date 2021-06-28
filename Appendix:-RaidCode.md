@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Raid Code
 
 This option is used by all the auto-hosts:
