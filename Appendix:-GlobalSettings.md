@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Global Settings
 
 This section covers all the common global settings in `FrameworkSettings.c` and `PokemonSettings.c`. There are many more advanced settings not documented here which you should not need to touch. They exist mainly for debugging purposes.
