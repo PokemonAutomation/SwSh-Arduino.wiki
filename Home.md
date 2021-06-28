@@ -6,11 +6,11 @@
 
 New to Pokémon automation? This is what this guide is for!
 
-This wiki will walk you through the entire process of automating your game. This includes everything from what hardware to purchase, to setting it all up, to running them on your Switch.
+This wiki will walk you through the entire process of automating your game without the use of any CFW (Custom Firm Ware) or hacking. This includes everything from what hardware to purchase, to setting it all up, to running them on your Switch.
 
 ### "I want to buy now, and read later."
 
-That's okay! We've made a handy [flow-chart](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart) to help here! Follow the instructions in the hyperlink and it will cover what all you need to buy.
+That's okay! We've made a handy [flow-chart](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart) to help here! Follow the instructions in the hyperlink and it will cover everything you need to buy.
 
 ## Getting Started!
 
@@ -69,7 +69,7 @@ For Advanced Program pages go here: [here](https://github.com/PokemonAutomation/
 
 ## Want some background?
 
-This project automates Pokémon Sword/Shield (and Nintendo Switch in general) using a microcontroller that fakes as a wired game controller.
+This project automates Pokémon Sword/Shield (and Nintendo Switch in general) using a microcontroller that emulates a wired pokken controller.
 But instead of a human pressing buttons, it is the microcontroller that is doing it - albeit electronically without moving parts.
 From here on down, we will call this microcontroller the "device".
 
