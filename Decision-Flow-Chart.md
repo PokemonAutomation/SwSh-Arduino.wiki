@@ -7,7 +7,7 @@ Struggling trying to decide where to start and what to buy? Use this page to aid
 
 ## Switch Lite
 
-1. Mini-USB male to USB-A male cable or adapter. ([example 0](https://www.amazon.com/Cmple-Pack-Male-5-Pin-Adapter/dp/B00A1PH0ZW), [example 1](https://www.amazon.com/gp/product/B07QJTX59H/))
+1. Mini-USB male to USB-A male cable or adapter. ([example](https://www.amazon.com/gp/product/B07QJTX59H/))
 2. A USB hub or portable dock. ([example](https://www.amazon.com/gp/product/B07JK9DFKH))
    > The Switch Lite does not have a USB-A port. Therefore you need either an adapter or a hub to connect the Teensy. A charging hub or dock is required to simultaneously charge and use the Teensy.
    > 
