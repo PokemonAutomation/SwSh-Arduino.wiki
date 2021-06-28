@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Day Skippers
 
 Back to:
@@ -20,7 +16,7 @@ Do not run this day skipper in the Isle of Armor Dojo. Apparently, it is not "in
 
 ## How Many Skips are Remaining?
 
-All the day skippers in this package will flash the LEDs on the Arduino/Teensy to indicate roughly how many skips are left. This can give you an idea of how much longer you need to wait. It can also tell you if there are obvious misconfigurations. (For example, you want to do 10,000 skips, but the lights indicate over 100,000.)
+All the day skippers in this package will flash the LEDs on the Teensy/ProMicro to indicate roughly how many skips are left. This can give you an idea of how much longer you need to wait. It can also tell you if there are obvious misconfigurations. (For example, you want to do 10,000 skips, but the lights indicate over 100,000.)
 
 The table below tells you how quickly the lights turn on and off for each bracket of remaining skips. For example, if you have 15,000 skips remaining, the lights will turn on for 5 seconds, then turn off for 5 seconds.
 
@@ -46,10 +42,10 @@ The table below tells you how quickly the lights turn on and off for each bracke
 ## Errors and Auto-Corrections
 
 This package has 4 high-speed date skippers – one for each of the 3 different date formats. There is also a 2nd Japanese date skipper that is faster.
-- [**DaySkipperJPN:**](../Programs/DaySkipperJPN.md) YYYY/MM/DD – hh:mm
-- [**DaySkipperEU:**](../Programs/DaySkipperEU.md) DD/MM/YYYY – hh:mm
-- [**DaySkipperUS:**](../Programs/DaySkipperUS.md) MM/DD/YYYY – hh:mm – AM/PM
-- [**DaySkipperJPN-7.8k:**](../Programs/DaySkipperJPN-7.8k.md) YYYY/MM/DD – hh:mm
+- [**DaySkipperJPN:**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperJPN) YYYY/MM/DD – hh:mm
+- [**DaySkipperEU:**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperEU) DD/MM/YYYY – hh:mm
+- [**DaySkipperUS:**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperUS) MM/DD/YYYY – hh:mm – AM/PM
+- [**DaySkipperJPN-7.8k:**](DaySkipperJPN-7.8k](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperJPN-7.8k) YYYY/MM/DD – hh:mm
 
 Like other fast day skipper implementations, these skippers are not 100% reliable. They can make errors. In stable environments, these skippers can run flawlessly for many days straight. But in unstable environments they can make multiple errors in a day or have bursts of many errors in just an hour.
 
