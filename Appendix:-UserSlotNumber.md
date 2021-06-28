@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # User Slot Number
 
 The user profile # is used by multiple programs. For the auto-hosts, it needs to be set correctly for friend requests to be accepted on the correct account. For MultiGameFossil, it needs to be set correctly to enter the correct game.
