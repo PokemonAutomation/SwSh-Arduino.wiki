@@ -60,7 +60,7 @@ To use any of the advanced programs, you will need additional hardware.
 
 1. Serial Board (**Pick one**)
     1. UART Cable ([CP210x controller](https://www.adafruit.com/product/954))
-      > ***Avoid the Prolifice (PLxxxx) controllers. Many of them are knock-offs that do not work.***
+      > ***Avoid the Prolific (PLxxxx) controllers. Many of them are knock-offs that do not work.***
       >  The Adafruit UART cable is reliable and beginner-friendly, but it is also quite expensive.
    2. CP210x board ([4 for $8](https://www.amazon.com/gp/product/B07T1XR9FT)) | ([2 for $8](https://www.amazon.com/gp/product/B07D6LLX19/)) | ([1 for $8](https://www.amazon.com/dp/B072K3Z3TL))
       >  If you are experienced (or confident), these are some cheaper alternatives which also work. These may require a trivial amount of extra wiring.
