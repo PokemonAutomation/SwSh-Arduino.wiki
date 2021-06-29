@@ -1,6 +1,8 @@
 # Raid Item Farmer (OHKO)
 
-Farm items from max raids that can be one-hit-KO'ed. ***This program requires at least 2 Switches each with serial connections.***
+Farm items from max raids that can be one-hit-KO'ed.
+
+### This program requires at least 2 Switches each with serial connections.
 
 Use Cases:
 - Farm Exp Candies off of a Shedinja raid.
@@ -14,21 +16,28 @@ This program is not restricted to raids that can be OHKO'ed. By adjusting the ap
 
 ## Instructions
 
+General Settings: 
 - Casual mode is off.
-- The hosting Switch is the upper-left Switch.
+- The hosting Switch is the upper-left Switch in [Switch Viewer](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Switch-Viewer)
 - There are no other Switches nearby that can produce stamps. (watch out for auto-hosts!)
-- Hosting Switch: The first move of the lead Pokémon must be faster than the raid Pokémon.
-- Hosting Switch: The first move of the lead Pokémon must OHKO the raid Pokémon.
-- Hosting Switch: You are standing in front of a den containing Shedinja or something that can be OHKO'ed.
-- Hosting Switch: There are no watts in the den.
-- Hosting Switch: You are either saved in this position, or softlocked using the backup save method.
-- Raiding Switches: The cursor is over the Pokédex. (safeguard in case it fails to join the raid)
-- Raiding Switches: Send to Boxes is set to Automatic. (safeguard in case it catches the Pokémon)
-- Raiding Switches: The default Poké Ball is a low value ball. (safeguard in case it tries to catch the Pokémon)
-- Raiding Switches: You are in the overworld and safe from being attacked.
-- Raiding Switches: There is nothing in front of you that can be interacted with.
-- All Switches: Whoever attacks first must be able to one-hit-KO (OHKO) the Pokémon.
-- All Switches: Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+Switch Hosting the Raid:
+- The first move of the lead Pokémon must be faster than the raid Pokémon.
+- The first move of the lead Pokémon must OHKO the raid Pokémon.
+- You are standing in front of a den containing Shedinja or something that can be OHKO'ed.
+- There are no watts in the den.
+- You are either saved in this position, or softlocked using the backup save method.
+
+Switch(s) Raiding:
+- The cursor is over the Pokédex. (safeguard in case it fails to join the raid)
+- Send to Boxes is set to Automatic. (safeguard in case it catches the Pokémon)
+- The default Poké Ball is a low value ball. (safeguard in case it tries to catch the Pokémon)
+- You are in the overworld and safe from being attacked.
+- There is nothing in front of you that can be interacted with.
+
+All Switches:
+- Whoever attacks first must be able to one-hit-KO (OHKO) the Pokémon.
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 Additional Recommendations:
 - Avoid using any Pokémon that have activating abilities. This adds delay and may require adjusting the default timings.
