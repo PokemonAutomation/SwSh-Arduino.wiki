@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Video Hardware:
 
 The video capture hardware is separate from the device controller emulation. Therefore it's the same for all devices.
@@ -14,8 +10,8 @@ The video capture hardware is separate from the device controller emulation. The
    2. Loop-Out Card (Good middle ground, but expensive) 
    > if you want a tolerable video quality you'll want one that uses USB 3.0.
    3. Pass-Through Card (If you want to live-stream) ([example](https://www.amazon.com/dp/B08QJ84JNP))
+   > If you want to display the video both on your TV and in your computer, you will need one with TV output with pass-through.
    > The more expensive ones can be over $100. These support TV output and use USB 3.0 or PCIe. These are meant for livestreaming.
-   > If you want to display the video both on your TV and in your computer, you will need one with TV output with pass-through. Each of these will add to the cost.
 2. HDMI cable(s)
    > Regardless of what capture card(s) you choose, you will need either 1 or 2 HDMI cables to connect them to your Switch and/or your TV.
 
@@ -25,7 +21,7 @@ Note: For the purposes of Pokémon automation, the cheapest capture cards appear
 
 ### Capture card without TV output:
 
-Display video only with your computer. (Price Range: $10 - $20 depending on USB 2.0 or 3.0)
+Display video only with your computer. (Price Range: $10 - $20; depending on USB 2.0 or 3.0)
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/Tutorials/images/capture-card-nopt.jpg" height="400">
 
@@ -43,7 +39,7 @@ Capture cards with both computer and TV output come in two flavors:
 
 Pass-Through cards are generally more expensive, but they have the lowest latency from the console to the computer (even lower than the capture cards without TV output).
 
-If you intend to do any serious gameplay from your computer, it is highly recommended to get a pass-through card even if you don't intend to display to a TV. Loop-out cards and cards without TV output have high enough latencies that it may be difficult to play on the computer.
+If you intend to do any serious gameplay from your computer, it is highly recommended to get a pass-through card even if you don't intend to display to a TV. Loop-out cards and cards without TV output have a high enough latency that it may be difficult to play on the computer.
 
 
 ## Software Setup
