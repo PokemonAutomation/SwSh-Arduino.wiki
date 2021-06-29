@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Basic Programs
 
 Basic programs run natively on the device/microcontroller. They do not connect to a computer nor do they support feedback.
