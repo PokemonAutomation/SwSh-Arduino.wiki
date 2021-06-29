@@ -16,7 +16,7 @@ From here on down, we will call this microcontroller the "device".
 
 ## Getting Started!
 
-To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required (read left to right). Linked programs below are to demo videos. 
+To get started, consider a program(s) from the list you would like to use. List is organized from least to most hardware required (read left to right).
 
    > We recommend starting with Basic hardware if you are not experienced with micro-controllers
 
