@@ -2,7 +2,7 @@
 
 A smart version of [BeamReset](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-BeamReset). Reset for a purple beam and automatically stop when a rare beam is found.
 
-This program requires video feedback.
+### This program requires video feedback.
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/PurpleBeamFinder.png" height="600">
 
