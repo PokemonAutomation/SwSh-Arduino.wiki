@@ -8,7 +8,7 @@ TurboA does exactly what its name implies - it endlessly presses A. The purpose 
 
 - Casual mode is off.
 - You are standing in front of what you want to mash A in front of.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 ## Required Parameters
 
