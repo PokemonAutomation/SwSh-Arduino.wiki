@@ -6,15 +6,13 @@ In addition to the programs listed under here, nearly all the [basic programs](h
 
 **General Tools:**
 - [**Turbo Button**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-TurboButton) - Endlessly presses a button
+- [**Prevent Sleep**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-PreventSleep) - Press B every 15 seconds to keep the Switch from sleeping. Useful for remote access.
+- [**Friend Code Adder**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-FriendCodeAdder) - Easily add friend codes. Just copy-paste into the textbox!
+- [**Friend Search Disconnect**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-FriendSearchDisconnect) - Disconnect from the internet with friend-search. Useful for activating Y-COMM glitch from a computer.
 
 **Virtual Consoles:**
 - [**Virtual Console**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Virtual-Console) - Play your Switch on your computer. Also displays logging information for native programs.
 - [**Switch Viewer**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Switch-Viewer) - A multi-Switch version of the Virtual Console. Use this to figure out your serial/camera mappings.
-
-**Quality of Life Macros:**
-- [**Prevent Sleep**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-PreventSleep) - Press B every 15 seconds to keep the Switch from sleeping. Useful for remote access.
-- [**Friend Code Adder**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-FriendCodeAdder) - Easily add friend codes. Just copy-paste into the textbox!
-- [**Friend Search Disconnect**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-FriendSearchDisconnect) - Disconnect from the internet with friend-search. Useful for activating Y-COMM glitch from a computer.
 
 **New Programs:**
 - [**Purple Beam Finder**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced:-PurpleBeamFinder) - Smart version of [BeamReset](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-BeamReset) that automatically stops and notifies you on a purple beam.
