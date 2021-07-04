@@ -86,3 +86,37 @@ Thus this leads to the final component, "feedback". Feedback is where the progra
 This is done using a capture device such as a capture card that is used by streamers.
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/basic-setup.jpg" height="600">
+
+---
+## Contributors
+- Mysticial - Project founder.
+- SakuraKim - Release management, development, and R&D.
+- denvoros - Build scripts, Mac support, and AI R&D.
+- MrDonders - R&D
+- joyrida - Build scripts and Mac support.
+
+And countless users and testers in the Pokémon Automation Discord Server.
+
+## History
+
+This project was originally started by Mysticial back in March 2020 as a stand-alone project to add a bunch of functionality that was missing from v3.1.0 of brianuuuSonic's AutoController programs. Since then, the project has been handed over to the Pokémon Automation discord server which now continues its development. Mysticial, the author of first few programs remains part of the development team – but only as a secondary/advisory role.
+
+As of this writing, Pokémon Automation's Arduino programs have been developed independently. With the exception of the LUFA library and the low-level USB descriptors, this project shares no code with and bears no resemblance to any other Arduino Switch programs.
+
+## Supporting Us
+
+As of this writing, we do not take donations of any kind for this project. The only support we request is by sharing our work with your friends if you have enjoyed using it.
+In the spirit of transparency, we kindly ask that you disclose the use of automation when sharing photos or videos of Pokémon obtained using these programs.
+This can be done simply by sharing a screenshot of the program with stats or with a text footer indicating it is done by automation.
+
+If such a disclosure is not permissible, we ask that you avoid any explicit or implicit claims that such Pokémon were caught manually.
+
+## License
+
+You are free to use and distribute this original package for personal use only.
+
+Do not try to profit off of these programs. It's just a game; keep the money out of it and have fun.
+
+For all other uses, please reach out to the administrators of the Pokémon Automation discord server.
+
+This software is provided "as is" and the developers disclaim all warranties with regard to this software including all implied warranties of merchantability and fitness. In no event shall the developers be liable for any special, direct, indirect, or consequential damages, or any damages whatsoever resulting from loss of use, data or profits, whether in an action of contract, negligence or other tortious action, arising out of or in connection with the use or performance of this software.
