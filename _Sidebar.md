@@ -40,6 +40,7 @@ Appendix
 - [Global Settings](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings)
 - [Maximizing Switch Stability](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-MaximizingSwitchStability)
 - [Pokemon Walls](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-PokemonWalls)
+- [Program Compatibility](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-Program-Compatibility)
 - [Raid Code](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-RaidCode)
 - [Unattended Shiny Hunting](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 - [User Slot Number](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UserSlotNumber)
