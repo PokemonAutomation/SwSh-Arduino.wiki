@@ -93,6 +93,8 @@ This is done using a capture device such as a capture card that is used by strea
 - SakuraKim - Release management, development, and R&D.
 - denvoros - Build scripts, Mac support, and AI R&D.
 - MrDonders - R&D
+- pifopi - R&D
+- Ryder - Documentation and wiki management.
 - joyrida - Build scripts and Mac support.
 
 And countless users and testers in the Pokémon Automation Discord Server.
