@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Tutorial - Windows - Arduino Uno R3
 
 This section will walk you through the entire process of setting up your Arduino on a Windows computer.
