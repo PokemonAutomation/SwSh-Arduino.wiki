@@ -61,7 +61,7 @@ Noteworthy Support Pokémon:
 
 ### Recommended Walls
 
-With the exception of Zapdos, every single legendary in Sword/Shield has a wall that is completely immune to it.
+With the exception of Zapdos and Calyrex (Ghost), every single legendary in Sword/Shield has a wall that is completely immune to it.
 
 | **Opposing Pokemon** | **Recommended Wall** | **Requirements** |
 | --- | --- | --- |
@@ -81,7 +81,7 @@ With the exception of Zapdos, every single legendary in Sword/Shield has a wall 
 | Zapdos  (Galar) | Zapdos  (Galar) | Nature: +Def<br>IVs: 31 HP, 31 Def<br>EVs: 252 HP, 252 Def<br>Item: Leftovers |
 | Moltres  (Galar) | Moltres  (Galar) | Imprison, Fiery Wrath, Hurricane<br>(Requires support to remove dark type from Moltres.) |
 | Calyrex (Ice) | Shedinja |  |
-| Calyrex (Ghost) | Calyrex (Ghost) | Imprison, Astral Barrage, Giga Drain, Psychic |
+| Calyrex (Ghost) | Obstagoon | Nature: +SpeDef<br>IVs: 31 HP, 31 SpeDef<br>EVs: 252 HP, 252 SpeDef<br>Item: Leftovers |
 
 ## Instructions:
 - Casual mode is off.
