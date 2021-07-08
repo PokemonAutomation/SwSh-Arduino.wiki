@@ -14,9 +14,10 @@ Sometimes the R3 works great and other times it doesn't. It was designed for ent
 1. The technical knowledge required means the user needs to be very technically literate or very lucky
 2. Many issues with the Uno R3 are time-consuming to troubleshoot due to the amount of variables included
 3. The Uno R3 and its knock-offs do not have enough memory or flash storage to run all the programs in this project
-4. Many of the Uno R3's that are sold cannot be put into DFU mode. Therefore you cannot program them and they cannot be used
-5. Driver support for the Uno R3 is very flaky. Sometimes it works out-of-box. Other times, it requires manually driver installation
-6. The Uno R3 is complicated to use as it requires manually shorting pins and multiple actions on the computer. By comparison, [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-Teensy) has a button that does all this
+4. The Uno R3 and its knock-offs are not powerful enough to run all programs
+5. Many of the Uno R3's that are sold cannot be put into DFU mode. Therefore you cannot program them and they cannot be used
+6. Driver support for the Uno R3 is very flaky. Sometimes it works out-of-box. Other times, it requires manually driver installation
+7. The Uno R3 is complicated to use as it requires manually shorting pins and multiple actions on the computer. By comparison, [Teensy](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-Teensy) has a button that does all this
 
 ***As mentioned; the Arduino Uno R3 is officially deprecated and is no longer recommended.***
 
