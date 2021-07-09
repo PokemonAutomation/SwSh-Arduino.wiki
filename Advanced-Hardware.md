@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 ## Setup the Hardware from Scratch
 
 Depending on what micro-controller you bought and your OS; the setup will be slightly different.
