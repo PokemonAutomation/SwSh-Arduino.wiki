@@ -20,7 +20,9 @@ Find a specific Pokédex Recommendation (Dex Rec). The purpose of dex recs is to
 - You must be in the overworld. (not inside the menu)
 - Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-The program will repeatedly date-skip and view the Pokédex. Once you find what you want, you need to stop the program manually. It currently does not stop on its own.
+The program will repeatedly date-skip and view the Pokédex. It has two operating modes:
+1. No feedback. If you do not select a game language or a desired Pokémon, you must watch it and manually stop it when you see what you want.
+2. With feedback. If you set the correct game language and a desired Pokémon, it will automatically stop when the desired Pokémon appears in the recommendations.
 
 Once you have found what you want, save the game and disable the Y-COMM glitch to lock in the dex rec.
 
@@ -29,6 +31,15 @@ Note that a Pokémon will not appear as a dex rec if you already have it in your
 
 ## Options:
 This program does not have the ability to avoid the system update window.
+
+### Game Language
+
+If set to "None", the program will not stop by itself. You must manually stop it when you see what you want.
+Otherwise, set it to the language of your game so that the program can properly read what Pokémon appears in each set of recommendations.
+
+### Desired Pokémon
+
+Stop when this Pokémon is found. Requires the game language be set.
 
 ### View Time
 
