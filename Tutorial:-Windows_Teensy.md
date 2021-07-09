@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Windows Tutorial for Teensy 2.0 and Teensy++ 2.0
 
 This section will walk you through the entire process of setting up your Teensy on a Windows computer.
