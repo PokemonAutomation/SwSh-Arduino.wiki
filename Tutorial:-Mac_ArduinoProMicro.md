@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Tutorial - Mac - Arduino Uno R3 and Pro Micro
 
 This section will walk you through the entire process of setting up your Arduino or Pro Micro on a Mac computer.
