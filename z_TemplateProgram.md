@@ -4,22 +4,22 @@ _Text explaining what program is suppose to do._
 
 ### Setup of Settings
 
-_1. Text Speed: Fast or slow text_
-_2. Casual mode: on or off_
-_3. System time: synced or un-synced_
-_4. Internet connection: connected or disconnected_
-_5. Etc_
+1. _Text Speed: Fast or slow text_
+2. _Casual mode: on or off_
+3. _System time: synced or un-synced_
+4. _Internet connection: connected or disconnected_
+5. _Etc_
 
    > _Warnings to be bold and in a block quote_
 
 ### Instructions
 
-_1. How to setup menu_
-_2. Where cursor needs to be_
-_3. Where to stand_
-_4. Overworld or menu?_
-_6. Where to start program_
-_5. Etc_
+1. _How to setup menu_
+2. _Where cursor needs to be_
+3. _Where to stand_
+4. _Overworld or menu?_
+5. _Where to start program_
+6. _Etc_
 
    > _Any notes to go in a block-quote_
 
