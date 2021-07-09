@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 ## How to setup the Hardware
 
 Depending on what micro-controller you bought and your OS; the setup will be slightly different.
