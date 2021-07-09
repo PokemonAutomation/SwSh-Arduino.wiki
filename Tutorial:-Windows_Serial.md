@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Windows Tutorial: Serial Connection and Video Capture
 
 This the guide for setting up serial programs on Windows. If you are here, your basic hardware setup should be fully working. So now you are ready to move up to the level - serial connectivity and video capture.
