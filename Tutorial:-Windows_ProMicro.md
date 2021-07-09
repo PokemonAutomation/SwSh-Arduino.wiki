@@ -1,7 +1,3 @@
-# **WIKI UNDER CONSTRUCTION**
-
-***
-
 # Tutorial - Windows - Pro Micro
 
 This section will walk you through the entire process of setting up your Pro Micro on a Windows computer.
