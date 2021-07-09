@@ -6,7 +6,7 @@ A Pokémon **wall** is a mon that takes minimum (or no) damage from the target P
 
 # Recommended Walls
 
-With the exception of Zapdos, every single legendary in Sword/Shield has a wall that is completely immune to it.
+With the exception of Zapdos and Calyrex (Ghost), every single legendary in Sword/Shield has a wall that is completely immune to it.
 
 | **Opposing Pokemon** | **Recommended Wall** | **Requirements** |
 | --- | --- | --- |
