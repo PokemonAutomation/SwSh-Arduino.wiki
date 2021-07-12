@@ -32,7 +32,7 @@ If you come back and see it trapped, it doesn’t guarantee that the encounter i
 - You must have previously defeated or ran away from the Sword of Justice so that it is no longer present.
 - You must be standing exactly on the spawn point of the Sword of Justice.
 - You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](../Appendix:-ChangeGripOrderMenu).
+- Start the program in the [Change Grip/Order Menu](../wiki/Appendix:-ChangeGripOrderMenu).
 
 **Additional Recommendations:**
 
