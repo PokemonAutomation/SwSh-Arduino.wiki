@@ -2,9 +2,9 @@
 
 Fetch eggs into your boxes without hatching them.
 
-This program is used with [EggHatcher](EggHatcher.md) to fetch and hatch eggs. Thus you first fetch a bunch of eggs with EggFetcher, then you hatch them with EggHatcher.
+This program is used with [EggHatcher](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggHatcher) to fetch and hatch eggs. Thus you first fetch a bunch of eggs with EggFetcher, then you hatch them with EggHatcher.
 
-This program is also used to build a reservoir of eggs for running the faster [EggCombined2](EggCombined2.md) and [EggSuperCombined2](EggSuperCombined2.md) programs.
+This program is also used to build a reservoir of eggs for running the faster [EggCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggCombined2) and [EggSuperCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggSuperCombined2) programs.
 
 ## Instructions:
 - Casual mode is off.
@@ -18,9 +18,9 @@ This program is also used to build a reservoir of eggs for running the faster [E
 - You must be on your bike.
 - You must be in the overworld. (not in the menu)
 - There is nothing in front of you that can be interacted with.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-*If you are playing in Japanese or Italian, you need to [set a flag](../Appendix/GlobalSettings.md#japanese-egg-fetching) or this program will not work.*
+*If you are playing in Japanese or Italian, you need to [set a flag](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#japanese-egg-fetching) or this program will not work.*
 
 ## Strongly Recommended:
 - Masuda Method: The Pokémon in the daycare are of different languages.
@@ -33,15 +33,13 @@ It is okay to let this program fill all your boxes. If there's no room, you simp
 
 ## Serial Output:
 
-More on: [Serial Communication](../SerialCommunication.md)
-
 This program outputs the number of fetch attempts. This can be read by the serial programs.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
-In addition to the main options below, there are more [global options](../Appendix/GlobalSettings.md) that can be configured if you encounter problems.
+In addition to the main options below, there are more [global options](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings) that can be configured if you encounter problems.
 
 ### Fetch Attempts:
 ```
