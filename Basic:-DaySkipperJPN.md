@@ -31,17 +31,15 @@ When the program finishes skipping, it will continue to enter/exit the date chan
 
 ## Serial Output:
 
-More on: [Serial Communication](../SerialCommunication.md)
-
 This program outputs the number of remaining skips. This can be read by the serial programs.
 
 ## Day Skipper Appendix:
 
 It is strongly recommended to read each of these sections. These are common to all the day skippers.
-- [Maximizing Switch Stability](../Appendix/MaximizingSwitchStability.md)
-- [Common Usage Errors](../Appendix/DaySkippers.md#common-usage-errors)
-- [How Many Skips are Remaining?](../Appendix/DaySkippers.md#how-many-skips-are-remaining)
-- [Errors and Auto-Corrections](../Appendix/DaySkippers.md#errors-and-auto-corrections)
+- [Maximizing Switch Stability](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-MaximizingSwitchStability)
+- [Common Usage Errors](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers#common-usage-errors)
+- [How Many Skips are Remaining?](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers#how-many-skips-are-remaining)
+- [Errors and Auto-Corrections](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers#errors-and-auto-corrections)
 
 ## Options:
 
