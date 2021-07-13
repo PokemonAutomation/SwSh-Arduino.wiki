@@ -2,7 +2,7 @@
 
 Hunt for a shiny Regi golem.
 
-[Please read the appendix to understand how unattended shiny-hunting programs work.](../Appendix/UnattendedShinyHuntingPrograms.md)
+[Please read the appendix to understand how unattended shiny-hunting programs work.](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 
 When correctly utilized, this program will stop on a shiny thus allowing you to let it run unattended. Note that the Shiny Charm does not work on the Regis, thus the average running time to a shiny is about 50 hours.
 
@@ -30,7 +30,7 @@ This Regi program involves the (error prone) process of solving the light puzzle
 - You must be standing in front the statue with no lights activated.
 - For Regieleki and Regidrago, you must be locked into your choice. (No extra prompt talking to statue.)
 - You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 **Additional Recommendations (to normalize timings):**
 
@@ -46,7 +46,7 @@ These are strongly recommended since they drastically simplify things.
 
 Before you continue, first read the appendix on unattended shiny-hunting calibration to better understand how the process works.
 
-Section: [Unattended Shiny-Hunting Calibration](../Appendix/UnattendedShinyHuntingPrograms.md#calibration)
+Section: [Unattended Shiny-Hunting Calibration](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting#calibrating-unattended-shiny-hunting)
 
 The variable that controls the critical delay for this program is `START_TO_RUN_DELAY`.
 - When the encounter is not shiny, the LEDs should turn on ***0.5 – 1.5*** seconds AFTER the battle menu appears. The program will run away from the battle.
@@ -56,13 +56,11 @@ Make only small changes at a time, no more than +/- 50 ticks at a time. Most Swi
 
 ## Serial Output:
 
-More on: [Serial Communication](../SerialCommunication.md)
-
 This program outputs the number of attempted encounters. This can be read by the serial programs.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Start to Run Delay:
 ```
