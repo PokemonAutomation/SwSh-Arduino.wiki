@@ -17,9 +17,9 @@ Duplicate items using the God Egg/MissingNo.
 - You must be on your bike.
 - You must be in the overworld. (not in the menu)
 - There is nothing in front of you that can be interacted with.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-*If you are playing in Japanese or Italian, you need to [set a flag](../Appendix/GlobalSettings.md#japanese-egg-fetching) or this program will not work.*
+*If you are playing in Japanese or Italian, you need to [set a flag](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#japanese-egg-fetching) or this program will not work.*
 
 The program will clone each Pokémon in your party, take its item, and release it. Then it repeats the process forever.
 
@@ -40,15 +40,13 @@ The program will clone each Pokémon in your party, take its item, and release i
 
 ## Serial Output:
 
-More on: [Serial Communication](../SerialCommunication.md)
-
 This program outputs the number of fetch attempts. This can be read using the Device Logger.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
-In addition to the main options below, there are more [global options](../Appendix/GlobalSettings.md) that can be configured if you encounter problems.
+In addition to the main options below, there are more [global options](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings) that can be configured if you encounter problems.
 
 ### Fetch Attempts:
 ```
