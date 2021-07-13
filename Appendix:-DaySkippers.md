@@ -45,7 +45,7 @@ This package has 4 high-speed date skippers – one for each of the 3 different 
 - [**DaySkipperJPN:**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperJPN) YYYY/MM/DD – hh:mm
 - [**DaySkipperEU:**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperEU) DD/MM/YYYY – hh:mm
 - [**DaySkipperUS:**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperUS) MM/DD/YYYY – hh:mm – AM/PM
-- [**DaySkipperJPN-7.8k:**](DaySkipperJPN-7.8k](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperJPN-7.8k) YYYY/MM/DD – hh:mm
+- [**DaySkipperJPN-7.8k:**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperJPN-7.8k) YYYY/MM/DD – hh:mm
 
 Like other fast day skipper implementations, these skippers are not 100% reliable. They can make errors. In stable environments, these skippers can run flawlessly for many days straight. But in unstable environments they can make multiple errors in a day or have bursts of many errors in just an hour.
 
