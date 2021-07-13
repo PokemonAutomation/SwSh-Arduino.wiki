@@ -25,9 +25,9 @@ Thus with 2 games with empty boxes, you can run fossils for 10 hours continuousl
 - If you are reviving from one game version only (Sword or Shield), it must be the 1st slot in the games list.
 - If you are reviving from both Sword and Shield, they must be in slots 1 and 2 of the games list.
 - You must have no games running.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-*If starting the game requires checking the internet (because it is digital on a non-primary Switch), you will need to open up `PokemonSettings.c` and change [`START_GAME_REQUIRES_INTERNET`](../Appendix/GlobalSettings.md#start-game-requires-internet) to true.*
+*If starting the game requires checking the internet (because it is digital on a non-primary Switch), you will need to open up `PokemonSettings.c` and change [`START_GAME_REQUIRES_INTERNET`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#start-game-requires-internet) to true.*
 
 Once started, the program will iterate the list specified by “BATCH” in the order they are listed. For each entry, it will enter the game and revive the specified fossil the specified number of times. Once it has finished reviving in that game, it will save the game and move on to the next game. If it is the last entry in the list, it will not save the same and will return to the Switch Home to idle.
 
@@ -104,7 +104,7 @@ Hard-saving can be done either by trading, or saving the game through Pokémon H
 - When exiting Pokémon Home, you MUST select “exit without saving changes”. If you exit saving changes, it will hard-save and wipe the backup save even if you made no changes!
 
 ## Options:
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Game List:
 ```
