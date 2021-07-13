@@ -2,9 +2,9 @@
 
 Soft-reset for shiny Regigigas.
 
-[Please read the appendix to understand how unattended shiny-hunting programs work.](../Appendix/UnattendedShinyHuntingPrograms.md)
+[Please read the appendix to understand how unattended shiny-hunting programs work.](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 
-This is a more optimized version of [ShinyHuntUnattended-Regigigas](ShinyHuntUnattended-Regigigas.md) that runs at about one minute per encounter. It uses a method based on a comment under one of brianuuuSonic’s videos suggesting that Reversal can OHKO Regigigas.
+This is a more optimized version of [ShinyHuntUnattended-Regigigas](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regigigas) that runs at about one minute per encounter. It uses a method based on a comment under one of brianuuuSonic’s videos suggesting that Reversal can OHKO Regigigas.
 
 This program uses a 1 HP lead that is able to OHKO the Regigigas using the move Reversal. Then it retries until it runs out of PP where it will do a soft-reset to restore the PP and continue.
 
@@ -31,7 +31,7 @@ When correctly calibrated:
 - You must be saved in front of the Regigigas den.
 - The `REVERSAL_PP` parameter must be set to no more than the amount of PP of your second move.
 - You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 **Additional Recommendations (to normalize timings):**
 - Your lead Pokémon is not shiny.
@@ -54,7 +54,7 @@ Here is an example of a lead Pokémon that is properly setup to guarantee a OHKO
 
 Before you continue, first read the appendix on unattended shiny-hunting calibration to better understand how the process works.
 
-Section: [Unattended Shiny-Hunting Calibration](../Appendix/UnattendedShinyHuntingPrograms.md#calibration)
+Section: [Unattended Shiny-Hunting Calibration](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting#calibrating-unattended-shiny-hunting)
 
 The variable that controls the critical delay for this program is `START_TO_ATTACK_DELAY`.
 - When the encounter is not shiny, the LEDs will turn on ***0.5 – 1.5 seconds AFTER*** the battle menu appears. The program will attack and kill Regigigas, then return to the front of the den for the next encounter.
@@ -64,13 +64,11 @@ Make only small changes at a time, no more than +/- 50 ticks at a time. Most Swi
 
 ## Serial Output:
 
-More on: [Serial Communication](../SerialCommunication.md)
-
 This program outputs the number of attempted encounters. This can be read by the serial programs.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Reversal PP:
 ```
