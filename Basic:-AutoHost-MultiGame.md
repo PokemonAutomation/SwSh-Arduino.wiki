@@ -26,7 +26,7 @@ If you care about your den, get rid of all your wishing pieces. They are easy to
 - If you are hosting from one game version only (Sword or Shield), it must be the 1st slot in the games list.
 - If you are hosting from both Sword and Shield, they must be in slots 1 and 2 of the games list.
 - You must have no games running.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 *If starting the game requires checking the internet (because it is digital on a non-primary Switch), you will need to open up `PokemonSettings.c` and change `START_GAME_REQUIRES_INTERNET` to true.*
 
@@ -37,8 +37,6 @@ The serial version of this program utilizes video feedback to:
 2. Wait for any players who don't ready up by the start time.
 
 ## Serial Output:
-
-More on: [Serial Communication](../SerialCommunication.md)
 
 This program outputs the number of raids hosted. This can be read by the serial programs.
 
@@ -72,7 +70,7 @@ When hosting from both Sword and Shield, the games will swap position each time 
 ```
 .user_slot      =   1,      //  User # to host from.
 ```
-This is the [user profile](../Appendix/UserSlotNumber.md) for the user that will be hosted.
+This is the [user profile](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UserSlotNumber) for the user that will be hosted.
 
 ### Backup Save:
 ```
@@ -121,9 +119,9 @@ If you are farming a Pokémon and the time between raids is too short to join co
 
 ## Global Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_SLOW`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-slow) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_SLOW`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-slow) to bypass the system update window.
 
-In addition to the main options below, there are more [global options](../Appendix/GlobalSettings.md) that can be configured if you encounter problems.
+In addition to the main options below, there are more [global options](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings) that can be configured if you encounter problems.
 
 All options here are global and will be applied to all the participating save files.
 
@@ -132,7 +130,7 @@ All options here are global and will be applied to all the participating save fi
 const uint8_t RANDOM_DIGITS     =   0;
 const char* RAID_CODE           =   "1280 0000";
 ```
-See [Raid Code Entry](../Appendix/RaidCode.md).
+See [Raid Code Entry](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-RaidCode).
 
 ### Host Online:
 ```
