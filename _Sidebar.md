@@ -1,8 +1,8 @@
 [Home](https://github.com/PokemonAutomation/SwSh-Arduino/wiki)
 ---
-[Flow Chart](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart)
+[**Latest Release**](https://github.com/PokemonAutomation/SwSh-Arduino#pok%C3%A9mon-automation-swordshield-arduino-scripts)
 
-[Latest Release](https://github.com/PokemonAutomation/SwSh-Arduino#pok%C3%A9mon-automation-swordshield-arduino-scripts)
+[Flow Chart](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Decision-Flow-Chart)
 
 ---
 [Basic Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)
