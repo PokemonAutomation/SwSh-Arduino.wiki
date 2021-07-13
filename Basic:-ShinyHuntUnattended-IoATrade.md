@@ -2,7 +2,7 @@
 
 Soft-reset for shiny Isle of Armor foreign form trades. 
 
-[Please read the appendix to understand how unattended shiny-hunting programs work.](../Appendix/UnattendedShinyHuntingPrograms.md)
+[Please read the appendix to understand how unattended shiny-hunting programs work.](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 
 In all seriousness, this (along with Regigigas) should not be the first unattended shiny-hunting program that you choose to use. Both programs are very absurd and are only possible by abusing a large number of exploits. 
 
@@ -39,7 +39,7 @@ With Shiny Charm, 75% of the shiny locks will be on a shiny Beartic. The remaini
 - You must be on your bike.
 - You must be saved in the above position.
 - You must be in the overworld. (not inside the menu)
--	Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+-	Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 Once started, the program will do the following:
 1. Perform the trade.
@@ -63,7 +63,7 @@ On a shiny trade, it will appear shiny in the trade itself.
 
 Before you continue, first read the appendix on unattended shiny-hunting calibration to better understand how the process works.
 
-Section: [Unattended Shiny-Hunting Calibration](../Appendix/UnattendedShinyHuntingPrograms.md#calibration)
+Section: [Unattended Shiny-Hunting Calibration](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting#calibrating-unattended-shiny-hunting)
 
 **Calibrating the Run-Away time:**
 The variable that controls the critical delay for this program is “START_TO_RUN_DELAY”.
@@ -85,13 +85,11 @@ If you find that your character does not move towards the Beartic soon after lan
 
 ## Serial Output:
 
-More on: [Serial Communication](../SerialCommunication.md)
-
 This program outputs the number of attempted encounters. This can be read by the serial programs.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Start to Run Delay:
 ```
