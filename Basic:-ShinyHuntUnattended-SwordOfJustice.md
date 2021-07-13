@@ -2,7 +2,7 @@
 
 Hunt for shiny Swords of Justice and Spiritomb.
 
-[Please read the appendix to understand how unattended shiny-hunting programs work.](../Appendix/UnattendedShinyHuntingPrograms.md)
+[Please read the appendix to understand how unattended shiny-hunting programs work.](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 
 ***Warning, this program requires calibration and is significantly harder to calibrate than the other unattended programs. Read the instructions here carefully and be patient. Hardly anybody gets it right the first time.***
 
@@ -53,7 +53,7 @@ By default, you cannot use multiple Switches to run this program simultaneously 
 
 Before you continue, first read the appendix on unattended shiny-hunting calibration to better understand how the process works.
 
-Section: [Unattended Shiny-Hunting Calibration](../Appendix/UnattendedShinyHuntingPrograms.md#calibration)
+Section: [Unattended Shiny-Hunting Calibration](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting#calibrating-unattended-shiny-hunting)
 
 The variable that controls the critical delay for this program is `EXIT_CAMP_TO_RUN_DELAY`.
 - When the encounter is not shiny, the LEDs should turn on ***0.3 – 1.7 seconds AFTER*** the battle menu appears. The program will run away from the battle.
@@ -78,17 +78,15 @@ On some Switches and environments, you may find that your range of delays is too
 
 If this still doesn’t work, then it may be impossible to completely avoid both false positives and false negatives. Thus you must choose which one is more acceptable. False negatives are usually more acceptable since they don’t stop the program. Thus you want to calibrate it such that the shortest menu->LED time is about 0.3 seconds. Any shiny encounter that comes in exceptionally fast will be lost since the program will run from it.
 
-If the variation is so high such that it will run from more than 50% of the shiny encounters, then it becomes more time efficient to use the [ShinyHuntUnattended-StrongSpawn](ShinyHuntUnattended-StrongSpawn.md) program instead.
+If the variation is so high such that it will run from more than 50% of the shiny encounters, then it becomes more time efficient to use the [ShinyHuntUnattended-StrongSpawn](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-StrongSpawn) program instead.
 
 ## Serial Output:
-
-More on: [Serial Communication](../SerialCommunication.md)
 
 This program outputs the number of attempted encounters. This can be read by the serial programs.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Exit Camp to Run Delay:
 ```
