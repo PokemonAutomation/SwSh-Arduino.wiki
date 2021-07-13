@@ -1,6 +1,6 @@
 # TradeBot
 
-TradeBot is a coded version of [SurpriseTrade](SurpriseTrade.md). The main use case is for hosting giveaways.
+TradeBot is a coded version of [SurpriseTrade](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-SurpriseTrade). The main use case is for hosting giveaways.
 
 The program can sustain a trade every ~103 seconds. Thus it takes almost an hour to process a box. 
 
@@ -17,7 +17,7 @@ This program is experimental and is more suited for high-demand and high-quantit
 - You should be backed into a corner where you cannot travel down or right.
 - Your location should be safe from getting attacked by wild Pokémon.
 - If you wish to trade online, be connected to the internet before you start the program. Thus you will need to be fast when starting the program or you will be disconnected.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 Once started, this program will trade the specified number of boxes consecutively starting from the current box.
 
@@ -53,7 +53,7 @@ When the program reaches the end of a box, it will pause for a longer period bef
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Trade Code:
 ```
