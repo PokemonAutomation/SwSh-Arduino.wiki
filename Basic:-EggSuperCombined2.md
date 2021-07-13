@@ -1,6 +1,6 @@
 # EggSuperCombined2
 
-Run [MassRelease](MassRelease.md), then run [EggCombined2](EggCombined2.md).
+Run [MassRelease](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-MassRelease), then run [EggCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggCombined2).
 
 ***Do not** use this program until you are familiar with EggCombined since this is literally the same thing, but with an extra mass-release step. Therefore it is even more tricky to use correctly and safely.*
 
@@ -34,9 +34,9 @@ These instructions are identical to that of EggCombined2.
 - You must be on your bike.
 - You must be in the overworld. (not in the menu)
 - There is nothing in front of you that can be interacted with.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-*If you are playing in Japanese or Italian, you need to [set a flag](../Appendix/GlobalSettings.md#japanese-egg-fetching) or this program will not work.*
+*If you are playing in Japanese or Italian, you need to [set a flag](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#japanese-egg-fetching) or this program will not work.*
 
 ## Box Setup:
 
@@ -61,7 +61,7 @@ This is similar to, but not identical to that of EggCombined.
 All recommendations, precautions, and usage tips for EggCombined apply to this program as well.
 
 ## Additional Recommendations:
-- See [Maximizing Switch Stability](../Appendix/MaximizingSwitchStability.md). The MassRelease portion of this program is sensitive to jitter.
+- See [Maximizing Switch Stability](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-MaximizingSwitchStability). The MassRelease portion of this program is sensitive to jitter.
 - Don't leave any Pokémon you care about in the game. It goes without saying that mass-release is inherently dangerous to run unattended.
 - Use a dedicated game with 32 empty boxes. If you're at the point where you're considering this program for optimized egg hatching, you might as well just speedrun a new game and shiny charm it with a living dex that you probably already have sitting in Pokémon Home.
 
@@ -97,9 +97,9 @@ Starting with Box 3 as the current box, the program will:
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
-In addition to the main options below, there are more [global options](../Appendix/GlobalSettings.md) that can be configured if you encounter problems.
+In addition to the main options below, there are more [global options](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings) that can be configured if you encounter problems.
 
 ### # of Boxes to Release:
 ```
