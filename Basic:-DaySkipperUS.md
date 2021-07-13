@@ -4,7 +4,7 @@ This is the US day skipper that runs at about 7000 - 7200 skips/hour.
 
 The exact speed will depend on the real life year. For the year 2020, it will run at about 7180 skips/hour.
 
-*Note that this skipper is slower than the [Japanese date skipper](DaySkipperJPN.md). If you are doing large skips, it is recommended to change the Switch language to Japanese and use the Japanese skipper.*
+*Note that this skipper is slower than the [Japanese date skipper](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DaySkipperJPN). If you are doing large skips, it is recommended to change the Switch language to Japanese and use the Japanese skipper.*
 
 When the program finishes skipping, it will continue to enter/exit the date change menu every 15 seconds without changing the date. This prevents the time from advancing naturally and potentially passing midnight which would result in an extra (unintended) day skip.
 
@@ -34,17 +34,15 @@ Unlike the JPN date skipper, you do not need to set the starting the date. Howev
 
 ## Serial Output:
 
-More on: [Serial Communication](../SerialCommunication.md)
-
 This program outputs the number of remaining skips. This can be read by the serial programs.
 
 ## Day Skipper Appendix:
 
 It is strongly recommended to read each of these sections. These are common to all the day skippers.
-- [Maximizing Switch Stability](../Appendix/MaximizingSwitchStability.md)
-- [Common Usage Errors](../Appendix/DaySkippers.md#common-usage-errors)
-- [How Many Skips are Remaining?](../Appendix/DaySkippers.md#how-many-skips-are-remaining)
-- [Errors and Auto-Corrections](../Appendix/DaySkippers.md#errors-and-auto-corrections)
+- [Maximizing Switch Stability](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-MaximizingSwitchStability)
+- [Common Usage Errors](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers#common-usage-errors)
+- [How Many Skips are Remaining?](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers#how-many-skips-are-remaining)
+- [Errors and Auto-Corrections](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers#errors-and-auto-corrections)
 
 ## Options:
 
