@@ -44,7 +44,7 @@ There are 2 levels of hardware setups here. How far you get into this tutorial w
 
 **Optional Hardware:**
 
-* If you will be using the [FastCodeEntry](../Programs/FastCodeEntry.md) program or if you are a heavy user in general, then it is strongly recommended to get a USB-A male-to-female cable with a power switch on it. ([example](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-FastCodeEntry))
+* If you will be using the [FastCodeEntry](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-FastCodeEntry) program or if you are a heavy user in general, then it is strongly recommended to get a USB-A male-to-female cable with a power switch on it. ([example](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-FastCodeEntry))
 
 * If you intend to change programs very often and will be running the Switch next to a computer, then you will want a USB switch. ([example](https://www.amazon.com/gp/product/B006Z0Q2SI)) These are like USB-only KVM switches. In fact, a regular KVM switch will also work. With this, you no longer have to constantly plug/unplug USBs which will eventually wear them down.
 
