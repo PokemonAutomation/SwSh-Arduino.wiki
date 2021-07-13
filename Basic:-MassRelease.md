@@ -9,7 +9,7 @@ MassRelease will release entire boxes of Pokémon. The main use case is getting 
 - You must in the box system.
 - The cursor must be over the 1st Pokémon in the box. (top-left corner)
 - The cursor must be red. (not blue or green)
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 Once started, this program will release the specified number of boxes consecutively starting from the current box.
 
@@ -21,7 +21,7 @@ Once started, this program will release the specified number of boxes consecutiv
 - `BOXES_TO_RELEASE`: You must specify the number of boxes to release.
 
 ## Safety Recommendations:
-See [Maximizing Switch Stability](../Appendix/MaximizingSwitchStability.md).
+See [Maximizing Switch Stability](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-MaximizingSwitchStability).
 
 ## Options:
 This program does not use the global setting to bypassing the system update window. It has its own setting for that. (See below.)
