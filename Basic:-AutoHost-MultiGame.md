@@ -1,6 +1,6 @@
 # AutoHost-MultiGame
 
-This is a multi-game version of [AutoHost-Rolling](AutoHost-Rolling.md).
+This is a multi-game version of [AutoHost-Rolling](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-AutoHost-Rolling).
 
 *Don’t use this program until you have used AutoHost-Rolling and are familiar with all its options. This program is significantly more complicated to setup.*
 
