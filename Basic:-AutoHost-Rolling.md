@@ -56,7 +56,7 @@ If you care about your den, get rid of all your wishing pieces. They are easy to
 - Your location should be safe from getting attacked by wild Pokémon.
 - You must be in the overworld.
 - You must be saved in the above position.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 *If starting the game requires checking the internet (because it is digital on a non-primary Switch), you will need to open up `PokemonSettings.c` and change `START_GAME_REQUIRES_INTERNET` to true.*
 
@@ -68,22 +68,20 @@ The serial version of this program utilizes video feedback to:
 
 ## Serial Output:
 
-More on: [Serial Communication](../SerialCommunication.md)
-
 This program outputs the number of raids hosted. This can be read by the serial programs.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_SLOW`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-slow) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_SLOW`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-slow) to bypass the system update window.
 
-In addition to the main options below, there are more [global options](../Appendix/GlobalSettings.md) that can be configured if you encounter problems.
+In addition to the main options below, there are more [global options](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings) that can be configured if you encounter problems.
 
 ### Raid Code:
 ```
 const uint8_t RANDOM_DIGITS     =   0;
 const char* RAID_CODE           =   "1280 0000";
 ```
-See [Raid Code Entry](../Appendix/RaidCode.md).
+See [Raid Code Entry](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-RaidCode).
 
 ### Frame Skips:
 ```
@@ -125,7 +123,7 @@ Some dens have uncatchable Pokémon (i.e. Mewtwo or Zeraora). If the den has any
 ```
 const uint8_t FRIEND_ACCEPT_USER_SLOT       =   0;
 ```
-If set to zero, do not accept friend requests. Otherwise, this is the [user profile](../Appendix/UserSlotNumber.md) to accept friend requests for.
+If set to zero, do not accept friend requests. Otherwise, this is the [user profile](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UserSlotNumber) to accept friend requests for.
 
 Once enabled, the program will automatically accept friend-requests while waiting in the lobby. It will do this multiple times to avoid getting disconnected and to give people more chances to see the code when streaming.
 
