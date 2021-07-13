@@ -2,7 +2,7 @@
 
 Soft-reset for shiny strong spawns.
 
-[Please read the appendix to understand how unattended shiny-hunting programs work.](../Appendix/UnattendedShinyHuntingPrograms.md)
+[Please read the appendix to understand how unattended shiny-hunting programs work.](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 
 When correctly utilized, this program will stop on a shiny thus allowing you to let it run unattended. This program will also work on the Swords of Justice legendaries, but slower.
 
@@ -41,7 +41,7 @@ Before you do any extended run, it is important to check your calibration (next 
 **Run Program Instructions:**
 - Airplane mode must be off.
 - The game must be closed.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 If done correctly, the program will start up the game and you will immediately get attacked by your desired strong spawn. If it is not-shiny, it runs away and resets the game. If it is shiny, it traps itself in the summary page.
 
@@ -75,13 +75,11 @@ Because you will get attacked the moment you enter the game, changing the lead w
 
 ## Serial Output:
 
-More on: [Serial Communication](../SerialCommunication.md)
-
 This program outputs the number of attempted encounters. This can be read by the serial programs.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
 ### Enter Game to Run Delay:
 ```
