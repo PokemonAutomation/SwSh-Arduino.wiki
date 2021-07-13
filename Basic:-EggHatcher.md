@@ -1,8 +1,8 @@
 # EggHatcher
 
-Hatch eggs from your boxes. This is the counterpart to [EggFetcher2](EggFetcher2.md).
+Hatch eggs from your boxes. This is the counterpart to [EggFetcher2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggFetcher2).
 
-This program does not use bike boosts, but is nevertheless roughly the same speed as brianuuuSonic’s AutoController egg hatcher. For fastest egg hatching, you should use [EggCombined2](EggCombined2.md) and [EggSuperCombined2](EggSuperCombined2.md) once have familiarized yourself with this program. This program is no longer optimized since you should be using the aforementioned combined egg hatchers for speed.
+This program does not use bike boosts, but is nevertheless roughly the same speed as brianuuuSonic’s AutoController egg hatcher. For fastest egg hatching, you should use [EggCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggCombined2) and [EggSuperCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggSuperCombined2) once have familiarized yourself with this program. This program is no longer optimized since you should be using the aforementioned combined egg hatchers for speed.
 
 This program will tolerate early hatching eggs as long as they don't hatch immediately to prevent the character from reaching the bridge. Thus EggHatcher is mainly used to clean up eggs of unknown remaining step-count.
 
@@ -20,7 +20,7 @@ This program will tolerate early hatching eggs as long as they don't hatch immed
 - You must be on your bike.
 - You must be in the overworld. (not in the menu)
 - There is nothing in front of you that can be interacted with.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
 ## Box Setup:
 - Place entire boxes filled with eggs consecutively*.
@@ -44,9 +44,9 @@ This program is not as reliable when the eggs hatch before the character can tra
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
-In addition to the main options below, there are more [global options](../Appendix/GlobalSettings.md) that can be configured if you encounter problems.
+In addition to the main options below, there are more [global options](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu) that can be configured if you encounter problems.
 
 ### Boxes of Eggs to Hatch:
 ```
