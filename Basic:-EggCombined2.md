@@ -6,11 +6,11 @@ This program is capable of sustaining upwards of ***1700 eggs/day*** (5120 step)
 
 The EggCombined programs require setup so they may be less convenient if you are only trying to hatch one or two shinies of a specific species. But if you are hatching for squares, then this is definitely the program for you.
 
-This program requires that you already have a “reservoir” of eggs (recommended at least 3 boxes). You can run [EggFetcher2](EggFetcher2.md) to obtain these eggs.
+This program requires that you already have a “reservoir” of eggs (recommended at least 3 boxes). You can run [EggFetcher2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggFetcher2) to obtain these eggs.
 
 Starting with this reservoir of eggs, this program will hatch those eggs while simultaneously fetching more eggs. Newly fetched can be hatched within the same run of the program. Thus with just 3 boxes of eggs, you can keep hatching until you run out of box space.
 
-As with the previous version of this program, hatch and fetch rates will rarely be perfectly synced. Thus the reservoir of eggs will slowly increase or decrease as the program runs. So every once in a while, you will need to adjust the number of eggs with EggFetcher2 or [EggHatcher](EggHatcher.md). Advanced users can adjust the fetch rates in this program to keep the reservoir of eggs at the desired size.
+As with the previous version of this program, hatch and fetch rates will rarely be perfectly synced. Thus the reservoir of eggs will slowly increase or decrease as the program runs. So every once in a while, you will need to adjust the number of eggs with EggFetcher2 or [EggHatcher](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggHatcher). Advanced users can adjust the fetch rates in this program to keep the reservoir of eggs at the desired size.
 
 Be aware that the complexity of this program makes it inherently less reliable than the regular EggHatcher. Unlike EggHatcher, it does not tolerate early hatching eggs and requires all eggs to hatch at the same time at the specified step count. If you need to clean up a bunch of eggs of unknown remaining step count, use EggHatcher.
 
@@ -33,9 +33,9 @@ Be aware that the complexity of this program makes it inherently less reliable t
 - You must be on your bike.
 - You must be in the overworld. (not in the menu)
 - There is nothing in front of you that can be interacted with.
-- Start the program in the [Change Grip/Order Menu](../Appendix/ChangeGripOrderMenu.md).
+- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-*If you are playing in Japanese or Italian, you need to [set a flag](../Appendix/GlobalSettings.md#japanese-egg-fetching) or this program will not work.*
+*If you are playing in Japanese or Italian, you need to [set a flag](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#japanese-egg-fetching) or this program will not work.*
 
 ## Box Setup:
 - Place entire boxes filled with eggs consecutively*.
@@ -67,9 +67,9 @@ Coming soon as this program becomes better tested and better documented.
 
 ## Options:
 
-This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](../Appendix/GlobalSettings.md#tolerate-system-update-menu-fast) to bypass the system update window.
+This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
-In addition to the main options below, there are more [global options](../Appendix/GlobalSettings.md) that can be configured if you encounter problems.
+In addition to the main options below, there are more [global options](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings) that can be configured if you encounter problems.
 
 ### Boxes of Eggs to Hatch:
 ```
@@ -92,7 +92,7 @@ For each batch of eggs, attempt this many egg fetches. If this is a non-integer,
 By changing this number you can adjust the fetch rate of eggs. Thus with careful tuning, you can make egg fetching nearly the same speed as hatching.
 
 Since there are 5 eggs per batch, you will need to set this value to more than 5.0 to match the hatch rate since some fetches will fail. The optimal value will depend on the step count and the compatibility of the parents.
-Since this program is new, the exact fetch rates that lead to fetch/hatch equilibriums are not yet known. But they are believed to all be between 5.1 and 6.5.
+Since this program is new, the exact fetch rates that lead to fetch/hatch equilibrium is not yet known. But they are believed to all be between 5.1 and 6.5.
 
 ### Rollover Prevention:
 ```
