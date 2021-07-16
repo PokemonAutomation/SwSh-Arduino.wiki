@@ -189,13 +189,13 @@ Try with the defaults first. If things don’t work, then try increasing these t
 
 ### Serial Output:
 
-   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+   > **THIS INFORMATION IS ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
 
 The program outputs the number of raids hosted, raiders joined, and empty raids. This can be read by the serial programs.
 
 ### Video Feedback:
 
-   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A CAPTURE CARD**
+   > **THIS INFORMATION IS ONLY APPLICABLE IF YOU ARE USING A CAPTURE CARD**
 
 The serial version of this program utilizes video feedback to:
 1. Start the raid early when the lobby is full and all players are ready.
