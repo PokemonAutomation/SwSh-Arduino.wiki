@@ -47,6 +47,8 @@ If you care about your den, get rid of all your wishing pieces. They are easy to
 3. Save
 4. Return game to overworld
 5. Navigate to the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu)
+6. Plug in micro-controller to start the program
+   - Or "Start Program" via serial UART if you have the setup for advanced programs
 
    > If hosting online, ensure you have a strong internet connection.
 
