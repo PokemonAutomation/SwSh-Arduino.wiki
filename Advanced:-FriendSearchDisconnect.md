@@ -1,3 +1,5 @@
+# Friend Search Disconnect
+
 ## Program Description
 
 Disconnect from the internet using the friend search method.
