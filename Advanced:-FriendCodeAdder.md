@@ -1,3 +1,5 @@
+# Friend Code Adder
+
 ## Program Description
 
 Quickly and easily add friend codes. Copy paste friend codes to the program and let it enter them for you.
