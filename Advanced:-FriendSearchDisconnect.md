@@ -1,4 +1,4 @@
-# Friend Search Disconnect
+## Program Description
 
 Disconnect from the internet using the friend search method.
 
@@ -8,18 +8,21 @@ This program is useful for activating the Y-COMM glitch while playing on the com
 
 Therefore, friend-search is the only remaining option.
 
-## Instructions
+### Instructions
 
-- You are inside the game. (not the Switch Home or settings)
-- The device is the primary controller.
-- Run this program.
+1. You are inside the game. (not the Switch Home or settings)
+2. The device is the primary controller.
+3. Run this program.
 
 The program will quickly enter the Switch Home, navigate to the specified user profile, and perform a friend-search to disconnect from the internet.
+
+### How to Use
 
 To activate Y-COMM glitch using this program:
 
 1. Use keyboard controls.
-2. Open up Y-COMM.
+   - Keyboard input text on program must be purple
+2. Open up Y-COMM in game.
 3. Connect to the internet.
 4. Start a link battle.
 5. As soon as you match with someone, click "Start Program...".
