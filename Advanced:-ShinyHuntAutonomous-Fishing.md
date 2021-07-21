@@ -1,4 +1,4 @@
-# Program Name
+# Shiny Hunt (Autonomous) - Fishing
 
 ## Program Description
 
