@@ -8,7 +8,7 @@ This program will shiny hunt the berry tree encounters.
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-BerryTree.jpg" width="800">
 
-Unlike the Shiny Hunt (Unattended) programs, the Autonomous programs require *no* calibration. This program will detect a shiny from its animation.
+Unlike the Shiny Hunt (Unattended) programs, the Autonomous programs require *no* calibration. This program needs a capture card to detect a shiny from its animation.
 
 ### Setup of Settings
 
@@ -74,3 +74,9 @@ These are advanced settings. You shouldn’t need to touch these unless somethin
 ### Exit Battle Timeout:
 
 After running, wait this long to return to the overworld. The program will resume before this time if it detects that that the battle has ended.
+
+***
+
+### Video Feedback:
+
+**This program requires video feedback.**
