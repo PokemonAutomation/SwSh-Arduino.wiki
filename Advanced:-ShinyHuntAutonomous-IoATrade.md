@@ -1,8 +1,10 @@
-# Shiny Hunt Autonomous - Isle of Armor Trade
+# Shiny Hunt (Autonomous) - IoA Trade
 
-This is the autonomous version of [ShinyHuntUnattended-IoATrade](.https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-IoATrade).
+## Program Description
 
-This program will automatically hunt for a shiny Regina trade and stop on a shiny. It fully utilizes video feedback and has these advantages over the unattended version of this program:
+This is the autonomous version of [ShinyHuntUnattended-IoATrade](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-IoATrade).
+
+This program will automatically hunt for a shiny Regina trade and stop on a shiny. It requires video feedback and has these advantages over the unattended version of this program:
 - No calibration is needed. This program will detect a shiny from its shiny icon.
 - When a shiny is found, this program will save a video of the encounter.
 - Autonomous programs are faster than their unattended counterparts since they use feedback instead of timed waits.
@@ -13,24 +15,37 @@ This program will automatically hunt for a shiny Regina trade and stop on a shin
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-IoATrade.jpg" width="800">
 
-## Instructions:
-- Screen size must be 100%.
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- The Pokémon that you will be trading away must be in the first party slot.
-- The menu icons are in their default locations:
-  - The Pokédex must be in the upper-left corner.
-  - The Pokémon option must be in the 1st row, 2nd from the left. 
-- The cursor in the menu is over the "Pokédex" option.
-- You must be standing in front of the lady who will do the trade.
-- You must be saved in the above position.
-- You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-When a shiny is found, the program will save a video of the encounter.
+1. Screen size: Must be 100% within the Switch settings
+2. Video Resolution: 1280 x 720 or higher in program settings
+   > Shiny detection is not reliable at low resolutions.
+3. Test Speed: Fast
+4. Casual mode: Off
+5. System time: Un-synced
+6. VS (Y-Comm) glitch must be active
+7. Setup in-game menu as follows (default locations):
+   * The Pokédex button must be in the upper-left corner.
+   * The Pokémon button must be in the 1st row, 2nd from the left. 
 
-## Options:
+### Setup of Party
+1. The Pokémon that you will be trading away must be in the first party slot.
+
+### Instructions
+
+1. Stand in front of the lady who will do the trade.
+2. Enter the menu and place cursor over the "Pokédex" button.
+3. Close the menu by pressing "B".
+4. Save by pressing "R".
+   > This ensures your cursor stays over the "Pokédex" button.
+5. Return to overworld (not inside the menu).
+6. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### Default Program Settings
+
+* When the desired shiny is found, the program will save a video of the encounter.
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -52,3 +67,9 @@ These are advanced settings. You shouldn’t need to touch these unless somethin
 ### Mash to Trade Delay:
 
 This is how long from when you start the trade to when the trade ends. You shouldn’t need to change this.
+
+***
+
+### Video Feedback:
+
+**This program requires video feedback.**
