@@ -1,14 +1,12 @@
-# Shiny Hunt Autonomous - Overworld
+# Shiny Hunt (Autonomous) - Overworld
+
+## Program Description
 
 This is the "overworld encounter bot". It is the fastest and most advanced of the autonomous encounter bots that this package currently has.
 
 This program will randomly seek out and encounter overworld Pokémon until it finds a shiny.
 
-- No calibration is needed. This program will detect a shiny from its animation.
-- When a shiny is encountered, this program will save a video of the encounter.
-- This program will keep track of encounter statistics.
-
-This program is still in development. All features are subject to change. The program currently does not work in Glimwood Tangle. If you want to hunt authentic Sinistea, go to the Old Cemetery in the Crown Tundra.
+> This program is still in development. All features are subject to change. The program currently does not work in Glimwood Tangle. If you want to hunt authentic Sinistea, go to the Old Cemetery in the Crown Tundra.
 
 [Demo Video.mov (Ralts)](https://cdn.discordapp.com/attachments/755635697737531544/828071762595807282/2021-04-03_19-50-51.mp4)
 
@@ -17,69 +15,64 @@ This program is still in development. All features are subject to change. The pr
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Overworld.jpg" width="800">
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Overworld-1.jpg" width="800">
 
-## Instructions:
-- Screen size must be 100%.
-- Video resolution is 1280 x 720 or higher. Shiny detection is not reliable at low resolutions.
-- If playing in an Asian language, your video resolution should be 1080p. Text recognition is more accurate at higher resolutions.
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- Your lead Pokémon is not following you around. (Applies to Isle of Armor and Crown Tundra)
-- Your lead Pokémon must not be shiny. (this will cause false positive detections)
-- You are standing in a grassy area with overworld spawns.
-- You must be zoomed out to maximize the view. (needed for accurate trajectory calculation)
-- You are not on your bike. (needed for correct trajectory movement)
-- You must be saved in the above position. The program will reset if it gets stuck.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-**Recommended for Performance:**
-- Have the Shiny Charm. This triples the chance to find a shiny.
-- Your lead Pokémon does not have high happiness.
-- Your lead Pokémon does not have an ability that activates upon entry to battle.
-- Get rid of all the nearby strong spawns. They tend to pull you away from the grassy area.
+1. Screen size: Must be 100% within the Switch settings
+2. Video Resolution: 1280 x 720 or higher in program settings
+   > Shiny detection is not reliable at low resolutions.
+   > If playing in an Asian language, your video resolution should be 1080p. Text recognition is more accurate at higher resolutions.
+3. Test Speed: Fast
+4. Casual mode: Off
+5. System time: Un-synced
+6. VS (Y-Comm) glitch must be active
 
-When a shiny is found, the program will save a video of the encounter.
+### Setup of Party
+1. Your lead Pokémon is not following you around. (Applies to Isle of Armor and Crown Tundra)
+2. Your lead Pokémon must not be shiny. (This will cause false positive detection)
+
+   > **Recommended for Performance:**
+   > - Have the Shiny Charm. This triples the chance to find a shiny.
+   > - Your lead Pokémon does not have high happiness.
+   > - Your lead Pokémon does not have an ability that activates upon entry to battle.
+   > - Get rid of all the nearby strong spawns. They tend to pull you away from the grassy area.
+
+### Instructions
+
+1. You are standing in a grassy area with overworld spawns.
+   * You must be zoomed out to maximize the view. (Needed for accurate trajectory calculation)
+   * You are not on your bike. (Needed for correct trajectory movement)
+2. Save.
+3. Return to overworld (not inside the menu).
+4. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### Default Program Settings
+
+- No calibration is needed. This program uses the capture card to detect a shiny from its animation.
+- When a shiny is encountered, this program will save a video of the encounter.
+- This program will keep track of encounter statistics.
+- If the program gets stuck, it will reset the game. Thus putting you where you last saved.
 
 ## Encounter Type Recommendations:
 
 By default, the program is configured to randomly target everything. Here are some recommendations if you are trying to hunt something specific.
 
-**Grass (Random) Encounters:**
+| Encounter Type | Example Pkmn | Mark Priority | Trigger Method |
+| --- | --- | --- | --- |
+| Grass (Random) |   |  `Exclamation Marks Only (Ignore Question Marks)` | `Circle 3 times, then whistle 3 times.` |
+| Overworld (Non-fleeing) |   | `Question Marks Only (Ignore Exclamation Marks)` | `Whistle 3 times, then circle once.` or `Circle 3 times, then whistle 3 times.` |
+| Overworld (Fleeing) | Ralts - reacts with '!', then flees | `Prioritize Exclamation Marks` | `Whistle 3 times, then circle once.` |
+| Overworld (No Reaction) | Hattrem - walks up to you, but no reaction mark | `Question Marks Only (Ignore Exclamation Marks)` | `Circle 3 times, then whistle 3 times.` |
+| "Fan Favorite" | Sinistea (Old Cemetery) | `No Preference` | `Circle 3 times, then whistle 3 times.` |
 
-- Mark Priority: `Exclamation Marks Only (Ignore Question Marks)`
-- Trigger Method: `Circle 3 times, then whistle 3 times.`
+> **Notes:**
+> Trigger Methods `Whistle Only` and `Circle Only` are generally not recommended. Though the options are there if you want to experiment.
+> - `Whistle Only` will get stuck in a large grassy area if there are no Pokémon near you.
+> - `Whistle Only` combined with `Exclamation Marks Only (Ignore Question Marks)` will get stuck if the Pokémon walk up to you, but don't attack.
+> - `Circle Only` will get stuck if you manage to get just outside of the grassy area. Normally, whistling will trigger a mark reaction to pull you back to the grass.
 
-**Overworld Encounters (non-fleeing):**
+***
 
-- Mark Priority: `Question Marks Only (Ignore Exclamation Marks)`
-- Trigger Method: `Whistle 3 times, then circle once.` or `Circle 3 times, then whistle 3 times.`
-
-**Overworld Encounters (fleeing):**
-
-Example: Ralts - reacts with exclamation mark, then flees.
-- Mark Priority: `Prioritize Exclamation Marks`
-- Trigger Method: `Whistle 3 times, then circle once.`
-
-**Overworld Encounters (non-reacting):**
-
-Example: Hattrem - walks up to you, but never reacts with a mark.
-
-- Mark Priority: `Question Marks Only (Ignore Exclamation Marks)`
-- Trigger Method: `Circle 3 times, then whistle 3 times.`
-
-**Sinistea (Old Cemetery):**
-
-- Mark Priority: `No Preference`
-- Trigger Method: `Circle 3 times, then whistle 3 times.`
-
-**Notes:**
-
-Trigger Methods `Whistle Only` and `Circle Only` are generally not recommended. Though the options are there if you want to experiment.
-- `Whistle Only` will get stuck in a large grassy area if there are no Pokémon near you.
-- `Whistle Only` combined with `Exclamation Marks Only (Ignore Question Marks)` will get stuck if the Pokémon walk up to you, but don't attack.
-- `Circle Only` will get stuck if you manage to get just outside of the grassy area. Normally, whistling will trigger a mark reaction to pull you back to the grass.
-
-## Options:
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -150,3 +143,9 @@ After running, wait this long to return to the overworld. The program will resum
 ### Target Circling:
 
 After moving towards a Pokémon, make a circle. This increases the chance of encountering the Pokémon if it has moved or if the trajectory missed.
+
+***
+
+### Video Feedback:
+
+**This program requires video feedback.**
