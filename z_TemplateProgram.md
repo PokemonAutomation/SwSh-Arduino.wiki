@@ -31,6 +31,8 @@ _Include information about how the program is setup with default options._
 
    > _Notes and warnings to be bold and in a block quote_
 
+***
+
 ### Options
 
 _Explain what the different options do_
