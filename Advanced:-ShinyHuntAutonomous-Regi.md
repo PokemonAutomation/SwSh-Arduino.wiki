@@ -1,8 +1,10 @@
-# Shiny Hunt Autonomous - Regi
+# Shiny Hunt (Autonomous) - Regi
+
+## Program Description
 
 This is the autonomous version of [ShinyHuntUnattended-Regi](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regi).
 
-This program will automatically hunt for a shiny Regi golem and automatically stop on a shiny. It fully utilizes video feedback and has these advantages over the unattended version of this program:
+This program will automatically hunt for a shiny Regi golem and automatically stop on a shiny. It requires video feedback and has these advantages over the unattended version of this program:
 - No calibration is needed. This program will detect a shiny from its animation.
 - When a shiny is encountered, this program will save a video of the encounter.
 - This program will distinguish star shinies from square shinies.
@@ -18,29 +20,51 @@ This program will automatically hunt for a shiny Regi golem and automatically st
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regi.jpg" width="800">
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regi-Square.jpg" width="800">
 
-## Instructions:
-- Screen size must be 100%.
-- Video resolution is 1280 x 720 or higher. Shiny detection is not reliable at low resolutions.
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- You must have 7 or more badges or you cannot catch the Regi.
-- Your lead Pokémon must be able to run away. (faster or holding Smoke Ball)
-- Your lead Pokémon must not be shiny. (this will cause false positive detections)
-- You must be standing in front the statue with no lights activated.
-- For Regieleki and Regidrago, you must be locked into your choice. (No extra prompt talking to statue.)
-- You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-**Recommended for Performance:**
-- Your lead Pokémon does not have high happiness.
-- Your lead Pokémon does not have an ability that activates upon entry to battle.
+1. Screen size: Must be 100% within the Switch settings
+2. Video Resolution: 1280 x 720 or higher in program settings
+   > Shiny detection is not reliable at low resolutions.
+3. Test Speed: Fast
+4. Casual mode: Off
+5. System time: Un-synced
+6. VS (Y-Comm) glitch must be active
+7. In-Game Badges: Must have 7 or more or you cannot catch the Regi
 
-When the desired shiny is found, the program will save a video of the encounter.
+### Setup of Party
+1. Your lead Pokémon must be able to run away. (Faster or holding Smoke Ball)
+2. Your lead Pokémon must not be shiny. (This will cause false positive detection)
 
-Note that the Shiny Charm does not work on the Regis.
+   > **Recommended for Performance:**
+   > - Your lead Pokémon does not have high happiness.
+   > - Your lead Pokémon does not have an ability that activates upon entry to battle.
+   > Note: The Shiny Charm does not work on the Regis.
 
-## Options:
+### Instructions
+
+1. Check there are no lights activated.
+2. Stand in front of the statue.
+3. Save.
+4. Return to overworld (not inside the menu).
+5. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+   > **If hunting for Regieleki or Regidrago, you must be locked into your choice.**
+   >    1. Light the floor with your choice.
+   >    2. Interact with the statue.
+   >    3. Run from the battle.
+   >    4. Follow instructions 1-5 above.
+
+### Default Program Settings
+
+- No calibration is needed. This program uses the capture card to detect a shiny from its animation.
+- When a shiny is encountered, this program will save a video of the encounter.
+- Default settings are to stop on any shiny. If you wish to search for a square Regi, check the box in the settings to only stop on square.
+- This program will keep track of encounter statistics.
+- If the program gets stuck, it will exit and re-enter the building.
+
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -74,3 +98,9 @@ After running, wait this long to return to the overworld. The program will resum
 ### Transition Delay:
 
 The time needed to enter and exit the building during a correction.
+
+***
+
+### Video Feedback:
+
+**This program requires video feedback.**
