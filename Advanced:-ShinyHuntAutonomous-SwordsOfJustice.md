@@ -1,4 +1,6 @@
-# Shiny Hunt Autonomous - Swords of Justice
+# Shiny Hunt (Autonomous) - Swords of Justice
+
+## Program Description
 
 This is the autonomous version of [ShinyHuntUnattended-SwordsOfJustice](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-SwordOfJustice).
 
@@ -11,31 +13,42 @@ This program will automatically hunt for a shiny Sword of Justice and automatica
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-SwordsOfJustice.jpg" width="800">
 
-## Instructions:
-- Screen size must be 100%.
-- Video resolution is 1280 x 720 or higher. Shiny detection is not reliable at low resolutions.
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- Airplane mode must be off.
-- You must be offline.
-- The cursor in the menu is over the "Pokémon Camp" option.
-- Your lead Pokémon must be faster than the Sword of Justice.
-- Your lead Pokémon must not be shiny. (this will cause false positive detections)
-- You must have no Pokémon in your party with max happiness. This can add delays in the camp.
-- You must have previously defeated or ran away from the Sword of Justice so that it is no longer present.
-- You must be standing exactly on the spawn point of the Sword of Justice.
-- You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-**Recommended for Performance:**
-- Have the Shiny Charm. This triples the chance to find a shiny.
-- Your lead Pokémon does not have high happiness.
-- Your lead Pokémon does not have an ability that activates upon entry to battle.
+1. Screen size: Must be 100% within the Switch settings
+2. Video Resolution: 1280 x 720 or higher in program settings
+   > Shiny detection is not reliable at low resolutions.
+3. Test Speed: Fast
+4. Casual mode: Off
+5. System time: Un-synced
+
+### Setup of Party
+1. Your lead Pokémon must be faster than the Sword of Justice.
+2. Your lead Pokémon must not be shiny. (this will cause false positive detections)
+3. You must have no Pokémon in your party with max happiness. This can add delays in the camp.
+
+   > **Recommended for Performance:**
+   > - Have the Shiny Charm. This triples the chance to find a shiny.
+   > - Your lead Pokémon does not have high happiness.
+   > - Your lead Pokémon does not have an ability that activates upon entry to battle.
+
+### Instructions
+
+1. You must have previously defeated or ran away from the Sword of Justice so that it is no longer present.
+2. Stand exactly on the spawn point of the Sword of Justice.
+2. You must be offline.
+3. Open the menu and put the cursor over the "Pokémon Camp" option.
+4. Hit "B" to close the menu.
+5. You must be in the overworld. (not inside the menu)
+6. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### Default Program Settings
 
 When a shiny is found, the program will save a video of the encounter.
 
-## Options:
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -65,3 +78,9 @@ After running, wait this long to return to the overworld. The program will resum
 ### Enter Camp Delay:
 
 Wait this long after entering camp before you leave.
+
+***
+
+### Video Feedback:
+
+**This program requires video feedback.**
