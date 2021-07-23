@@ -1,4 +1,6 @@
-# Shiny Hunt Autonomous - Strong Spawn
+# Shiny Hunt (Autonomous) - Strong Spawn
+
+## Program Description
 
 This is the autonomous version of [ShinyHuntUnattended-StrongSpawn](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-StrongSpawn).
 
@@ -11,37 +13,40 @@ This program will automatically hunt for a shiny strong spawn and automatically 
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-StrongSpawn.jpg" width="800">
 
-## Instructions:
+### Setup of Settings
 
-**General Requirements:**
-- Screen size must be 100%.
-- Video resolution is 1280 x 720 or higher. Shiny detection is not reliable at low resolutions.
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- Your lead Pokémon must be able to run away. (faster or holding Smoke Ball)
-- Your lead Pokémon must not be shiny. (this will cause false positive detections)
-- Change the date to one that has the appropriate weather for your desired strong spawn.
+1. Screen size: Must be 100% within the Switch settings
+2. Video Resolution: 1280 x 720 or higher in program settings
+   > Shiny detection is not reliable at low resolutions.
+3. Test Speed: Fast
+4. Casual mode: Off
+5. System time: Un-synced
+6. Switch Date: Change the date to one that has the appropriate weather for your desired strong spawn.
 
-**Setup Instructions:** (There are many ways to do this. This is just an example.)
+### Setup of Party
+1.  Your lead Pokémon must be able to run away. (faster or holding Smoke Ball)
+2.  Your lead Pokémon must not be shiny. (this will cause false positive detection)
+   > **Recommended for Performance:**
+   > - Have the Shiny Charm. This triples the chance to find a shiny.
+   > - Your lead Pokémon does not have high happiness.
+   > - Your lead Pokémon does not have an ability that activates upon entry to battle.
+
+### Run Program Instructions
+
+> There are many ways to do this. The below is just an example.
+
 1. Despawn the Pokémon by fighting it and running, defeating, or catching it.
 2. Stand directly on the spawn spot for your desired Pokémon.
 3. Activate the VS (Y-COMM) glitch.
+4. Navigate to the Date and Time menu.
 4. Change the date forward and backwards one day. (This forces a day skip while resetting the date.)
 5. Save the game.
+6. Close the game.
+7. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-**Run Program Instructions:**
-- The game must be closed.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+***
 
-**Recommended for Performance:**
-- Have the Shiny Charm. This triples the chance to find a shiny.
-- Your lead Pokémon does not have high happiness.
-- Your lead Pokémon does not have an ability that activates upon entry to battle.
-
-When a shiny is found, the program will save a video of the encounter.
-
-## Options:
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -55,8 +60,17 @@ After finding a shiny, go to the Switch Home to idle. Turn this off for unattend
 
 Every this many hours, rollback the time by this many hours. This keeps the time constant to prevent the weather from changing. It also allows you to target time-specific marks. Set this to zero to disable this feature.
 
+***
 
-## Advanced Settings:
-These are advanced settings. You shouldn’t need to touch these unless something isn’t working and you’re trying to debug it yourself.
+### Video Feedback:
 
-(none for this program)
+**This program requires video feedback.**
+
+***
+
+## Troubleshooting
+
+If you start the program and the target Pokémon does not pop-up below you:
+1. Stop the program.
+2. Move to where the Pokémon spawned.
+3. Redo the steps in "Run Program Instructions".
