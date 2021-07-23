@@ -1,4 +1,6 @@
-# Shiny Hunt Autonomous - Regigigas2
+# Shiny Hunt (Autonomous) - Regigigas 2
+
+## Program Description
 
 This is the autonomous version of [ShinyHuntUnattended-Regigigas2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regigigas2).
 
@@ -16,39 +18,55 @@ This program will automatically hunt for Regigigas and automatically stop on a s
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regigigas2.jpg" width="800">
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Regigigas2-Square.jpg" width="800">
 
+### Setup of Settings
 
-## Instructions:
-- Screen size must be 100%.
-- Video resolution is 1280 x 720 or higher. Shiny detection is not reliable at low resolutions.
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- Your lead Pokémon must not be shiny. (this will cause false positive detections))
-- *The first move on your lead Pokémon must be able to OHKO the Regigigas. (see below)*
-- You must be saved in front of the Regigigas den.
-- The `REVERSAL_PP` parameter must be set to no more than the amount of PP of your second move.
-- You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+1. Screen size: Must be 100% within the Switch settings
+2. Video Resolution: 1280 x 720 or higher in program settings
+   > Shiny detection is not reliable at low resolutions.
+3. Test Speed: Fast
+4. Casual mode: Off
+5. System time: Un-synced
 
-**Recommended for Performance:**
-- Battle animations are off.
-- Your lead Pokémon does not have high happiness.
-- Your lead Pokémon does not have an ability that activates upon entry to battle.
-- The first move on your lead Pokémon (Reversal) is fully PP up’ed to 24 PP.
-
-**As of this writing, there is only one known way to ensure a OHKO on Regigigas:**
-1. Your Pokémon is fighting type (for STAB).
-2. Your Pokémon has only 1 HP. (base power 200) Use the move Endure to help get to 1 HP.
-3. Your Pokémon is holding a Choice Band.
-4. The move being used is Reversal.
-5. Your Pokémon has a very high attack stat. (high base stat + 252 EVs + 31 IV + beneficial nature)
+### Setup of Party
+1. Your lead Pokémon must not be shiny. (this will cause false positive detections)
+2. *The first move on your lead Pokémon must be able to OHKO the Regigigas. (see below)*
+   > **As of this writing, there is only one known way to ensure a OHKO on Regigigas:**
+   > 1. Your Pokémon is fighting type (for STAB).
+   > 2. Your Pokémon has only 1 HP. (base power 200) Use the move Endure to help get to 1 HP.
+   > 3. Your Pokémon is holding a Choice Band.
+   > 4. The move being used is Reversal.
+   > 5. Your Pokémon has a very high attack stat. (high base stat + 252 EVs + 31 IV + beneficial nature)
 
 Here is an example of a lead Pokémon that is properly setup to guarantee a OHKO on Regigigas.
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-Regigigas2-0.png" width="400"> <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-Regigigas2-1.png" width="400">
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-Regigigas2-2.png" width="400">
 
-## Options:
+   > **Recommended for Performance:**
+   > - Battle animations are off.
+   > - Your lead Pokémon does not have high happiness.
+   > - Your lead Pokémon does not have an ability that activates upon entry to battle.
+   > - The first move on your lead Pokémon (Reversal) is fully PP up’ed to 24 PP.
+
+### Instructions
+
+1. Stand in front of the Regigigas den.
+2. The `REVERSAL_PP` parameter must be set to no more than the amount of PP of your second move.
+3. Save. 
+4. You must be in the overworld. (not inside the menu)
+5. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### Default Program Settings
+
+ - No calibration is needed. This program uses the capture card to detect a shiny from its animation.
+ - When a shiny is encountered, this program will save a video of the encounter.
+ - Default settings are to stop on any shiny. If you wish to search for a square Regigigas, check the box in the settings to only stop on square.
+ - This program will keep track of encounter statistics.
+ - If the program gets stuck, it will exit and re-enter the building.
+
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -79,3 +97,9 @@ These are advanced settings. You shouldn’t need to touch these unless somethin
 ### Catch to Overworld Delay:
 
 The amount of time from when you choose not to catch Regigigas to when you return to the overworld.
+
+***
+
+### Video Feedback:
+
+**This program requires video feedback.**
