@@ -40,6 +40,7 @@ Appendix
 - [Change Grip Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu)
 - [Day Skippers](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers)
 - [Global Settings](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings)
+- [How to host your first Raid](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-How-to-host-your-first-raid)
 - [Maximizing Switch Stability](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-MaximizingSwitchStability)
 - [Pokemon Walls](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-PokemonWalls)
 - [Program Compatibility](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-Program-Compatibility)
