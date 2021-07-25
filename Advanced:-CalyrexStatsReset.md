@@ -34,7 +34,7 @@ In order to check that everything is working properly, I encourage you to let it
 
 ### Start location:
 
-If set to start in Switch Home, you must disconnect all other controllers.
+If set to start in game, you must disconnect all other controllers.
 
 ### Go Home when Done:
 
