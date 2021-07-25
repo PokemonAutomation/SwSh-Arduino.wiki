@@ -6,29 +6,40 @@ Repeatedly catch calyrex (and its horse) until you get the stats you want.
 
 This program will automatically hunt for Calyrex (and its horse) and automatically stop based on the stop condition you've picked.
 
+## Preparation Instructions
+
+1. Check your language is supported
+   1. As of this time, only French is supported
+2. Screen size: Must be 100% within the Switch settings
+3. Video Resolution: 1280 x 720 or higher in program settings
+4. Navigate to the Pokémon PC and press "+" until the IVs of the Pokémon in your boxes are shown
+   1. You need to have unlocked the IV judge for this functionality
+5. Exit the PC and enter your the Bag menu
+6. Favorite the ball you want to catch Calyrex in
+   1. Un-favorite any other balls to ensure the program only navigates to the ball you want to catch Calyrex in.
+   2. You must have 60+ of the ball type available as the battle will last a maximum of 60 turns.
+
+## Party Setup
+
+1. Your lead Pokémon must be able to "wall Calyrex"
+   1. This means Calyrex is unable to damage your Pokémon
+   2. See the associated [Pokémon Walls](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-PokemonWalls) appendix page.
+
 ## Instructions
 
-- Press the '+' button until the IVs of Pokémon in your boxes are shown (you need to have unlocked the IV checker for this).
+1. Have exactly 4 Pokémon in your party.
+   1. Lead Pokémon being your wall!
+2. Stand directly in front of Calyrex
+3. Arrange the menu as specified:
+   1. The Pokémon icon shall be on the top row, second from the left (default location).
+   2. The Bag icon shall be on the top row, third from the left (default location).
+   3. Put the cursor over the top left icon (default is Mystery Gift).
+   4. Close the menu.
+4. Save.
+   1. The program will press "A" to start the encounter
+5. Run the program.
 
-- Have the ball you want to catch calyrex in the only favorited ball. That way, pressing the left button will pick this ball and use it again and again.
-
-- Have enough (at least 60 is perfect because the battle last at max 60 turns) of that ball type to be able to keep throwing them at him.
-
-- Have a pokemon that can wall calyrex See the associated [Pokémon Walls](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-PokemonWalls) appendix page.
-
-- Check your language is supported (french only as of now).
-
-- Save directly in front of calyrex, ready to press "a" to fight him.
-
-- Have exactly 4 pokemons in your party.
-
-- Have the top left item selected while being in the menu (button "x")
-
-- Have the pokemon item being the second item of the top row.
-
-- Have the bag item being the third item of the top row.
-
-In order to check that everything is working properly, I encourage you to let it run first with masterball for an easy catch that would allow you to fix your setup if needed.
+> **NOTE:** In order to check that everything is working properly, I encourage you to let it run first with masterball for an easy catch that would allow you to fix your setup if needed.
 
 ## Options
 
