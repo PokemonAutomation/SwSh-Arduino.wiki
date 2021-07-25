@@ -1,25 +1,44 @@
 # Stats Reset
 
+## Program Description
+
 Reset gift Pokémon for desired stats.
 
 You can't shiny-hunt these, so you might as well go for stats...
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/SerialPrograms/images/StatsReset.png" width="1000">
 
-## Instructions:
-- Screen size must be 100%.
-- Video resolution is 1280 x 720 or higher. Text recognition is not reliable at low resolutions.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- The menu icons are in their default locations:
-  - The Pokémon option must be in the 1st row, 2nd from the left.
-- Your party is full.
-- The first slot (upper-left) in your current box is empty.
-- Your box system must have the stats display set to the IV checker.
-- Stand in front of the person who gives you the gift Pokémon. (or in front of Poipole)
-- You must be in the overworld. (not inside the menu)
-- You must be saved in the above position.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
+
+1. Screen size: Must be 100% within the Switch settings
+2. Video Resolution: 1280 x 720 or higher in program settings
+   > Shiny detection is not reliable at low resolutions.
+3. Test Speed: Fast
+4. Casual mode: Off
+5. Setup of menu icons are in their default locations
+   1. The Pokémon option must be in the 1st row, 2nd from the left.
+6. Navigate to the Pokémon PC and press "+" until the IVs of the Pokémon in your boxes are shown
+   1. You need to have unlocked the IV judge for this functionality
+
+### Party and Box Setup
+
+1. Party Setup: Your party is full.
+2. Box Setup: The first slot (upper-left) in your current box is empty.
+
+### Instructions
+
+1. Stand in front of the person who gives you the gift Pokémon. (or in front of Poipole)
+2. Save.
+3. Return to the overworld. (not inside the menu)
+4. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### Default Program Settings
+
+This program requires you to input what stat range you want to search for.
+
+***
+
+### Options
 
 ## Options:
 
@@ -40,3 +59,9 @@ The Pokémon you are resetting for.
 ### Stats:
 
 The desired IV spread for each stat.
+
+***
+
+### Video Feedback:
+
+**This program requires video feedback.**
