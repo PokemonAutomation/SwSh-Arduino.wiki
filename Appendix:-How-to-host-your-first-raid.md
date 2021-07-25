@@ -143,4 +143,4 @@ This method is if you want to host the entire den. The game will randomly cycle 
 2. Use [AutoHost Rolling](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-AutoHost-Rolling) to host!
    > Follow the instruction on the page for correct setup and use.
 
-> Written by doge_stig#9159
+`Written by doge_stig#9159`
