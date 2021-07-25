@@ -1,7 +1,7 @@
 # Program Compatibility
 
 You're probably here because you want an easy table of what your device can and cannot run. 
-> Last updated 7/4/21
+> Last updated 7/25/21
 
 ### Basic Programs
 
