@@ -110,3 +110,10 @@ If Check Horse stats is set to true, the required Sp. Def's IVs.
 ### Horse Speed:
 
 If Check Horse stats is set to true, the required Speed's IVs.
+
+
+***
+
+### Video Feedback:
+
+**This program requires video feedback.**
