@@ -7,6 +7,7 @@ You're probably here because you want an easy table of what your device can and 
 
 | Program | Uno R3 | Teensy | ProMicro |
 | --- | --- | --- | --- |
+| Curry Hunter | X | X | X |
 | Friend Delete | X | X | X |
 | PABotBase | X | X | X |
 | TurboA | X | X | X |
@@ -82,6 +83,7 @@ You're probably here because you want an easy table of what your device can and 
 | ShinyHuntUnattended - SoJ | X | X | X |  |
 | ShinyHuntUnattended - Strong Spawn | X | X | X |  |
 | ShinyHuntUnattended - Regigigas2 | X | X | X |  |
+| Calyrex Stats Reset | X | X | X | Yes |
 | Stats Reset | X | X | X | Yes |
 | Purple Beam Finder | X | X | X | Yes |
 | ShinyHuntAutonomous - Regi | X | X | X | Yes |
