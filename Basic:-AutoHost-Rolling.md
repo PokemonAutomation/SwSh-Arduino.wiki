@@ -10,7 +10,7 @@ This is the all-in-one autohost that can host all of the following:
    - Host a den that is locked on a single mon
    - **To host a hard-locked den:** Set N to zero.
 
-- [Soft-locked Dens](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic%3A-AutoHost-Rolling/_edit#hosting-a-soft-lock)
+- [Soft-locked Dens](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-AutoHost-Rolling#hosting-a-soft-lock)
    - Host's a singular soft-locked mon _but_ maintains a backup save for re-rolling the den
    - **To host a soft-locked den:** Set N to zero and set “BACKUP_SAVE” to true. (see below.)
    - Follow the hyperlink above for instructions specific to hosting a soft-locked den
