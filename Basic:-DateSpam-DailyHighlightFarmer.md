@@ -1,4 +1,6 @@
-# DateSpam-DailyHighlightFarmer
+# Date Spam - Daily Highlight Farmer
+
+## Program Description
 
 Farm the daily highlight watt trader in Crown Tundra. It requires activating the VS glitch.
 
@@ -6,21 +8,23 @@ This program runs at 15.5 seconds per purchase.
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/NativePrograms/images/DateSpam-DailyHighlightFarmer.png" width="800">
 
-## Instructions:
-- Casual mode is off.
-- Your text speed must be set to fast.
-- You must have system time unsynced.
-- The VS (Y-COMM) glitch must be active.
-- You must be standing in front of the daily highlights watt trader in Snowslide Slope.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-This program will not work if the system update window is present. Instead, it will safely enter a do-nothing loop within the settings.
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
+4. Y-Comm glitch must be active
+   1. Verify glitch is active by checking for a "flash" when re-entering the game from the Home menu.
 
-## Serial Output:
+### Instructions
 
-This program outputs the number of purchase attempts. This can be read by the serial programs.
+1. You must be standing in front of the daily highlights watt trader in Snowslide Slope.
+2. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-## Options:
+***
+
+### Options
+
 This program does not have the ability to avoid the system update window. Should the window appear while the program is running, the program will enter a safe do-nothing loop within the Switch settings.
 
 ### Fetch Attempts:
@@ -34,3 +38,19 @@ Perform this many purchases. The only reason to set this number is if you’re a
 const uint16_t SAVE_ITERATIONS  =   0;
 ```
 If set to anything other than zero, the program will periodically save the game at the specified interval. In rare cases, the date-skipping can cause the game to crash, thus periodic saves can be enabled to reduce the amount of work that is lost.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
+This program outputs the number of purchase attempts. This can be read by the serial programs.
+
+***
+
+## Troubleshooting
+
+This program will not work if the system update window is present. Instead, it will safely enter a do-nothing loop within the settings.
