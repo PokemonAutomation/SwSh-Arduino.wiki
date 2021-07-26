@@ -1,4 +1,6 @@
-# DateSpam-LotoFarmer
+# Date Spam - Loto Farmer
+
+## Program Description
 
 LotoFarmer will farm the loto. It requires activating the VS glitch.
 
@@ -6,21 +8,23 @@ This program runs at 18.4 seconds per attempt.
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/NativePrograms/images/DateSpam-LotoFarmer.png" width="800">
 
-## Instructions:
-- Casual mode is off.
-- Your text speed must be set to fast.
-- You must have system time unsynced.
-- The VS (Y-COMM) glitch must be active.
-- You must be standing in front of the PC.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-This program will not work if the system update window is present. Instead, it will safely enter a do-nothing loop within the settings.
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
+4. Y-Comm glitch must be active
+   1. Verify glitch is active by checking for a "flash" when re-entering the game from the Home menu.
 
-## Serial Output:
+### Instructions
 
-This program outputs the number of loto attempts. This can be read by the serial programs.
+1. You must be standing in front of the PC.
+2. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-## Options:
+***
+
+### Options
+
 This program does not have the ability to avoid the system update window. Should the window appear while the program is running, the program will enter a safe do-nothing loop within the Switch settings.
 
 ### Attempts:
@@ -34,3 +38,17 @@ Perform this many loto attempts. The only reason to set this number is if you’
 const uint16_t MASH_B_DURATION  =   8 * TICKS_PER_SECOND;
 ```
 Mash B this long to exit the dialog after attempt. You shouldn’t need to touch this. But for some languages (like German), you may need to increase this by a 1 or 2 seconds.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+This program outputs the number of loto attempts. This can be read by the serial programs.
+
+***
+
+## Troubleshooting
+
+This program will not work if the system update window is present. Instead, it will safely enter a do-nothing loop within the settings.
