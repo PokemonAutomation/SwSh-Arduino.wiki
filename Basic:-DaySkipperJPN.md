@@ -4,8 +4,6 @@
 
 This is the original “7k Skipper”. It is a Japanese day skipper that runs at 7619 skips/hour.
 
-When the program finishes skipping, it will continue to enter/exit the date change menu every 15 seconds without changing the date. This prevents the time from advancing naturally and potentially passing midnight which would result in an extra (unintended) day skip.
-
 ### Setup of Settings
 
 1. System time: Un-synced
