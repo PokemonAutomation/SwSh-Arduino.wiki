@@ -18,14 +18,22 @@ The exact speed will depend on the real life year. For the year 2020, it will ru
 
 Most people use the following workflow:
 
-
-1. Make sure you are in a Pokémon center. (The Isle of Armor dojo is not reliable!)
-2. Navigate to the Date and Time Menu.
-3. Start the script anywhere in the Date/Time menu except the time zone menu. It will automatically find the right place.
-   1. Unlike the JPN date skipper, you do not need to set the starting the date. However you do need to set the current year correctly.
+1. Undock the Switch if it is docked.
+2. Change the Switch region to EU.
+3. Enter the game and go to a Pokémon center.
+   1. The Isle of Armor dojo is not reliable!
+4. Connect to the internet and start a link battle.
+5. When someone is found, turn on airplane mode and keep it on.
+6. Mash B to clear all the messages.
+7. Confirm that the VS glitch is active by leaving and re-entering the game. The screen should flash when you re-enter the game.
+8. Go into settings, then Date and Time menu.
+9. Dock the Switch if desired.
+10. Start the program.
+   * Start the script anywhere in the Date/Time menu except the time zone menu. It will automatically find the right place.
+   * Unlike the JPN date skipper, you do not need to set the starting the date. However you do need to set the current year correctly.
 
    > If the game is a digital copy and the Switch is not the primary, you will not be able to turn on airplane mode for longer skips that take multiple hours. This is because the Switch will periodically check online to see if it’s allowed to keep running the game. Airplane mode prevents this which causes the game to halt.
-   > If this applies to you, either make the Switch the primary, or don’t enable airplane mode. If you opt for the latter, you can expect the day skipper to make a lot more errors.*
+   > If this applies to you, either make the Switch the primary, or don’t enable airplane mode. If you opt for the latter, you can expect the day skipper to make a lot more errors.
 
 ### Default Program Settings
 
@@ -75,4 +83,5 @@ Perform an auto-recovery every this number of skips. This is the recovery routin
 ### Serial Output:
 
    > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
 This program outputs the number of remaining skips. This can be read by the serial programs.
