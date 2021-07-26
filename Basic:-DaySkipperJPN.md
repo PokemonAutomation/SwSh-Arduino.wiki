@@ -1,22 +1,27 @@
-# DaySkipperJPN
+# Day Skipper - JPN
+
+## Program Description
 
 This is the original “7k Skipper”. It is a Japanese day skipper that runs at 7619 skips/hour.
 
 When the program finishes skipping, it will continue to enter/exit the date change menu every 15 seconds without changing the date. This prevents the time from advancing naturally and potentially passing midnight which would result in an extra (unintended) day skip.
 
-## Instructions:
-- The language for your Switch must be set to Japanese (日本語).
-- Set the date to the 1st of a month with 31 days that is not March.
-- You must have system time unsynced.
-- The VS (Y-COMM) glitch must be active.
-- Make sure you are in a Pokémon center. (The Isle of Armor dojo is not reliable!)
-- Start the script anywhere in the Date/Time menu except the time zone menu. It will automatically find the right place.
+### Setup of Settings
 
-**Most people use the following workflow:**
+1. System time: Un-synced
+2. The language for your Switch must be set to Japanese (日本語).
+3. Set the date to the 1st of a month with 31 days that is not March.
+3. The VS (Y-COMM) glitch must be active.
+
+### Instructions
+
+Most people use the following workflow:
+
 1. Undock the Switch if it is docked.
 2. Change the Switch language to Japanese.
 3. Set the date to the 1st of a month with 31 days that is not March.
 4. Enter the game and go to a Pokémon center.
+   1. The Isle of Armor dojo is not reliable!
 5. Connect to the internet and start a link battle.
 6. When someone is found, turn on airplane mode and keep it on.
 7. Mash B to clear all the messages.
@@ -24,16 +29,16 @@ When the program finishes skipping, it will continue to enter/exit the date chan
 9. Go into settings and date time.
 10. Dock the Switch if desired.
 11. Start the program.
+   * Start the script anywhere in the Date/Time menu except the time zone menu. It will automatically find the right place.
 
-*If the game is a digital copy and the Switch is not the primary, you will not be able to turn on airplane mode for longer skips that take multiple hours. This is because the Switch will periodically check online to see if it’s allowed to keep running the game. Airplane mode prevents this which causes the game to halt.*
+   > If the game is a digital copy and the Switch is not the primary, you will not be able to turn on airplane mode for longer skips that take multiple hours. This is because the Switch will periodically check online to see if it’s allowed to keep running the game. Airplane mode prevents this which causes the game to halt.
+   > If this applies to you, either make the Switch the primary, or don’t enable airplane mode. If you opt for the latter, you can expect the day skipper to make a lot more errors.
 
-*If this applies to you, either make the Switch the primary, or don’t enable airplane mode. If you opt for the latter, you can expect the day skipper to make a lot more errors.*
+### Default Program Settings
 
-## Serial Output:
+When the program finishes skipping, it will continue to enter/exit the date change menu every 15 seconds without changing the date. This prevents the time from advancing naturally and potentially passing midnight which would result in an extra (unintended) day skip.
 
-This program outputs the number of remaining skips. This can be read by the serial programs.
-
-## Day Skipper Appendix:
+### Day Skipper Appendix:
 
 It is strongly recommended to read each of these sections. These are common to all the day skippers.
 - [Maximizing Switch Stability](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-MaximizingSwitchStability)
@@ -41,7 +46,9 @@ It is strongly recommended to read each of these sections. These are common to a
 - [How Many Skips are Remaining?](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers#how-many-skips-are-remaining)
 - [Errors and Auto-Corrections](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-DaySkippers#errors-and-auto-corrections)
 
-## Options:
+***
+
+### Options
 
 ### Frame Skips:
 ```
@@ -60,3 +67,13 @@ These are advanced settings. You shouldn’t need to touch these unless somethin
 const uint16_t CORRECTION_SKIPS      =   1000;
 ```
 Perform an auto-recovery every this number of skips. This is the recovery routine that recovers from trapping errors. You shouldn’t need to touch this value.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
+This program outputs the number of remaining skips. This can be read by the serial programs.
