@@ -1,4 +1,6 @@
-# DateSpam-WattFarmer
+# Date Spam - Watt Farmer
+
+## Program Description
 
 WattFarmer will farm watts from a wishing piece beam. It requires activating the VS glitch.
 
@@ -6,30 +8,28 @@ This program runs at 6.9 seconds per fetch. This is about 1 million watts/hour a
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/NativePrograms/images/DateSpam-WattFarmer.png" width="800">
 
-## Instructions:
-- Casual mode is off.
-- Your text speed must be set to fast.
-- You must have system time unsynced.
-- The VS (Y-COMM) glitch must be active.
-- You must be offline.
-- Airplane mode must be off.
-- You must be standing in front of a wishing piece den with watts collected.
-- Your location should be safe from getting attacked by wild Pokémon.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-This program will not work if the system update window is present. Instead, it will safely enter a do-nothing loop within the settings.
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
+4. Y-Comm glitch must be active
+   1. Verify glitch is active by checking for a "flash" when re-entering the game from the Home menu.
+5. You must be offline.
+6. Airplane mode must be off.
 
-## Serial Output:
+   > **Stability Recommendation:** Stand ***behind*** the den so that the beam is directly in front of your character. Sometimes, the program will miss a button press which causes the date-spamming to happen in the game instead of the Switch settings. This will cause the character to move downwards and away from the den if you’re not standing behind it.
 
-This program outputs the number of watt fetch attempts. This can be read by the serial programs.
+### Instructions
 
-## Stability Recommendations:
+1. You must be standing in front of a wishing piece den with watts collected.
+2. Your location should be safe from getting attacked by wild Pokémon.
+3. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-Stand ***behind*** the den so that the beam is directly in front of your character.
+***
 
-Sometimes, the program will miss a button press which causes the date-spamming to happen in the game instead of the Switch settings. This will cause the character to move downwards and away from the den if you’re not standing behind it.
+### Options
 
-## Options:
 This program does not have the ability to avoid the system update window. Should the window appear while the program is running, the program will enter a safe do-nothing loop within the Switch settings.
 
 ### Fetch Attempts:
@@ -44,3 +44,19 @@ Perform this many fetch attempts. The only reason to set this number is if you�
 const uint16_t SAVE_ITERATIONS  =   0;
 ```
 If set to anything other than zero, the program will periodically save the game at the specified interval. In rare cases, the date-skipping can cause the game to crash, thus periodic saves can be enabled to reduce the amount of work that is lost.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
+This program outputs the number of watt fetch attempts. This can be read by the serial programs.
+
+***
+
+## Troubleshooting
+
+This program will not work if the system update window is present. Instead, it will safely enter a do-nothing loop within the settings.
