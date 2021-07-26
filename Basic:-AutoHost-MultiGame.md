@@ -1,8 +1,9 @@
-# AutoHost-MultiGame
+# Auto Host - MultiGame
 
+## Program Description
 This is a multi-game version of [AutoHost-Rolling](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-AutoHost-Rolling).
 
-*Don’t use this program until you have used AutoHost-Rolling and are familiar with all its options. This program is significantly more complicated to setup.*
+> **Don’t use this program until you have used AutoHost-Rolling and are familiar with all its options. This program is significantly more complicated to setup.**
 
 This program will auto-host across multiple game saves with different user profiles. In short, you specify a list of user profiles and auto-host settings. The program will then run down this list and auto-host each game accordingly. Once it has finished hosting everything on the list, it starts from the beginning again.
 
@@ -10,35 +11,31 @@ Other than that, this program has all the same features as AutoHost-Rolling. Som
 
 If you have 8 user profiles and the ability to play both Sword and Shield without changing cartridges, you can theoretically host up to 16 dens with this program.
 
-**Important Warning:**
+> **Important Warning:**
+> 
+> *All auto-hosts carry a risk of destroying the den that is being hosted. The failure case is an error that causes the program to clear the raid and drop a new wishing piece. Dropping a wishing piece is a hard-save and cannot be reversed via backup save.*
+> 
+> If you care about your den, get rid of all your wishing pieces. They are easy to get back later with watt farming.
 
-*All auto-hosts carry a risk of destroying the den that is being hosted. The failure case is an error that causes the program to clear the raid and drop a new wishing piece. Dropping a wishing piece is a hard-save and cannot be reversed via backup save.*
+### Setup for All Switches
 
-If you care about your den, get rid of all your wishing pieces. They are easy to get back later with watt farming.
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
+4. Make sure you have a strong internet connection. (if hosting online)
 
-**Instructions:**
-- You must have system time unsynced.
-- All participating saves must have casual mode off.
-- All participating saves must have their text speed set to fast.
-- Make sure you have a strong internet connection. (if hosting online)
-- All participating saves must be saved in front of a wishing piece den with watts collected.
-- All participating saves should be in a location that is safe from getting attacked by wild Pokémon.
-- If you are hosting from one game version only (Sword or Shield), it must be the 1st slot in the games list.
-- If you are hosting from both Sword and Shield, they must be in slots 1 and 2 of the games list.
-- You must have no games running.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Instructions
 
-*If starting the game requires checking the internet (because it is digital on a non-primary Switch), you will need to open up `PokemonSettings.c` and change `START_GAME_REQUIRES_INTERNET` to true.*
+1. All participating saves must be saved in front of a wishing piece den with watts collected.
+2. All participating saves should be in a location that is safe from getting attacked by wild Pokémon.
+3. If you are hosting from one game version only (Sword or Shield), it must be the 1st slot in the games list.
+4. If you are hosting from both Sword and Shield, they must be in slots 1 and 2 of the games list.
+5. Close all games across all systems.
+6. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-*If any den has uncatchable Pokémon (like Mewtwo or Zeraora), you need to set a flag to bypass that extra prompt. See Uncatchable Pokémon Prompt.*
-
-The serial version of this program utilizes video feedback to:
-1. Start the raid early when the lobby is full and all players are ready.
-2. Wait for any players who don't ready up by the start time.
-
-## Serial Output:
-
-This program outputs the number of raids hosted. This can be read by the serial programs.
+> *If starting the game requires checking the internet (because it is digital on a non-primary Switch), you will need to open up `PokemonSettings.c` and change `START_GAME_REQUIRES_INTERNET` to true.*
+> 
+> *If any den has uncatchable Pokémon (like Mewtwo or Zeraora), you need to set a flag to bypass that extra prompt. See Uncatchable Pokémon Prompt.*
 
 ## Game List:
 
@@ -186,3 +183,21 @@ const uint16_t DELAY_TO_SELECT_MOVE         =   32 * TICKS_PER_SECOND;
 These are all delays related to your internet connection. You may need to adjust these to ensure the auto-host works correctly.
 
 Try with the defaults first. If things don’t work, then try increasing these timings. Likewise, if your internet connection is very fast, feel free to reduce some of these delays.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
+This program outputs the number of raids hosted. This can be read by the serial programs.
+
+### Video Feedback:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A CAPTURE CARD**
+
+The serial version of this program utilizes video feedback to:
+1. Start the raid early when the lobby is full and all players are ready.
+2. Wait for any players who don't ready up by the start time.
