@@ -12,6 +12,7 @@ The exact speed will depend on the real life year. For the year 2020, it will ru
 
 1. System time: Un-synced
 2. The language/region for the Switch must have a date layout of dd/mm/year/hour/min.
+   1. Unlike the JPN date skipper, you do not need to set the starting the date. However you do need to set the current year correctly.
 3. The VS (Y-COMM) glitch must be active.
 
 ### Instructions
@@ -29,8 +30,8 @@ Most people use the following workflow:
 8. Go into settings, then Date and Time menu.
 9. Dock the Switch if desired.
 10. Start the program.
-   * Start the script anywhere in the Date/Time menu except the time zone menu. It will automatically find the right place.
-   * Unlike the JPN date skipper, you do not need to set the starting the date. However you do need to set the current year correctly.
+
+   > Start the script anywhere in the Date/Time menu except the time zone menu. It will automatically find the right place.
 
    > If the game is a digital copy and the Switch is not the primary, you will not be able to turn on airplane mode for longer skips that take multiple hours. This is because the Switch will periodically check online to see if it’s allowed to keep running the game. Airplane mode prevents this which causes the game to halt.
    > If this applies to you, either make the Switch the primary, or don’t enable airplane mode. If you opt for the latter, you can expect the day skipper to make a lot more errors.
