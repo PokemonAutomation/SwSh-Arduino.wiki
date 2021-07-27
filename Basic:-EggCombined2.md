@@ -1,4 +1,6 @@
-# EggCombined2
+# Egg Combined 2
+
+## Program Description
 
 This is the combined egg fetching+hatching program. When used properly, it is nearly as fast as manual hatching.
 
@@ -16,37 +18,39 @@ Be aware that the complexity of this program makes it inherently less reliable t
 
 <img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/NativePrograms/images/EggCombined2.png" width="800">
 
-## Instructions:
-- Casual mode is off.
-- Your text speed must be set to fast. 
-- The “Send to Boxes” option must be set to “Automatic”.
-- Nicknaming needs to be off.
-- Your bike must be fully upgraded.
-- The parents are already deposited at the Route 5 daycare center.
-- Your party must have exactly 1 Pokémon.
-- The one Pokémon in your party MUST be a flame body (or similar) Pokémon.
-- The menu icons are in their default locations:
-  - The Town Map must be in the 2nd row on the far left.
-  - The Pokémon option must be in the 1st row, 2nd from the left.
-- The cursor in the menu is over the "Pokémon" option.
-- You must be on Route 5.
-- You must be on your bike.
-- You must be in the overworld. (not in the menu)
-- There is nothing in front of you that can be interacted with.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-*If you are playing in Japanese or Italian, you need to [set a flag](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#japanese-egg-fetching) or this program will not work.*
+1. Text Speed: Fast
+2. Casual mode: Off
+3. The “Send to Boxes” option must be set to “Automatic”.
+4. Nicknaming needs to be off.
+5. Your bike must be fully upgraded.
+6. The parents are already deposited at the Route 5 daycare center.
+7. The menu icons are in their default locations.
+   1. The Town Map must be in the 2nd row on the far left.
+   2. The Pokémon option must be in the 1st row, 2nd from the left.
 
-## Box Setup:
-- Place entire boxes filled with eggs consecutively*.
-- You must be on the first box of eggs.
-- All the eggs that you are hatching MUST hatch at the same time and at the specified # of steps. Eggs are not allowed to hatch early**.
+> *If you are playing in Japanese or Italian, you need to [set a flag](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#japanese-egg-fetching) or this program will not work.*
 
-*It is okay to have non-eggs mixed in with eggs. But all boxes that you intend to hatch must be completely filled.
+### Party Setup
 
-***Do not use this program on partially hatched eggs. Even a single early hatching egg can break the program.*
+1. Your party must have exactly 1 Pokémon.
+   1. The Pokémon in your party MUST be a flame body (or similar) Pokémon.
 
-## Required Parameters:
+### Pokémon Box Setup
+
+1. Place entire boxes filled with eggs consecutively
+   > It is okay to have non-eggs mixed in with eggs, but all boxes you intend to hatch must be completely filled with something.
+2. You must be on the first box of eggs.
+3. All the eggs that you are hatching MUST hatch at the same time and at the specified # of steps. Eggs are not allowed to hatch early
+   > *Do not use this program on partially hatched eggs. Even a single early hatching egg can break the program.*
+
+> **Failure Cases:**
+> * It is safe to run out of box space. If the egg-fetching wraps around and occupies the current column, the program will fail safely by "re-hatching" the same party over and over again until it's done.
+> * It is NOT safe to hatch an incomplete column due to running out of eggs. This will lead to an incomplete party being loaded which will swallow up newly fetched eggs. These eggs will not hatch at the correct time which will completely break the program.
+> * It is NOT safe for eggs to hatch early. If an egg hatches during a fetch attempt, it can put the program into an unexpected state.
+
+### Required Parameters:
 - `BOXES_TO_HATCH`: You MUST set this to the # of boxes you wish to hatch. Otherwise, you either won't hatch all the eggs you want, or the program goes crazy if you run out of eggs.
 - `STEPS_TO_HATCH`: You MUST set this to the correct step-count for the Pokémon you are hatching. If this is set too small, the program will fail and may unintentionally start a trade. (see Precautions)
 
@@ -54,18 +58,21 @@ The program will hatch eggs in batches of 5 (one column at a time). Once a box i
 
 Newly fetched eggs will be dropped one box ahead of the one that's being hatched. These will spill forward to later boxes as necessary, thus it is possible to set `BOXES_TO_HATCH` to more than what you have. But you will need to monitor the program to make sure it fetches eggs quickly enough to keep up with the hatching.
 
-## Safety Recommendations:
+### Safety Recommendations:
 - As a precaution, it is strongly recommended to be offline. In the event that the eggs do not finish hatching before the program enters the storage system, there is a high chance that it will go into YCOMM and start a trade.
 
-## Failure Cases:
-- It is safe to run out of box space. If the egg-fetching wraps around and occupies the current column, the program will fail safely by "re-hatching" the same party over and over again until it's done.
-- It is NOT safe to hatch an incomplete column due to running out of eggs. This will lead to an incomplete party being loaded which will swallow up newly fetched eggs. These eggs will not hatch at the correct time which will completely break the program.
-- It is NOT safe for eggs to hatch early. If an egg hatches during a fetch attempt, it can put the program into an unexpected state.
+### Run Instructions
 
-## Usage Tips:
-Coming soon as this program becomes better tested and better documented.
+1. Travel to Route 5.
+2. Get on your bike.
+3. Open the menu and place the cursor over the "Pokémon" option.
+4. Hit "B" to return to the overworld (not in a menu).
+5. Check that there is nothing in front of you that can be interacted with.
+6. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-## Options:
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
