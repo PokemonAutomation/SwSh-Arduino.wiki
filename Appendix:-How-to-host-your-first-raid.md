@@ -108,8 +108,12 @@ After verifying how far you are from your shiny frame, you double check the den 
 1. Use the [Den Roller](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-DenRoller) to roll to your shiny frame 3 (or more) frames away.
    1. Follow the instruction on the page for correct setup and use.
 2. When the program whistles at you, stop the program.
-   1. For basic users, this means removing the device from the dock.
-   2. For advanced users, you can stop the program.
+   1. Basic users:
+      1. _Turn your TV sound on_
+      2. This means removing the device from the dock.
+   2. For advanced users:
+      1. Follow the Serial Guide to [Setup Sound](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Serial#step-7-setup-sound).
+      2. you can stop the program.
 3. Enter the raid.
 4. Verify the Pokémon is shiny
    1. If it isn't, go back to seed checking and work your way back here.
