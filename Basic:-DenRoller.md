@@ -1,22 +1,28 @@
-# DenRoller
+# Den Roller
+
+## Program Description
 
 Roll a den forward by N days, show what it is, then reset.
 
 Use this program to roll for a specific Pokémon in your den.
 
-## Instructions:
-- Casual mode is off.
-- Your text speed must be set to fast.
-- You must have system time unsynced.
-- You must be standing in front of a wishing piece den with watts collected.
-- Your location should be safe from getting attacked by wild Pokémon.
-- You must be in the overworld.
-- You must be saved in the above position.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-*If starting the game requires checking the internet (because it is digital on a non-primary Switch), you will need to open up `PokemonSettings.c` and change `START_GAME_REQUIRES_INTERNET` to true.*
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
 
-## Options:
+### Instructions
+
+1. Stand in front of a wishing piece den with watts collected.
+   1. Your location should be safe from getting attacked by wild Pokémon.
+2. Save.
+3. Return to the overworld (not in a menu).
+4. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_SLOW`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-slow) to bypass the system update window.
 
