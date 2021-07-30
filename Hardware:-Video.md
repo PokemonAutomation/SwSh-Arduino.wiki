@@ -9,7 +9,7 @@ The video capture hardware is separate from the device controller emulation. The
    > The cheapest ones can be less than $10. However, they have no TV output, are limited to USB 2.0 bandwidth, and may have video quality issues.
    2. Loop-Out Card (Good middle ground, but expensive) 
    > if you want a tolerable video quality you'll want one that uses USB 3.0.
-   3. Pass-Through Card (If you want to live-stream) ([example](https://www.amazon.com/dp/B08QJ84JNP))
+   3. Pass-Through Card (If you want to live-stream) ([example](https://www.amazon.com/product/dp/B08L64XT3J/))
    > If you want to display the video both on your TV and in your computer, you will need one with TV output with pass-through.
    > The more expensive ones can be over $100. These support TV output and use USB 3.0 or PCIe. These are meant for livestreaming.
 2. HDMI cable(s)
