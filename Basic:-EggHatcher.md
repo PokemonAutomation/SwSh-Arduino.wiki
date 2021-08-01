@@ -1,40 +1,45 @@
-# EggHatcher
+# Egg Hatcher
+
+## Program Description
 
 Hatch eggs from your boxes. This is the counterpart to [EggFetcher2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggFetcher2).
 
-This program does not use bike boosts, but is nevertheless roughly the same speed as brianuuuSonic’s AutoController egg hatcher. For fastest egg hatching, you should use [EggCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggCombined2) and [EggSuperCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggSuperCombined2) once have familiarized yourself with this program. This program is no longer optimized since you should be using the aforementioned combined egg hatchers for speed.
+This program will tolerate early hatching eggs as long as they don't hatch immediately to prevent the character from reaching the bridge. _**Thus EggHatcher is mainly used to clean up eggs of unknown remaining step-count.**_
 
-This program will tolerate early hatching eggs as long as they don't hatch immediately to prevent the character from reaching the bridge. Thus EggHatcher is mainly used to clean up eggs of unknown remaining step-count.
+This program does not use bike boosts, but is nevertheless roughly the same speed as brianuuuSonic’s AutoController egg hatcher.
+> For fastest egg hatching, you should use [EggCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggCombined2) and [EggSuperCombined2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-EggSuperCombined2) once have familiarized yourself with this program.
+> 
+> This program is no longer optimized since you should be using the aforementioned combined egg hatchers for speed.
 
-## Instructions:
-- Casual mode is off.
-- Your text speed must be set to fast.
-- Nicknaming needs to be off.
-- Your party must have exactly 1 Pokémon.
-- The one Pokémon in your party MUST be a flame body (or similar) Pokémon.
-- The menu icons are in their default locations:
-  - The Town Map must be in the 2nd row on the far left.
-  - The Pokémon option must be in the 1st row, 2nd from the left.
-- The cursor in the menu is over the "Pokémon" option.
-- You must be on Route 5.
-- You must be on your bike.
-- You must be in the overworld. (not in the menu)
-- There is nothing in front of you that can be interacted with.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-## Box Setup:
-- Place entire boxes filled with eggs consecutively*.
-- You must be on the first box of eggs.
+1. Text Speed: Fast
+2. Casual mode: Off
+3. Nicknaming: Off
+4. The menu icons are in their default locations.
+   1. The Town Map must be in the 2nd row on the far left.
+   2. The Pokémon option must be in the 1st row, 2nd from the left.
 
-*It is okay to have non-eggs mixed in with eggs. The only requirement is that first row of each box is occupied.
+### Party Setup
 
-## Required Parameters:
+1. Your party must have exactly 1 Pokémon.
+   1. The Pokémon in your party MUST be a flame body (or similar) Pokémon.
+
+### Pokémon Box Setup
+
+1. Place entire boxes filled with eggs consecutively.
+   1. It is okay to have non-eggs mixed in with eggs.
+   2. The only requirement is that first row of each box is occupied.
+
+2. You must be on the first box of eggs.
+
+### Required Parameters:
 - `BOXES_TO_HATCH`: You MUST set this to the # of boxes you wish to hatch. Otherwise, you either won't hatch all the eggs you want, or the program goes crazy if you run out of eggs.
 - `STEPS_TO_HATCH`: You MUST set this to the correct step-count for the Pokémon you are hatching. If this is set too small, the program will fail and may unintentionally start a trade. (see Precautions)
 
 The program will hatch eggs in batches of 5 (one column at a time). Once a box is complete, it moves to the next box. It will continue until it has hatched N boxes where N is specified by `BOXES_TO_HATCH`.
 
-## Safety Recommendations:
+### Safety Recommendations:
 - Make sure you're offline. (see below)
 - Don't run this program unattended if any eggs are close to hatching.
 
@@ -42,7 +47,18 @@ As a precaution, it is strongly recommended to be offline. In the event that the
 
 This program is not as reliable when the eggs hatch before the character can travel to the safe location on the bridge. Therefore, it is not recommended to run this program unattended when cleaning up eggs of unknown origin and unknown remaining step-count.
 
-## Options:
+### Run Instructions
+
+1. Travel to Route 5.
+2. Get on your bike.
+3. Open the menu and place the cursor over the "Pokémon" option.
+4. Hit "B" to return to the overworld (not in a menu).
+5. Check that there is nothing in front of you that can be interacted with.
+6. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
