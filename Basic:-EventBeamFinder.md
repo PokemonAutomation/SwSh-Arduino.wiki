@@ -1,26 +1,42 @@
-# EventBeamFinder
+# Event Beam Finder
+
+## Program Description
 
 Drop wishing pieces between two dens until you find an event den.
 
-## Instructions:
-- Casual mode is off.
-- Your text speed must be set to fast.
-- Airplane mode must be enabled*. To run docked, undock the Switch, turn on airplane mode, then redock. The Switch will remain in airplane mode after redocking.
-- The two dens closest to the Bridge Field daycare must not have any natural beams. Wishing piece beams are okay since they will be despawned.
-- The cursor in the menu is over the Town Map.
-- You must be in Bridge Field.
-- You must be on your bike.
-- You must be in the overworld. (not in the menu)
-- There is nothing in front of you that can be interacted with.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
+
+1. Text Speed: Fast
+2. Casual mode: Off
+3. Airplane mode; On
+   > To run docked, undock the Switch, turn on airplane mode, then redock. The Switch will remain in airplane mode after redocking.
+   > 
+   > Airplane mode is required to avoid getting stuck inside a den as well as slowdowns from network traffic/interference.
+
+### Instructions
+
+1. Travel to Bridge Field daycare
+2. Check that the two dens closet to the Bridge Field daycare do not have a natural beam.
+   1. If they do, fight and despawn then.
+   2. It is ok if a beam was created by wishing piece. They will be despawned.
+3. Get on your bike.
+4. Enter the menu and place the cursor over the Town Map.
+5. Exit the menu with "B"
+6. Confirm you are in the overworld (not in the menu).
+7. Check that there is nothing in front of you that can be interacted with.
+8. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### Default Program Settings
 
 The program will travel back-and-forth between the two dens closest to the Bridge Field daycare center. Each time, it will drop a wishing piece and enter the den to let you view it.
-
-*Airplane mode is required to avoid getting stuck inside a den as well as slowdowns from network traffic/interference.
 
 This program goes back-and-forth between the following two dens:
 - **Den 5/46 (Shedinja):** By the trees near the Obstagoon.
 - **Den 4/92 (Gmax Orbeetle):** To the right of the Digging Duo.
+
+***
+
+### Options
 
 ## Options:
 
