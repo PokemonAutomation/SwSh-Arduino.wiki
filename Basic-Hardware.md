@@ -2,10 +2,10 @@
 
 Depending on what micro-controller you bought and your OS; the setup will be slightly different.
 
-| Teensy2.0 | ProMicro |
+| Teensy2.0 | Pro Micro |
 | --- | --- |
-| [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy) |   | [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro) |
-| [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_Teensy) |   | [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_ArduinoProMicro) |
+| [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy) | [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro) |
+| [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_Teensy) | [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_ArduinoProMicro) |
 
 ## What do Basic Programs do?
 
