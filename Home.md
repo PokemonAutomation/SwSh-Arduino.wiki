@@ -23,26 +23,26 @@ To get started, consider a program(s) from the list you would like to use. List 
 **Choose Your Automation Level**
 | **[Basic Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)** | **[Advanced Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)** |
 | --- | --- |
-| Turbo A | Dex Rec Finders |
-| Mass Release | FriendCode Adder |
-| Surprise Trade | FriendSearchDisconect |
-| Trade Bot | Pkmn Home Page Swap |
-| Clothing Buyer | Prevent Sleep |
+| Turbo A | Virtual Console |
+| Mass Release | Switch Viewer |
+| Surprise Trade | Prevent Sleep |
+| Trade Bot | Friend Code Adder |
+| Clothing Buyer | Friend Search Disconnect |
 | Ball Thrower | Purple Beam Finder |
-| Date Spam: Watt Farmer | Raid Item Farmer OHKO |
-| Date Spam: Berry Farmer| Autonomous Berry Tree |
-| Date Spam: Loto Farmer | Autonomous Fishing |
-| Date Spam: Stow-On-Side Farmer | Autonomous IOA Trade |
-| Date Spam: Daily Highlight Farmer| Autonomous Overworld |
-| Multi-Game Fossil Revive | Autonomous Regi |
+| Date Spam: Watt Farmer | Dex Rec Finder |
+| Date Spam: Berry Farmer| Stats Reset |
+| Date Spam: Loto Farmer | Raid Item Farmer (OHKO) |
+| Date Spam: Stow-On-Side Farmer | Shiny Hunt Autonomous - Regi |
+| Date Spam: Daily Highlight Farmer| Shiny Hunt Autonomous - Swords of Justice |
+| Multi-Game Fossil Revive | Shiny Hunt Autonomous - Strong Spawn |
 | Shiny Hunt - Regi | Autonomous Regigigas2 |
 | Shiny Hunt - Swords of Justice| Autonomous Strong Spawn |
-| Shiny Hunt Unattended - Regi| Autonomous SwordofJustice |
-| Shiny Hunt Unattended - Swords of Justice| Autonomous Whistling  |
-| Shiny Hunt Unattended - Strong Spawn| Stats Reset |
-| Shiny Hunt Unattended - Regigigas | Switch Viewer |
-| Shiny Hunt Unattended - Regigigas2 | Virtual Console |
-| Shiny Hunt Unattended - IoA Trade |   |
+| Shiny Hunt Unattended - Regi| Shiny Hunt Autonomous - Regigigas2 |
+| Shiny Hunt Unattended - Swords of Justice | Shiny Hunt Autonomous - IoA Trade  |
+| Shiny Hunt Unattended - Strong Spawn| Shiny Hunt Autonomous - Berry Tree |
+| Shiny Hunt Unattended - Regigigas | Shiny Hunt Autonomous - Whistling |
+| Shiny Hunt Unattended - Regigigas2 | Shiny Hunt Autonomous - Fishing |
+| Shiny Hunt Unattended - IoA Trade | Shiny Hunt Autonomous - Overworld |
 | Curry Hunter |   |
 | Beam Reset |   |
 | Event Beam Finder |   |
