@@ -27,6 +27,7 @@ Basic programs run natively on the device/microcontroller. They do not connect t
 - [**ShinyHuntUnattended-Regigigas**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regigigas) - Hunt for shiny Regigigas. Stop when a shiny is found.
 - [**ShinyHuntUnattended-Regigigas2**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regigigas2) - A new version of the Regigigas program that is faster.
 - [**ShinyHuntUnattended-IoATrade**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-IoATrade) - Hunt for shiny Isle of Armor trade. Stop when a shiny is found.
+- [**Curry Hunter**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-CurryHunter) - Cook curry and hunt for curry shinies.
 
 **Den Hunting:**
 - [**BeamReset**](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-BeamReset) - Reset a beam until you see a purple beam.
