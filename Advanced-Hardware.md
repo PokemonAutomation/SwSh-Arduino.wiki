@@ -5,10 +5,10 @@ Depending on what micro-controller you bought and your OS; the setup will be sli
 > 
 > **If you already have set up your micro-controller, proceed to the next headline.**
 
-| Teensy2.0 |   | ProMicro |
-| --- | --- | --- |
-| [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy) |   | [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro) |
-| [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_Teensy) |   | [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_ArduinoProMicro) |
+| Teensy2.0 | ProMicro |
+| --- | --- |
+| [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Teensy) | [Windows](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_ProMicro) |
+| [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_Teensy) | [Mac OS](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Mac_ArduinoProMicro) |
 
 ## Setup the Hardware for Advanced Programs
 
