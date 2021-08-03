@@ -23,44 +23,43 @@ To get started, consider a program(s) from the list you would like to use. List 
 **Choose Your Automation Level**
 | **[Basic Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)** | **[Advanced Hardware](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Advanced-Hardware)** |
 | --- | --- |
-| AutoHost- MultiGame | Dex Rec Finders |
-| AutoHost - Rolling | FriendCode Adder |
-| Ball Thrower | FriendSearchDisconect |
-| Beam Reset | Pkmn Home Page Swap |
+| Turbo A | Dex Rec Finders |
+| Mass Release | FriendCode Adder |
+| Surprise Trade | FriendSearchDisconect |
+| Trade Bot | Pkmn Home Page Swap |
 | Clothing Buyer | Prevent Sleep |
-| Custom Program | Purple Beam Finder |
-| DateSpam - BerryFarmer | Raid Item Farmer OHKO |
-| DateSpam - DailyHighlight | Autonomous Berry Tree |
-| DateSpam - LotoFarmer | Autonomous Fishing |
-| DateSpam - StowOnSideFarmer | Autonomous IOA Trade |
-| DateSpam - WattFarmer | Autonomous Overworld |
-| DaySkipper EU | Autonomous Regi |
-| DaySkipper JPN-7.8k | Autonomous Regigigas2 |
-| DaySkipper JPN | Autonomous Strong Spawn |
-| DaySkipper US| Autonomous SwordofJustice |
-| Den Roller | Autonomous Whistling  |
-| EggCombined2 | Stats Reset |
-| EggFetcher2 | Switch Viewer |
-| EggHatcher | Virtual Console |
-| EggSuperCombined2 |   |
+| Ball Thrower | Purple Beam Finder |
+| Date Spam: Watt Farmer | Raid Item Farmer OHKO |
+| Date Spam: Berry Farmer| Autonomous Berry Tree |
+| Date Spam: Loto Farmer | Autonomous Fishing |
+| Date Spam: Stow-On-Side Farmer | Autonomous IOA Trade |
+| Date Spam: Daily Highlight Farmer| Autonomous Overworld |
+| Multi-Game Fossil Revive | Autonomous Regi |
+| Shiny Hunt - Regi | Autonomous Regigigas2 |
+| Shiny Hunt - Swords of Justice| Autonomous Strong Spawn |
+| Shiny Hunt Unattended - Regi| Autonomous SwordofJustice |
+| Shiny Hunt Unattended - Swords of Justice| Autonomous Whistling  |
+| Shiny Hunt Unattended - Strong Spawn| Stats Reset |
+| Shiny Hunt Unattended - Regigigas | Switch Viewer |
+| Shiny Hunt Unattended - Regigigas2 | Virtual Console |
+| Shiny Hunt Unattended - IoA Trade |   |
+| Curry Hunter |   |
+| Beam Reset |   |
 | Event Beam Finder |   |
-| Fast Code Entry |   |
+| Day Skipper (JPN) |   |
+| Day Skipper (EU) |   |
+| Day Skipper (US) |   |
+| Day Skipper (JPN) - 7.8k |   |
+| Den Roller |   |
+| Auto-Host Rolling |   |
+| Auto-Host Multi-Game |   |
 | Friend Delete |   |
-| GodEggDuplication |   |
-| GodEggItemDupe |   |
-| MassRelease |   |
-| MultiGameFossil |   |
-| PABotBase |   |
-| Hunt Regi |   |
-| Unattended IOA Trade |   |
-| Unattended Regi |   |
-| Unattended Regigias |   |
-| Unattended Regigigas2 |   |
-| Unattended StrongSpawn |   |
-| Unattended SwordOfJustice |   |
-| SurpriseTrade |   |
-| TradeBot |   |
-| TurboA |   |
+| Egg Fetcher 2 |   |
+| Egg Hatcher |   |
+| Egg Combined 2 |   |
+| Egg Super-Combined 2 |   |
+| Fast Code Entry |   |
+| God Egg Item Dupe |   |
 
 For Basic Program pages go [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Basic-List)
 
