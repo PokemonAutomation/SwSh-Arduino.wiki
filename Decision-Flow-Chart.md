@@ -76,11 +76,15 @@ Review the list of the [Basic Programs](https://github.com/PokemonAutomation/SwS
 
 ### **No extra equipment is required! The basic hardware tutorial stops here. Continue [here](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic-Hardware)**
 
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/basic-setup.jpg" height="600">
+
 ## Advanced Programs
 
 Advanced programs take a decent amount of setup and require additional hardware. We recommend people utilize these programs after getting familiar with the Basic Programs. If you are wanting your computer to automatically recognize a shiny, instead of manually calibrating it, this is the setup for you.
 
 Here is a list of the [Advanced Programs](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Programs:-Advanced-List) for an idea of what you can do.
+
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/blob/master/Documentation/Tutorials/images/serial-setup.jpg" height="600">
 
 **Buy the following additional components for Advanced Programs**
 1. Serial Board (**Pick one**)
