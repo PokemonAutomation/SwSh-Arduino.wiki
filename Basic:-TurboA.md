@@ -1,27 +1,32 @@
 # TurboA
 
+## Program Description
+
 TurboA does exactly what its name implies - it endlessly presses A. The purpose of this program is to grind the Digging Duo and Cram-o-matic.
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/TurboA.png" width="800">
 
-## Instructions
+### Setup of Settings
 
-- Casual mode is off.
-- You are standing in front of what you want to mash A in front of.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+1. Casual mode: Off
 
-## Required Parameters
+### Instructions
 
-- None. It is safe to run this program as is without changing anything.
+1. You are standing in front of what you want to mash A in front of.
+2. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### Default Program Settings
 
 Once the program starts, it will enter the game and start mashing A at approximately 14 times/second. 
 Stand in front of either the Digging Duo. For the Cram-o-matic, make sure you have already selected your ingredients. When running this on the Cram-o-matic, you need to keep an eye to make sure you stop the program when you run out of ingredients. Otherwise, it will keep churning through different items depending on what you have next in your inventory.
-Useful Tips:
 
-- It takes about 16 hours and 3 million watts to dig the common fossils from 0 -> 960+.
-- Rare fossils are 1/5’th the rarity of the common fossils.
+> Useful Tips:
+> - It takes about 16 hours and 3 million watts to dig the common fossils from 0 -> 960+.
+> - Rare fossils are 1/5’th the rarity of the common fossils.
 
-## Options:
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
