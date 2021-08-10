@@ -1,26 +1,29 @@
-# ShinyHunt-Regi
+# Shiny Hunt: Regi
+
+## Program Description
 
 Soft-reset for a shiny Regi golem. This program requires you to watch it since it won’t stop on a shiny.
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHunt-Regi.jpg" width="800">
 
-## Instructions:
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- You must have 7 or more badges or you cannot catch the Regi.
-- You must be standing in front of and facing the Regi statue with the lights activated.
-- You must be saved in the above position.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-**Additional Recommendations:**
-- Make sure your lead Pokémon is not shiny. That way if you hear the shiny sound, you know it’s the Regi and not your own lead Pokémon.
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
+4. You must have 7 or more badges or you cannot catch the Regi.
 
-## Serial Output:
+### Instructions
 
-This program outputs the number of attempted encounters. This can be read by the serial programs.
+1. You must be standing in front of and facing the Regi statue with the lights activated.
+2. Save in the above position.
+3. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
 
-## Options:
+   > Additional Recommendations: Make sure your lead Pokémon is not shiny. That way if you hear the shiny sound, you know it’s the Regi and not your own lead Pokémon.
+
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -42,3 +45,13 @@ const uint32_t TOUCH_DATE_INTERVAL = (uint32_t)4 * 3600 * TICKS_PER_SECOND;  // 
 This is useful if your game is holding a den and you do not want an unintentional date-skip to destroy it.
 
 Prevent the den from rolling over by periodically touching the date at this interval. Set this value to zero to disable the feature.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
+This program outputs the number of attempted encounters. This can be read by the serial programs.
