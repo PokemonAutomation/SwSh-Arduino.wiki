@@ -1,65 +1,22 @@
-# ShinyHuntUnattended-IoATrade
+# Shiny Hunt (Unattended) - Isle of Armor Trade
 
-Soft-reset for shiny Isle of Armor foreign form trades. 
+## Program Description
+
+Soft-reset for shiny Isle of Armor foreign form trades.
 
 [Please read the appendix to understand how unattended shiny-hunting programs work.](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 
-In all seriousness, this (along with Regigigas) should not be the first unattended shiny-hunting program that you choose to use. Both programs are very absurd and are only possible by abusing a large number of exploits. 
+> In all seriousness, this (along with Regigigas) should not be the first unattended shiny-hunting program that you choose to use. Both programs are very absurd and are only possible by abusing a large number of exploits. 
 
 This program does one encounter every ~2 minutes. This leads to 5.5 day odds for a shiny. If you intend to square hunt with this program, average time is 3 months on one Switch. Therefore, this program will be a test of patience.
 
-***Warning, this program may require calibration. The default settings are not guaranteed to work on your Switch. Read the instructions here carefully and be patient. Hardly anybody gets it right the first time.***
+> _**Warning, this program may require calibration. The default settings are not guaranteed to work on your Switch. Read the instructions here carefully and be patient. Hardly anybody gets it right the first time.**_
 
 This program works by performing a trade and then forcing an encounter with the Beartic on Route 10.
 
-When correctly calibrated:
-- If neither Pokémon is shiny, the program will run from the Beartic and reset for the next attempt.
-- If either the traded Pokémon or the Beartic is shiny, the program will lock itself in the Pokémon summary.
-
-With Shiny Charm, 75% of the shiny locks will be on a shiny Beartic. The remaining 25% will be for the traded Pokémon. Therefore, this program is more efficient without Shiny Charm.
-
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-IoATrade.png" width="800">
 
-## Instructions:
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- Airplane mode must be off.
-- The game save has been online at least once before.
-- The fly spot on Route 10 must be activated.
-- The Beartic on Route 10 must be active. (not despawned due to a prior encounter)
-- The Pokémon that you will be trading away must be in the first party slot.
-- The Pokémon in your second party slot must be holding a Smoke Ball.
-- The menu icons are in their default locations:
-  - The Pokédex must be in the upper-left corner.
-  - The Pokémon option must be in the 1st row, 2nd from the left. 
-  - The Town Map must be in the 2nd row on the far left.
-- The cursor in the menu is over the "Pokédex" option.
-- You must be standing in front of the lady who will do the trade.
-- You must be on your bike.
-- You must be saved in the above position.
-- You must be in the overworld. (not inside the menu)
--	Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
-
-Once started, the program will do the following:
-1. Perform the trade.
-2. Go into your Pokémon summary to move the Smoke Ball from the 2nd Pokémon to the lead Pokémon.
-3. Fly to Route 10.
-4. Bike to the right to encounter the Beartic.
-5. If neither Pokémon is shiny, it will run. If either is shiny, it will lock in the summary.
-6. Perform a conditional soft-reset.
-7. Repeat steps 1-6.
-
-
-*If the program locks on a shiny Beartic, you do not have to throw it away by resetting. The Isle of Armor trades can be repeated. You just need to day skip to reroll and find Regina again until you she offers you the same trade.*
-
-*If you get a Shiny trade (or you decide to keep a shiny Beartic instead), the Beartic will respawn after a day skip.*
-
-On a shiny trade, it will appear shiny in the trade itself.
-
-<img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-IoATrade-0.png" width="400">
-
-## Calibration:
+## Calibration
 
 Before you continue, first read the appendix on unattended shiny-hunting calibration to better understand how the process works.
 
@@ -82,12 +39,62 @@ This controls how long it takes to fly to Route 10. This delay can vary a lot fr
 
 If you find that your character does not move towards the Beartic soon after landing and the Beartic wanders too far from its spawn location, you will need to reduce this time. If you modify this value, you may need to recalibrate `START_TO_RUN_DELAY`.
 
+### Setup of Settings
 
-## Serial Output:
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
+4. Airplane mode: Off
+5. The game save has been online at least once before.
+6. The fly spot on Route 10 must be activated.
+7. The Beartic on Route 10 must be active. (not despawned due to a prior encounter)
+8. Menu icons are in their default locations.
+   1. The Pokédex must be in the upper-left corner.
+   2. The Pokémon option must be in the 1st row, 2nd from the left. 
+   3. The Town Map must be in the 2nd row on the far left.
 
-This program outputs the number of attempted encounters. This can be read by the serial programs.
+### Setup of Party
 
-## Options:
+1. The Pokémon that you will be trading away must be in the first party slot.
+2. The Pokémon in your second party slot must be holding a Smoke Ball.
+
+### Instructions
+
+1. Open the menu and place the cursor over the "Pokédex" option.
+2. Press "B" to return to the overworld.
+3. Stand in front of the lady who will do the trade.
+4. Get on your bike.
+5. Save.
+6. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### Default Program Settings
+
+When correctly calibrated:
+- If neither Pokémon is shiny, the program will run from the Beartic and reset for the next attempt.
+- If either the traded Pokémon or the Beartic is shiny, the program will lock itself in the Pokémon summary.
+
+> With Shiny Charm, 75% of the shiny locks will be on a shiny Beartic. The remaining 25% will be for the traded Pokémon. Therefore, this program is more efficient without Shiny Charm.
+
+Once started, the program will do the following:
+1. Perform the trade.
+2. Go into your Pokémon summary to move the Smoke Ball from the 2nd Pokémon to the lead Pokémon.
+3. Fly to Route 10.
+4. Bike to the right to encounter the Beartic.
+5. If neither Pokémon is shiny, it will run. If either is shiny, it will lock in the summary.
+6. Perform a conditional soft-reset.
+7. Repeat steps 1-6.
+
+> If the program locks on a shiny Beartic, you do not have to throw it away by resetting. The Isle of Armor trades can be repeated. You just need to day skip to reroll and find Regina again until you she offers you the same trade.
+> 
+> If you get a Shiny trade (or you decide to keep a shiny Beartic instead), the Beartic will respawn after a day skip.
+
+On a shiny trade, it will appear shiny in the trade itself.
+
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-IoATrade-0.png" width="400">
+
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -127,3 +134,13 @@ This is how long to move towards the Beartic after landing on Route 10.
 const uint16_t MASH_TO_TRADE_DELAY  =   3625;
 ```
 This is how long from when you start the trade to when the trade ends. You shouldn’t need to change this.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
+This program outputs the number of attempted encounters. This can be read by the serial programs.
