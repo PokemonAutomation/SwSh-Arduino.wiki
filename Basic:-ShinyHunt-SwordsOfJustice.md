@@ -1,21 +1,31 @@
-# ShinyHunt-SwordsOfJustice
+# Shiny Hunt: Swords of Justice
+
+## Program Description
 
 Soft-reset for a shiny Sword of Justice. This program requires you to watch it since it won’t stop on a shiny.
 
-## Instructions:
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- Airplane mode must be off.
-- The cursor in the menu is over the "Pokémon Camp" option.
-- Your lead Pokémon must be faster than the Sword of Justice. (in order to run away)
-- You must have previously defeated or ran away from the Sword of Justice so that it is no longer present.
-- You must be standing exactly on the spawn point of the Sword of Justice.
-- You must be in the overworld.
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+### Setup of Settings
 
-**Additional Recommendations:**
-- Make sure your lead Pokémon is not shiny. That way if you hear the shiny sound, you know it’s the Sword of Justice and not your own lead Pokémon.
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
+4. Airplane mode: Off
+
+### Setup of Party
+
+1. Your lead Pokémon must be faster than the Sword of Justice. (in order to run away)
+
+> Additional Recommendations: Make sure your lead Pokémon is not shiny. That way if you hear the shiny sound, you know it’s the Sword of Justice and not your own lead Pokémon.
+
+### Instructions
+
+1. You must have previously defeated or ran away from the Sword of Justice so that it is no longer present.
+2. Stand exactly on the spawn point of the Sword of Justice
+3. Open the menu and place the cursor over the "Pokémon Camp" option.
+4. Press "B" to return to the overworld.
+5. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### SoJ Spawn Points
 
 **Virizion Spawn Point:**
 
@@ -29,11 +39,9 @@ Soft-reset for a shiny Sword of Justice. This program requires you to watch it s
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHunt-SwordsOfJustice-2.jpg" width="400">
 
-## Serial Output:
+***
 
-This program outputs the number of attempted encounters. This can be read by the serial programs.
-
-## Options:
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -67,3 +75,13 @@ Wait this long after entering camp before you leave.
 const uint16_t RUN_DELAY                =   5 * TICKS_PER_SECOND;
 ```
 The delay from when you run from the battle to when you bring up the menu to enter the camp.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
+This program outputs the number of attempted encounters. This can be read by the serial programs.
