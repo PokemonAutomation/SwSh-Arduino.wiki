@@ -6,13 +6,11 @@ Hunt for a shiny Regi golem.
 
 [Please read the appendix to understand how unattended shiny-hunting programs work.](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting)
 
-When correctly utilized, this program will stop on a shiny thus allowing you to let it run unattended. Note that the Shiny Charm does not work on the Regis, thus the average running time to a shiny is about 50 hours.
+When correctly utilized, this program will stop on a shiny thus allowing you to let it run unattended.
 
+> Note that the Shiny Charm does not work on the Regis, thus the average running time to a shiny is about 50 hours.
+> 
 > ***Warning, this program requires calibration. The default settings are not guaranteed to work on your Switch. Read the instructions here carefully and be patient. Hardly anybody gets it right the first time.***
-
-When correctly calibrated:
-- If the encounter is not shiny, the program will run from the battle and move on to the next encounter.
-- If the encounter is shiny, the program will trap itself inside the Pokémon menu. This allows you to manually back out and fight the shiny Pokémon.
 
 This Regi program involves the (error prone) process of solving the light puzzle. To counter these errors, the program will periodically leave and reenter the building to reset the lights.
 
@@ -56,6 +54,12 @@ Your lead Pokémon must be able to run away. (faster or holding Smoke Ball)
    > Notes:
    > - Regice is nearly the same color shiny and non-shiny. The only difference is the shade of the blue, therefore it will be difficult to tell what the program traps on is a shiny. Take a screenshot of a non-shiny Regice on the Switch before you go unattended. That way when it traps, you will have a screenshot on your Switch to compare the shade of blue in the exact same lighting conditions.
    > - Pay attention to the Pokérus status of your party. This program involves a large number of encounters without any resetting. Thus the chance of getting Pokérus from the wild is actually quite high. If you want your Pokémon untouched, keep them safely in the box. 4 day skips will cure Pokérus from your party.
+
+### Default Program Settings
+
+When correctly calibrated:
+- If the encounter is not shiny, the program will run from the battle and move on to the next encounter.
+- If the encounter is shiny, the program will trap itself inside the Pokémon menu. This allows you to manually back out and fight the shiny Pokémon.
 
 ***
 
