@@ -1,4 +1,6 @@
-# ShinyHuntUnattended-Regi
+# Shiny Hunt (Unattended) - Regi
+
+## Program Description
 
 Hunt for a shiny Regi golem.
 
@@ -6,7 +8,7 @@ Hunt for a shiny Regi golem.
 
 When correctly utilized, this program will stop on a shiny thus allowing you to let it run unattended. Note that the Shiny Charm does not work on the Regis, thus the average running time to a shiny is about 50 hours.
 
-***Warning, this program may require calibration. The default settings are not guaranteed to work on your Switch. Read the instructions here carefully and be patient. Hardly anybody gets it right the first time.***
+> ***Warning, this program requires calibration. The default settings are not guaranteed to work on your Switch. Read the instructions here carefully and be patient. Hardly anybody gets it right the first time.***
 
 When correctly calibrated:
 - If the encounter is not shiny, the program will run from the battle and move on to the next encounter.
@@ -16,37 +18,9 @@ This Regi program involves the (error prone) process of solving the light puzzle
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-Regi.png" width="800">
 
-## Instructions:
-
-*Before you do any extended run, it is important to check your calibration (next section). Do not just fire up this program and expect it to work. Way too many people are overly eager and skip calibration just to end up wasting many hours from locking on false positives or running from shinies.*
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- You must have 7 or more badges or you cannot catch the Regi.
-- You must be offline.
-- Your lead Pokémon must be able to run away. (faster or holding Smoke Ball)
-- Your lead Pokémon must not have high happiness. The in-battle shaking and dialog adds timing variation.
-- You must turn off your lead Pokémon following you. Following will cause happiness to increase enough to shake in battle. You can do this by talking to the boy in Freezington.
-- You must be standing in front the statue with no lights activated.
-- For Regieleki and Regidrago, you must be locked into your choice. (No extra prompt talking to statue.)
-- You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
-
-**Additional Recommendations (to normalize timings):**
-
-These are strongly recommended since they drastically simplify things.
-- Your lead Pokémon is not shiny.
-- Your lead Pokémon does not have an ability that activates upon entry to battle.
-
-**Notes:**
-- Regice is nearly the same color shiny and non-shiny. The only difference is the shade of the blue, therefore it will be difficult to tell what the program traps on is a shiny. Take a screenshot of a non-shiny Regice on the Switch before you go unattended. That way when it traps, you will have a screenshot on your Switch to compare the shade of blue in the exact same lighting conditions.
-- Pay attention to the Pokérus status of your party. This program involves a large number of encounters without any resetting. Thus the chance of getting Pokérus from the wild is actually quite high. If you want your Pokémon untouched, keep them safely in the box. 4 day skips will cure Pokérus from your party.
-
 ## Calibration:
 
-Before you continue, first read the appendix on unattended shiny-hunting calibration to better understand how the process works.
-
-Section: [Unattended Shiny-Hunting Calibration](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-UnattendedShinyHunting#calibrating-unattended-shiny-hunting)
+Before you do any extended run, it is important to check your calibration (next section). _**Do not just fire up this program and expect it to work. Way too many people are overly eager and skip calibration just to end up wasting many hours from locking on false positives or running from shinies.**_
 
 The variable that controls the critical delay for this program is `START_TO_RUN_DELAY`.
 - When the encounter is not shiny, the LEDs should turn on ***0.5 – 1.5*** seconds AFTER the battle menu appears. The program will run away from the battle.
@@ -54,11 +28,38 @@ The variable that controls the critical delay for this program is `START_TO_RUN_
 
 Make only small changes at a time, no more than +/- 50 ticks at a time. Most Switches will have a working value somewhere between 1950 and 2050. Each tick is 8 milliseconds. (125 ticks per second)
 
-## Serial Output:
+### Setup of Settings
 
-This program outputs the number of attempted encounters. This can be read by the serial programs.
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
+4. You must have 7 or more badges or you cannot catch the Regi.
+5. You must be offline.
+6. You must turn off your lead Pokémon following you. Following will cause happiness to increase enough to shake in battle. You can do this by talking to the boy in Freezington.
 
-## Options:
+### Setup of Party
+
+1. Your lead Pokémon is not shiny.
+2. Your lead Pokémon does not have an ability that activates upon entry to battle.
+Your lead Pokémon must be able to run away. (faster or holding Smoke Ball)
+3. Your lead Pokémon must not have high happiness.
+   1. The in-battle shaking and dialog adds timing variation.
+
+### Instructions
+
+> For Regieleki and Regidrago, you must be locked into your choice. (No extra prompt talking to statue.)
+
+1. Stand in front the statue with no lights activated.
+2. Check that you are in the overworld (not inside the menu).
+3. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+   > Notes:
+   > - Regice is nearly the same color shiny and non-shiny. The only difference is the shade of the blue, therefore it will be difficult to tell what the program traps on is a shiny. Take a screenshot of a non-shiny Regice on the Switch before you go unattended. That way when it traps, you will have a screenshot on your Switch to compare the shade of blue in the exact same lighting conditions.
+   > - Pay attention to the Pokérus status of your party. This program involves a large number of encounters without any resetting. Thus the chance of getting Pokérus from the wild is actually quite high. If you want your Pokémon untouched, keep them safely in the box. 4 day skips will cure Pokérus from your party.
+
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -98,3 +99,13 @@ The light puzzle is not 100% reliable. Sometimes it will miss lights. To counter
 const uint16_t TRANSITION_DELAY     =   5 * TICKS_PER_SECOND;
 ```
 The time needed to enter and exit the building during a correction.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
+This program outputs the number of attempted encounters. This can be read by the serial programs.
