@@ -1,6 +1,8 @@
-# ShinyHuntUnattended-Regigigas
+# Shiny Hunt (Unattended) - Regigigas
 
-*There is now a faster version of this program: [ShinyHuntUnattended-Regigigas2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regigigas2)*
+## Program Description
+
+> There is now a faster version of this program: [ShinyHuntUnattended-Regigigas2](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Basic:-ShinyHuntUnattended-Regigigas2)
 
 Soft-reset for shiny Regigigas. 
 
@@ -10,42 +12,9 @@ If you’re here, you are probably experienced with the other unattended reset p
 
 This program does one encounter every ~2 minutes. This leads to 5.5 day odds for a shiny. If you intend to square hunt with this program, average time is 3 months on one Switch. Therefore, this program will be a test of patience.
 
-***Warning, this program may require calibration. The default settings are not guaranteed to work on your Switch. Read the instructions here carefully and be patient. Hardly anybody gets it right the first time.***
-
-When correctly calibrated:
-- If the encounter is not shiny, the program will black out and move on to the next encounter.
-- If the encounter is shiny, the program will trap itself inside the Pokémon menu. This allows you to manually back out and fight the shiny Regigigas.
+> _**Warning, this program may require calibration. The default settings are not guaranteed to work on your Switch. Read the instructions here carefully and be patient. Hardly anybody gets it right the first time.**_
 
 <img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-Regigigas.png" width="800">
-
-## Instructions:
-
-As mentioned in the introduction, this program has an extremely complicated setup. The key is that it requires you to black out in one turn.
-
-**Instructions:**
-- You must have system time unsynced.
-- Casual mode is off.
-- Your text speed must be set to fast.
-- Battle animations are off.
-- Airplane mode must be off.
-- The game save has been online at least once before.
-- Your lead Pokémon must not have high happiness. The in-battle shaking and dialog adds timing variation.
-- The last place you healed is in Freezington. You cannot respawn in a Pokémon center after blacking out.
-- *All but one Pokémon in your party must be fainted. Your non-fainted Pokémon MUST die in one turn.*
-- You must be stocked up on potions and revives so that you can heal and actually defeat Regigigas.
-- You must be saved in front of the Regigigas den.
-- You must be in the overworld. (not inside the menu)
-- Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
-
-<img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-Regigigas-0.png" width="800">
-
-The screenshot above shows what your party should look like. Note that the burn on the non-fainted Pokémon ensures that it dies in one turn. Once you encounter a shiny, you need to immediately heal.
-
-**Additional Recommendations (to normalize timings):**
-•	Your lead Pokémon is not shiny.
-•	Your lead Pokémon does not have an ability that activates upon entry to battle.
-
-The speed of this program is heavily affected by how quickly the program can reset the game. By default, the soft-reset timings are very loose to ensure that they work on the most Switches. You can optimize this by going into `PokemonSettings.c` and adjusting `START_GAME_WAIT` and `ENTER_GAME_WAIT`.
 
 ## Calibration:
 
@@ -59,11 +28,47 @@ The variable that controls the critical delay for this program is `START_TO_ATTA
 
 Make only small changes at a time, no more than +/- 50 ticks at a time. Most Switches will have a working value somewhere between 3650 and 3800. Each tick is 8 milliseconds. (125 ticks per second)
 
-## Serial Output:
+### Setup of Settings
 
-This program outputs the number of attempted encounters. This can be read by the serial programs.
+1. Text Speed: Fast
+2. Casual mode: Off
+3. System time: Un-synced
+4. Battle animations: Off
+5. Airplane mode: Off
+6. The game save has been online at least once before.
+7. The last place you healed is in Freezington. You cannot respawn in a Pokémon center after blacking out.
+8. You must be stocked up on potions and revives so that you can heal and actually defeat Regigigas.
 
-## Options:
+### Setup of Party
+
+> As mentioned in the introduction, this program has an extremely complicated setup. The key is that it requires you to black out in one turn.
+
+1. *All but one Pokémon in your party must be fainted. Your non-fainted Pokémon MUST die in one turn.*
+2. Your lead Pokémon must not have high happiness. The in-battle shaking and dialog adds timing variation.
+3. Your lead Pokémon is not shiny.
+4. Your lead Pokémon does not have an ability that activates upon entry to battle.
+
+The screenshot below shows what your party should look like. Note that the burn on the non-fainted Pokémon ensures that it dies in one turn. Once you encounter a shiny, you need to immediately heal.
+
+<img src="https://github.com/PokemonAutomation/SwSh-Arduino/raw/master/Documentation/NativePrograms/images/ShinyHuntUnattended-Regigigas-0.png" width="800">
+
+### Instructions
+
+1. Save in front of the Regigigas den.
+2. Check that you are in the overworld (not inside the menu).
+3. Start the program in the [Change Grip/Order Menu](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-ChangeGripOrderMenu).
+
+### Default Program Settings
+
+The speed of this program is heavily affected by how quickly the program can reset the game. By default, the soft-reset timings are very loose to ensure that they work on the most Switches. You can optimize this by going into `PokemonSettings.c` and adjusting `START_GAME_WAIT` and `ENTER_GAME_WAIT`.
+
+When correctly calibrated:
+- If the encounter is not shiny, the program will black out and move on to the next encounter.
+- If the encounter is shiny, the program will trap itself inside the Pokémon menu. This allows you to manually back out and fight the shiny Regigigas.
+
+***
+
+### Options
 
 This program uses [`TOLERATE_SYSTEM_UPDATE_MENU_FAST`](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Appendix:-GlobalSettings#tolerate-system-update-menu-fast) to bypass the system update window.
 
@@ -91,3 +96,13 @@ These are advanced settings. You shouldn’t need to touch these unless somethin
 const uint16_t END_BATTLE_DELAY         =   22 * TICKS_PER_SECOND;
 ```
 After attacking Regigigas, wait this long for the program to return to the overworld.
+
+***
+
+## Advanced features
+
+### Serial Output:
+
+   > **THESE SETTINGS ARE ONLY APPLICABLE IF YOU ARE USING A SERIAL UART**
+
+This program outputs the number of attempted encounters. This can be read by the serial programs.
