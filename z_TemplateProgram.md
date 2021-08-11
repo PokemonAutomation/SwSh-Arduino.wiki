@@ -6,10 +6,10 @@ _Text explaining what program is suppose to do._
 
 ### Setup of Settings
 
-1. _Text Speed: Fast or slow text_
-2. _Casual mode: on or off_
-3. _System time: synced or un-synced_
-4. _Internet connection: connected or disconnected_
+1. _Text Speed: Fast or Slow text_
+2. _Casual mode: On or Off_
+3. _System time: Synced or Un-synced_
+4. _Internet connection: Connected or Disconnected_
 5. _Etc_
 
    > _Warnings to be bold and in a block quote_
