@@ -4,7 +4,10 @@
 
 Roll a den forward by N days, show what it is, then reset.
 
-Use this program to roll for a specific Pokémon in your den.
+Use this program to roll for a specific Pokémon in your den. The serial version of this program can automatically stop on the Pokémon you want.
+
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/NativePrograms/images/DenRoller-Smart.png" width="800">
+
 
 ### Setup of Settings
 
@@ -34,6 +37,9 @@ const uint8_t SKIPS         =   3;
 ```
 The number of frames to roll. The default is 3. But some people may prefer to save high-value dens more than 3 days back for added safety in case of accidental roll-over.
 
+### Desired Pokémon:
+This option is only available in the serial version of the program. It will allow you to specify what Pokémon to stop on.
+
 ### Catchability:
 ```
 //  ALWAYS_CATCHABLE    All pokemon in this den are catchable.
@@ -47,3 +53,14 @@ Some dens have uncatchable Pokémon (i.e. Mewtwo or Zeraora). If the den has any
 const uint16_t VIEW_TIME    =   5 * TICKS_PER_SECOND;
 ```
 View the rolled Pokémon for this long before resetting.
+
+***
+
+## Advanced features
+
+### Video Feedback:
+
+   > **THIS INFORMATION IS ONLY APPLICABLE IF YOU ARE USING A CAPTURE CARD**
+
+The serial version of this program utilizes video feedback to:
+1. Read the Pokémon that is rolled and automatically stop if it matches the user's desired Pokémon.
