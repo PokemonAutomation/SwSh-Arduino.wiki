@@ -6,8 +6,6 @@ This is the "overworld encounter bot". It is the fastest and most advanced of th
 
 This program will randomly seek out and encounter overworld Pokémon until it finds a shiny.
 
-> This program is still in development. All features are subject to change. The program currently does not work in Glimwood Tangle. If you want to hunt authentic Sinistea, go to the Old Cemetery in the Crown Tundra.
-
 [Demo Video.mov (Ralts)](https://cdn.discordapp.com/attachments/755635697737531544/828071762595807282/2021-04-03_19-50-51.mp4)
 
 [Demo Video.mov (Authentic Sinistea)](https://cdn.discordapp.com/attachments/780505858613837835/842199538440732672/Shiny_Authentic_Sinistea.mp4)
