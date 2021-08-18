@@ -8,16 +8,10 @@ This program will automatically hunt for Calyrex (and its horse) and automatical
 
 ## Preparation Instructions
 
-1. Check your language is supported
-   1. As of this time, only French is supported
-2. Screen size: Must be 100% within the Switch settings
-3. Video Resolution: 1280 x 720 or higher in program settings
-4. Navigate to the Pokémon PC and press "+" until the IVs of the Pokémon in your boxes are shown
+1. Screen size: Must be 100% within the Switch settings
+2. Video Resolution: 1280 x 720 or higher in program settings
+3. Navigate to the Pokémon PC and press "+" until the IVs of the Pokémon in your boxes are shown
    1. You need to have unlocked the IV judge for this functionality
-5. Exit the PC and enter your the Bag menu
-6. Favorite the ball you want to catch Calyrex in
-   1. Un-favorite any other balls to ensure the program only navigates to the ball you want to catch Calyrex in.
-   2. You must have 60+ of the ball type available as the battle will last a maximum of 60 turns.
 
 ## Party Setup
 
