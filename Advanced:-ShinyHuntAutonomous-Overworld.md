@@ -63,6 +63,10 @@ By default, the program is configured to randomly target everything. Here are so
 | Overworld (Fleeing) | Ralts - reacts with '!', then flees | `Prioritize Exclamation Marks` | `Whistle 3 times, then circle once.` |
 | Overworld (No Reaction) | Hattrem - walks up to you, but no reaction mark | `Question Marks Only (Ignore Exclamation Marks)` | `Circle 3 times, then whistle 3 times.` |
 | "Fan Favorite" | Sinistea (Old Cemetery) | `No Preference` | `Circle 3 times, then whistle 3 times.` |
+| "Fan Favorite"" | Sinistea (Glimwood*) | `No Preference` | `Horizontal Line Only`, `Max Target Alpha = 0` |
+
+*Needs to be in this specific location:<br>
+<img src="https://raw.githubusercontent.com/PokemonAutomation/SwSh-Arduino/master/Documentation/SerialPrograms/images/ShinyHuntAutonomous-Overworld-Glimwood.png" width="800">
 
 > **Notes:**
 > Trigger Methods `Whistle Only` and `Circle Only` are generally not recommended. Though the options are there if you want to experiment.
