@@ -23,7 +23,7 @@ This program will automatically hunt for Calyrex (and its horse) and automatical
 
 1. Have exactly 4 Pokémon in your party.
    1. Lead Pokémon being your wall!
-2. Stand directly in front of Calyrex
+2. Stand directly in front of Calyrex.
 3. Arrange the menu as specified:
    1. The Pokémon icon shall be on the top row, second from the left (default location).
    2. The Bag icon shall be on the top row, third from the left (default location).
