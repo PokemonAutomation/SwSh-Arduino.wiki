@@ -45,6 +45,10 @@ If set to start in game, you must disconnect all other controllers.
 
 After finding a shiny, go to the Switch Home to idle. Turn this off for unattended streaming so that your viewers can see the shiny.
 
+### Ball Select:
+
+THe ball you want to catch calyrex in.
+
 ### Game Language:
 
 Pick the language you're playing in.
