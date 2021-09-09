@@ -1,11 +1,11 @@
 # Program Compatibility
 
 You're probably here because you want an easy table of what your device can and cannot run. 
-> Last updated 7/25/21
+> Last updated 9/8/21
 
 ### Basic Programs
 
-| Program | Uno R3 | Teensy | ProMicro |
+| Program | UnoR3 | Teensy | ProMicro |
 | --- | --- | --- | --- |
 | Curry Hunter | X | X | X |
 | Friend Delete | X | X | X |
@@ -45,7 +45,7 @@ You're probably here because you want an easy table of what your device can and 
 
 ### Advanced Programs
 
-| Program | Uno R3 | Teensy | ProMicro | Capture Card Req'd? |
+| Program | UnoR3 | Teensy | ProMicro | Capture Card Req'd? |
 | --- | --- | --- | --- | --- |
 | Day Skipper (JPN) |   | X | X |  |
 | Day Skipper (EU) |   | X | X |  |
@@ -65,7 +65,6 @@ You're probably here because you want an easy table of what your device can and 
 | Trade Bot | X | X | X |  |
 | Clothing Buyer| X | X | X |  |
 | Ball Thrower | X | X | X |  |
-| Dex Rec Finder| X | X | X |  |
 | DateSpam: Watt Farmer | X | X | X |  |
 | DateSpam: Berry Farmer | X | X | X |  |
 | DateSpam: Loto Farmer | X | X | X |  |
@@ -73,9 +72,6 @@ You're probably here because you want an easy table of what your device can and 
 | DateSpam: Daily Highlight Farmer | X | X | X |  |
 | Beam Reset | X | X | X |  |
 | Event Beam Finder | X | X | X |  |
-| Den Roller | X | X | X |  |
-| Auto-Host Rolling | X | X | X |  |
-| Auto-Host Multi-Game | X | X | X |  |
 | Multi-Game Fossil Revive | X | X | X |  |
 | Synchronized Spinning | X | X | X |  |
 | Raid Item Farmer (OHKO) | X | X | X |  |
@@ -83,15 +79,22 @@ You're probably here because you want an easy table of what your device can and 
 | ShinyHuntUnattended - SoJ | X | X | X |  |
 | ShinyHuntUnattended - Strong Spawn | X | X | X |  |
 | ShinyHuntUnattended - Regigigas2 | X | X | X |  |
-| Calyrex Stats Reset | X | X | X | Yes |
-| Stats Reset | X | X | X | Yes |
-| Purple Beam Finder | X | X | X | Yes |
-| ShinyHuntAutonomous - Regi | X | X | X | Yes |
-| ShinyHuntAutonomous - SoJ | X | X | X | Yes |
-| ShinyHuntAutonomous - Strong Spawn | X | X | X | Yes |
-| ShinyHuntAutonomous - Regigigas2 | X | X | X | Yes |
-| ShinyHuntAutonomous - IOA Trade | X | X | X | Yes |
-| ShinyHuntAutonomous - Berry Tree | X | X | X | Yes |
-| ShinyHuntAutonomous - Whistling | X | X | X | Yes |
-| ShinyHuntAutonomous - Fishing | X | X | X | Yes |
-| ShinyHuntAutonomous - Overworld | X | X | X | Yes |
+| Curry Hunter | X | X | X | Optional for stat tracking |
+| Auto-Host Rolling | X | X | X | Optional for full functionality |
+| Auto-Host Multi-Game | X | X | X | Optional for full functionality |
+| Den Roller | X | X | X | Optional for full functionality |
+| Dex Rec Finder| X | X | X | Optional for full functionality |
+| Calyrex Stats Reset | X | X | X | Required |
+| Stats Reset | X | X | X | Required |
+| Stats Reset - Moltres | X | X | X | Required |
+| Stats Reset - Regi | X | X | X | Required |
+| Purple Beam Finder | X | X | X | Required |
+| ShinyHuntAutonomous - Regi | X | X | X | Required |
+| ShinyHuntAutonomous - SoJ | X | X | X | Required |
+| ShinyHuntAutonomous - Strong Spawn | X | X | X | Required |
+| ShinyHuntAutonomous - Regigigas2 | X | X | X | Required |
+| ShinyHuntAutonomous - IOA Trade | X | X | X | Required |
+| ShinyHuntAutonomous - Berry Tree | X | X | X | Required |
+| ShinyHuntAutonomous - Whistling | X | X | X | Required |
+| ShinyHuntAutonomous - Fishing | X | X | X | Required |
+| ShinyHuntAutonomous - Overworld | X | X | X | Required |
