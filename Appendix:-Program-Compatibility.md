@@ -84,6 +84,7 @@ You're probably here because you want an easy table of what your device can and 
 | Auto-Host Multi-Game | X | X | X | Optional for full functionality |
 | Den Roller | X | X | X | Optional for full functionality |
 | Dex Rec Finder| X | X | X | Optional for full functionality |
+| Autonomous Ball Thrower | X | X | X | Required |
 | Calyrex Stats Reset | X | X | X | Required |
 | Stats Reset | X | X | X | Required |
 | Stats Reset - Moltres | X | X | X | Required |
