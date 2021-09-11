@@ -12,7 +12,7 @@ Complete the "Advanced Hardware" section for your device. (Open in a new tab.)
 
 - [Teensy 2.0 and Teensy++ 2.0](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-Teensy)
 - [Pro Micro](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ProMicro)
-- [Arduino Uno R3](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ArduinoUnoR3)
+- [Arduino Uno R3](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware:-ArduinoUnoR3) **NO LONGER SUPPORTED. USE ONLY AS A LEGACY OPTION / IF YOU ALREADY HAVE ONE LAYING AROUND.**
 
 ## Step 2: Download the SerialPrograms package.
 
