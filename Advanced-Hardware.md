@@ -12,6 +12,19 @@ Depending on what micro-controller you bought and your OS; the setup will be sli
 
 ## Setup the Hardware for Advanced Programs
 
+1. Setup Capture Card
+   1. Connect HDMI cable (HDMI side) to Switch dock.
+   2. Plug Capture Card onto other end of HDMI cable
+   3. Plug Capture Card (male-USB side) into PC.
+2. Setup UART Cable
+   1. [Teensy Hardware Example](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware-Example:-Teensy)
+   2. [ProMicro Hardware Example](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Hardware-Example:-ProMicro)
+3. Plug UART (USB side) into the PC
+4. Plug micro-controller (Teensy or ProMicro) into a USB slot on the Switch dock.
+5. Run the Serial Program package.
+
+## Setup the Software for Advanced Programs
+
 | Windows | Mac OS |
 | --- | --- |
 | [Tutorial](https://github.com/PokemonAutomation/SwSh-Arduino/wiki/Tutorial:-Windows_Serial) | _Not Supported_ |
