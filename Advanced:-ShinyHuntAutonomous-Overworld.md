@@ -22,7 +22,6 @@ This program will randomly seek out and encounter overworld Pokémon until it fi
 3. Test Speed: Fast
 4. Casual mode: Off
 5. System time: Un-synced
-6. VS (Y-Comm) glitch must be active
 
 ### Setup of Party
 1. Your lead Pokémon is not following you around. (Applies to Isle of Armor and Crown Tundra)
