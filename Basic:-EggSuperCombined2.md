@@ -116,7 +116,7 @@ This is the number of boxes to release.
 ```
 const uint8_t   BOXES_TO_SKIP       =   1;
 ```
-This is the number of boxes to release.
+This is the number of boxes to skip.
 
 ### Boxes of Eggs to Hatch:
 ```
