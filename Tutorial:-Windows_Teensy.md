@@ -1,1 +1,1 @@
-This page has been moved [here](https://github.com/PokemonAutomation/Microcontroller/blob/master/Wiki/Hardware/Teensy2.md)
+This page has been moved [here](https://github.com/PokemonAutomation/Microcontroller/blob/master/Wiki/Software/Windows-Teensy2.md)
