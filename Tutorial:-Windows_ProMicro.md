@@ -1,1 +1,1 @@
-This page has been moved [here](https://github.com/PokemonAutomation/Microcontroller/blob/master/Wiki/Hardware/ProMicro.md)
+This page has been moved [here](https://github.com/PokemonAutomation/Microcontroller/blob/master/Wiki/Software/Windows-ProMicro.md)
