@@ -1,1 +1,1 @@
-This page has been moved [here](This page has been moved [here](https://github.com/PokemonAutomation/ComputerControl/blob/master/Wiki/Programs/PokemonSwSh/ShinyHuntAutonomous-BerryTree.md)
+This page has been moved [here](https://github.com/PokemonAutomation/Microcontroller/blob/master/Wiki/Hardware/Teensy2.md)
